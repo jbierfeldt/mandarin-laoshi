@@ -7,6 +7,8 @@ import { buildFromDisk, serialize } from "../phrasebook/build.mjs";
 import { buildIndex, validateIndex } from "../phrasebook/extract.mjs";
 import { cardHtml, shortMeaning } from "../phrasebook/card.mjs";
 import { foldPinyin, searchEntries, stripPunct } from "../phrasebook/search.mjs";
+import { enabledIds } from "../cards/queue.mjs";
+import { normalizeSettings } from "../cards/settings.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
 const OLD = ["lm_b1_l01", "lm_b1_l02", "lm_b1_l03", "lm_b1_l04", "mftgu_s1_l01", "mftgu_s1_l02", "mftgu_s1_l03", "mftgu_s1_l04", "mftgu_s1_l05", "mftgu_s1_l06", "mftgu_s1_l07", "mftgu_s1_l08", "mftgu_s1_l09"];
@@ -168,13 +170,13 @@ test("real index counts, merges, and conversation provenance", () => {
   assert.deepEqual(index.counts, {
     lessons: 13,
     conversations: 4,
-    entries: 507,
-    words: 237,
-    phrases: 270,
-    senses: 628,
+    entries: 513,
+    words: 240,
+    phrases: 273,
+    senses: 635,
     withAudio: 415,
-    withExamples: 237,
-    withBreakdown: 126,
+    withExamples: 242,
+    withBreakdown: 144,
     multiSource: 66,
     incorrectExcluded: 1,
   });
@@ -391,9 +393,77 @@ test("list cards stay closed and keep the full meaning in the panel", () => {
   assert.equal(shortMeaning(long).includes("the rest of this gloss"), false);
 });
 
+test("Let's Learn Mandarin lessons 2 and 3 are phrasebook entries and cards", () => {
+  const index = loadIndex();
+  const packs = JSON.parse(fs.readFileSync(path.join(root, "phrasebook/packs.json"), "utf8"));
+  const packed = new Set(packs.packs.flatMap((pack) => pack.ids));
+  const lessonId = { L2: "lm_b1_l02", L3: "lm_b1_l03" };
+  const vocab = [
+    ["L2", "有", "you"], ["L2", "两", "liang"], ["L2", "个", "ge"], ["L2", "弟弟", "didi"],
+    ["L2", "你", "ni"], ["L2", "吗", "ma"], ["L2", "一", "yi"], ["L2", "姐姐", "jiejie"],
+    ["L2", "也", "ye"], ["L2", "哥哥", "gege"], ["L2", "没", "mei"], ["L2", "只", "zhi"],
+    ["L2", "兄弟姐妹", "xiongdijiemei"], ["L2", "妹妹", "meimei"],
+    ["L3", "她", "ta"], ["L3", "他", "ta"], ["L3", "不", "bu"], ["L3", "学生", "xuesheng"],
+    ["L3", "大学", "daxue"], ["L3", "在", "zai"], ["L3", "哪里", "nali"], ["L3", "工作", "gongzuo"],
+    ["L3", "银行", "yinhang"], ["L3", "先生", "xiansheng"], ["L3", "电脑", "diannao"],
+    ["L3", "公司", "gongsi"], ["L3", "孩子", "haizi"], ["L3", "儿子", "erzi"], ["L3", "女儿", "nver"],
+    ["L3", "小孩", "xiaohai"], ["L3", "都", "dou"], ["L3", "小学", "xiaoxue"],
+    ["L3", "毕业了", "biyele"], ["L3", "结婚了", "jiehunle"], ["L3", "他们", "tamen"],
+    ["L3", "她们", "tamen"], ["L3", "念书", "nianshu"], ["L3", "法国", "faguo"], ["L3", "和", "han"],
+  ];
+  const sentences = [
+    ["L2", "你有兄弟姐妹吗", 4], ["L2", "我有一个姐姐两个弟弟你呢", 8], ["L2", "我也有一个姐姐", 5],
+    ["L2", "你有哥哥吗", 4], ["L2", "我没有哥哥也没有弟弟我只有一个姐姐", 10], ["L2", "我也是美国人", 4],
+    ["L2", "你是台湾人吗", 4], ["L2", "我有一个哥哥", 4], ["L2", "我没有弟弟也没有妹妹", 6],
+    ["L3", "我不是学生", 3], ["L3", "你姐姐是学生吗", 4], ["L3", "她不是学生她大学毕业了", 6],
+    ["L3", "她在哪里工作", 4], ["L3", "我姐姐在银行工作", 4], ["L3", "他们有两个孩子吗", 5],
+    ["L3", "两个小孩都在小学念书", 5], ["L3", "他们有两个孩子一个儿子一个女儿", 6],
+    ["L3", "她先生在电脑公司工作", 4],
+  ];
+  assert.equal(vocab.length, 39);
+  assert.equal(sentences.length, 18);
+  const you = findEntry(index, "有", "you");
+  assert.match(you.senses.find((sense) => sense.gloss === "to have; there is / are").sources.find((src) => src.id === "lm_b1_l02").note, /3\+3/);
+  const sister = findEntry(index, "妹妹", "meimei");
+  assert.match(sister.senses[0].sources.find((src) => src.id === "lm_b1_l02").note, /short and light/);
+  for (const [lesson, simp, plain] of vocab) {
+    const entry = findEntry(index, simp, plain);
+    assert.ok(entry, simp);
+    assert.equal(entry.kind === "phrase" || entry.kind === "word", true, simp);
+    assert.ok(sourceIds(entry).includes(lessonId[lesson]), `${simp} ${lesson}`);
+    assert.ok(packed.has(entry.id), simp);
+  }
+  for (const [lesson, simp, words] of sentences) {
+    const entry = findEntry(index, simp);
+    assert.ok(entry, simp);
+    assert.equal(entry.kind, "phrase", simp);
+    assert.equal(entry.words.length, words, simp);
+    assert.ok(entry.words.every((word) => word.simp && word.pinyin && word.en), simp);
+    assert.ok(sourceIds(entry).includes(lessonId[lesson]), simp);
+    assert.ok(packed.has(entry.id), simp);
+  }
+  const she = findEntry(index, "她", "ta");
+  const he = findEntry(index, "他", "ta");
+  assert.notEqual(she.id, he.id);
+  assert.equal(she.senses[0].gloss, "she, her");
+  assert.ok(he.senses.some((sense) => sense.gloss === "he, him"));
+  const theyM = findEntry(index, "他们", "tamen");
+  const theyF = findEntry(index, "她们", "tamen");
+  assert.notEqual(theyM.id, theyF.id);
+  assert.equal(stripPunct(theyM.trad), "他們");
+  assert.equal(stripPunct(theyF.trad), "她們");
+  assert.equal(findEntry(index, "他", "ta").id, "pb-ta-他");
+  assert.equal(findEntry(index, "我", "wo").id, "pb-wo-我");
+  const on = enabledIds(packs, normalizeSettings({}));
+  assert.ok(on.includes(she.id));
+  assert.ok(on.includes(findEntry(index, "我不是学生").id));
+  assert.ok(on.includes(findEntry(index, "他们有两个孩子一个儿子一个女儿").id));
+  assert.equal(index.entries.some((entry) => entry.senses.some((sense) => sense.gloss.startsWith("没 goes in front of 有"))), false);
+});
+
 test("existing lesson ids, practice route, and phrasebook route stay in place", () => {
   const diff = execSync("git diff --name-only origin/main -- lessons conversations/cp_2026_11_07/entry.json scripts/build_conversation.py standalone", { cwd: root }).toString().trim().split("\n").filter(Boolean);
-  for (const file of diff) assert.ok(file === "lessons/index.json" || file.startsWith("lessons/mftgu_s1_l08/") || file.startsWith("lessons/mftgu_s1_l09/") || file.startsWith("lessons/lm_b1_l03/") || file.startsWith("lessons/lm_b1_l04/"), file);
+  for (const file of diff) assert.ok(file === "lessons/index.json" || file.startsWith("lessons/mftgu_s1_l08/") || file.startsWith("lessons/mftgu_s1_l09/") || file.startsWith("lessons/lm_b1_l02/") || file.startsWith("lessons/lm_b1_l03/") || file.startsWith("lessons/lm_b1_l04/"), file);
   const oldCatalog = JSON.parse(execSync("git show origin/main:conversations/index.json", { cwd: root }).toString());
   const nowCatalog = JSON.parse(fs.readFileSync(path.join(root, "conversations/index.json"), "utf8"));
   assert.deepEqual(nowCatalog.entries.find((e) => e.id === "cp_2026_11_07"), oldCatalog.entries.find((e) => e.id === "cp_2026_11_07"));
@@ -416,7 +486,7 @@ test("existing lesson ids, practice route, and phrasebook route stay in place", 
   assert.match(css, /\.phrase-q,\.phrase-srcpick\{[^}]*font-size:16px/);
   assert.match(css, /\.phrase-q,\.phrase-srcpick\{[^}]*min-height:44px/);
   const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
-  assert.match(sw, /laoshi-20261121023000/);
+  assert.match(sw, /laoshi-20261124210000/);
   assert.match(sw, /phrasebook\/page\.js/);
   assert.match(sw, /cards\/page\.js/);
   for (const file of ["phrasebook/page.js", "phrasebook/page.css", "phrasebook/SCHEMA.md", "README.md"]) {

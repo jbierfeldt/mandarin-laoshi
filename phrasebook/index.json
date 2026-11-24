@@ -6,13 +6,13 @@
  "counts": {
   "lessons": 13,
   "conversations": 4,
-  "entries": 507,
-  "words": 237,
-  "phrases": 270,
-  "senses": 628,
+  "entries": 513,
+  "words": 240,
+  "phrases": 273,
+  "senses": 635,
   "withAudio": 415,
-  "withExamples": 237,
-  "withBreakdown": 126,
+  "withExamples": 242,
+  "withBreakdown": 144,
   "multiSource": 66,
   "incorrectExcluded": 1
  },
@@ -30,8 +30,8 @@
    },
    {
     "id": "lm_b1_l03",
-    "vocab": 23,
-    "lines": 16
+    "vocab": 27,
+    "lines": 19
    },
    {
     "id": "mftgu_s1_l08",
@@ -1844,7 +1844,44 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L03 她不是學生 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
+      },
+      {
+       "trad": "不是",
+       "simp": "不是",
+       "pinyin": "bú shì",
+       "en": "is not"
+      },
+      {
+       "trad": "學生",
+       "simp": "学生",
+       "pinyin": "xuéshēng",
+       "en": "student"
+      },
+      {
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
+      },
+      {
+       "trad": "大學",
+       "simp": "大学",
+       "pinyin": "dàxué",
+       "en": "college"
+      },
+      {
+       "trad": "畢業了",
+       "simp": "毕业了",
+       "pinyin": "bìyè le",
+       "en": "graduated"
+      }
+     ]
     }
    ],
    "audio": {
@@ -1879,7 +1916,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v2",
        "group": "Words 1-17",
-       "note": "bú before a 4th tone (不是 bú shì); bù before 1st/2nd/3rd (不工作 bù gōngzuò)"
+       "note": "bú before a 4th tone (不是 bú shì, 不叫 bú jiào); bù before 1st/2nd/3rd (不工作 bù gōngzuò)."
       }
      ]
     },
@@ -5832,7 +5869,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v10",
        "group": "Words 1-17",
-       "note": "nao: n + ao (‘ow’)"
+       "note": "脑 is usually a half-third in 电脑. nao: n + ao (‘ow’)."
       }
      ]
     }
@@ -6080,7 +6117,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v4",
        "group": "Words 1-12",
-       "note": "d = no puff (sTore)"
+       "note": "Second syllable is short and light. d = no puff."
       }
      ]
     }
@@ -6099,7 +6136,56 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L03 她不是學生 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "to have"
+      },
+      {
+       "trad": "一個",
+       "simp": "一个",
+       "pinyin": "yí ge",
+       "en": "one (measure)"
+      },
+      {
+       "trad": "姊姊",
+       "simp": "姐姐",
+       "pinyin": "jiějie",
+       "en": "older sister"
+      },
+      {
+       "trad": "兩個",
+       "simp": "两个",
+       "pinyin": "liǎng ge",
+       "en": "two (measure)"
+      },
+      {
+       "trad": "弟弟",
+       "simp": "弟弟",
+       "pinyin": "dìdi",
+       "en": "younger brother"
+      },
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "呢",
+       "simp": "呢",
+       "pinyin": "ne",
+       "en": "and you?"
+      }
+     ]
     },
     {
      "trad": "我有一個姊姊，兩個弟弟。妳呢？",
@@ -6113,7 +6199,56 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L02 兩個弟弟 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "to have"
+      },
+      {
+       "trad": "一個",
+       "simp": "一个",
+       "pinyin": "yí ge",
+       "en": "one (measure)"
+      },
+      {
+       "trad": "姊姊",
+       "simp": "姐姐",
+       "pinyin": "jiějie",
+       "en": "older sister"
+      },
+      {
+       "trad": "兩個",
+       "simp": "两个",
+       "pinyin": "liǎng ge",
+       "en": "two (measure)"
+      },
+      {
+       "trad": "弟弟",
+       "simp": "弟弟",
+       "pinyin": "dìdi",
+       "en": "younger brother"
+      },
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "呢",
+       "simp": "呢",
+       "pinyin": "ne",
+       "en": "and you?"
+      }
+     ]
     },
     {
      "trad": "我沒有哥哥，也沒有弟弟。我只有一個姊姊。",
@@ -6127,7 +6262,68 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L02 兩個弟弟 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "沒有",
+       "simp": "没有",
+       "pinyin": "méiyǒu",
+       "en": "not have"
+      },
+      {
+       "trad": "哥哥",
+       "simp": "哥哥",
+       "pinyin": "gēge",
+       "en": "older brother"
+      },
+      {
+       "trad": "也",
+       "simp": "也",
+       "pinyin": "yě",
+       "en": "also"
+      },
+      {
+       "trad": "沒有",
+       "simp": "没有",
+       "pinyin": "méiyǒu",
+       "en": "not have"
+      },
+      {
+       "trad": "弟弟",
+       "simp": "弟弟",
+       "pinyin": "dìdi",
+       "en": "younger brother"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "只有",
+       "simp": "只有",
+       "pinyin": "zhǐyǒu",
+       "en": "only have"
+      },
+      {
+       "trad": "一個",
+       "simp": "一个",
+       "pinyin": "yí ge",
+       "en": "one (measure)"
+      },
+      {
+       "trad": "姊姊",
+       "simp": "姐姐",
+       "pinyin": "jiějie",
+       "en": "older sister"
+      }
+     ]
     }
    ],
    "audio": {
@@ -6288,7 +6484,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v16",
        "group": "Words 1-17",
-       "note": "goes in front of the verb"
+       "note": "Goes in front of the verb: 他们都是学生 / 他们都不是学生."
       }
      ]
     }
@@ -6337,6 +6533,51 @@
        "simp": "个",
        "pinyin": "ge",
        "en": "measure word"
+      }
+     ]
+    },
+    {
+     "trad": "兩個小孩都在小學念書。",
+     "simp": "两个小孩都在小学念书。",
+     "pinyin": "Liǎng ge xiǎo hái dōu zài xiǎo xué niàn shū",
+     "en": "Both kids go to elementary school.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "y6",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L03 她不是學生 · prep",
+     "words": [
+      {
+       "trad": "兩個小孩",
+       "simp": "两个小孩",
+       "pinyin": "liǎng ge xiǎohái",
+       "en": "both kids"
+      },
+      {
+       "trad": "都",
+       "simp": "都",
+       "pinyin": "dōu",
+       "en": "both"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "小學",
+       "simp": "小学",
+       "pinyin": "xiǎoxué",
+       "en": "elementary school"
+      },
+      {
+       "trad": "念書",
+       "simp": "念书",
+       "pinyin": "niànshū",
+       "en": "to study"
       }
      ]
     }
@@ -7632,7 +7873,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v22",
        "group": "Supplementary 22-23",
-       "note": "法 is a half-third ↓ before 國"
+       "note": "法 is a half-third before 国."
       }
      ]
     }
@@ -8090,7 +8331,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v3",
        "group": "Words 1-12",
-       "note": "neutral here; lexical gè"
+       "note": "Neutral here (light ge). Lexically gè, which is why 一个 is said yí ge."
       }
      ]
     },
@@ -8398,7 +8639,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v10",
        "group": "Words 1-12",
-       "note": "g = no puff (sKill)"
+       "note": "Second syllable is short and light. g = no puff."
       }
      ]
     }
@@ -8417,7 +8658,32 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L03 她不是學生 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "to have"
+      },
+      {
+       "trad": "哥哥",
+       "simp": "哥哥",
+       "pinyin": "gēge",
+       "en": "older brother"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "(question particle)"
+      }
+     ]
     },
     {
      "trad": "妳有哥哥嗎？",
@@ -8431,7 +8697,32 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L02 兩個弟弟 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "to have"
+      },
+      {
+       "trad": "哥哥",
+       "simp": "哥哥",
+       "pinyin": "gēge",
+       "en": "older brother"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "(question particle)"
+      }
+     ]
     },
     {
      "trad": "我沒有哥哥，也沒有弟弟。我只有一個姊姊。",
@@ -8445,7 +8736,68 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L02 兩個弟弟 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "沒有",
+       "simp": "没有",
+       "pinyin": "méiyǒu",
+       "en": "not have"
+      },
+      {
+       "trad": "哥哥",
+       "simp": "哥哥",
+       "pinyin": "gēge",
+       "en": "older brother"
+      },
+      {
+       "trad": "也",
+       "simp": "也",
+       "pinyin": "yě",
+       "en": "also"
+      },
+      {
+       "trad": "沒有",
+       "simp": "没有",
+       "pinyin": "méiyǒu",
+       "en": "not have"
+      },
+      {
+       "trad": "弟弟",
+       "simp": "弟弟",
+       "pinyin": "dìdi",
+       "en": "younger brother"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "只有",
+       "simp": "只有",
+       "pinyin": "zhǐyǒu",
+       "en": "only have"
+      },
+      {
+       "trad": "一個",
+       "simp": "一个",
+       "pinyin": "yí ge",
+       "en": "one (measure)"
+      },
+      {
+       "trad": "姊姊",
+       "simp": "姐姐",
+       "pinyin": "jiějie",
+       "en": "older sister"
+      }
+     ]
     }
    ],
    "audio": {
@@ -9070,7 +9422,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v7",
        "group": "Words 1-17",
-       "note": "g = no puff (sKill)"
+       "note": "g = no puff (sKill)."
       }
      ]
     }
@@ -10112,7 +10464,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v23",
        "group": "Supplementary 22-23",
-       "note": "textbook lists hàn / hé; Taiwan often says hàn"
+       "note": "Textbook lists hàn / hé; Taiwan often says hàn."
       }
      ]
     }
@@ -13759,7 +14111,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v8",
        "group": "Words 1-12",
-       "note": "also written 姐姐"
+       "note": "Also written 姊姊. Second syllable is light/neutral."
       }
      ]
     }
@@ -13795,14 +14147,14 @@
      "words": []
     },
     {
-     "trad": "，妳姊姊是學生嗎？",
-     "simp": "，你姐姐是学生吗？",
-     "pinyin": "nǐ jiě jie shì xué shēng ma",
-     "en": "Gloria, is your older sister a student?",
+     "trad": "我姊姊在銀行工作，她先生在電腦公司工作。",
+     "simp": "我姐姐在银行工作，她先生在电脑公司工作。",
+     "pinyin": "Wǒ jiě jie zài yín háng gōng zuò tā xiān sheng zài diàn nǎo gōng sī gōng zuò",
+     "en": "My older sister works at a bank, and her husband works at a computer company.",
      "note": "",
      "href": "#/lesson/lm_b1_l03",
      "sourceId": "lm_b1_l03",
-     "itemId": "d1",
+     "itemId": "d4",
      "origin": "lesson",
      "kind": "textbook",
      "short": "L03 她不是學生 · prep",
@@ -17003,7 +17355,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v2",
        "group": "Words 1-12",
-       "note": "兩個, not 二個"
+       "note": "Use 两, not 二, before a measure word: 两个弟弟, not 二个弟弟."
       }
      ]
     }
@@ -17137,7 +17489,38 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "兩個小孩",
+     "simp": "两个小孩",
+     "pinyin": "liǎng ge xiǎohái",
+     "en": "both kids"
+    },
+    {
+     "trad": "都",
+     "simp": "都",
+     "pinyin": "dōu",
+     "en": "both"
+    },
+    {
+     "trad": "在",
+     "simp": "在",
+     "pinyin": "zài",
+     "en": "at"
+    },
+    {
+     "trad": "小學",
+     "simp": "小学",
+     "pinyin": "xiǎoxué",
+     "en": "elementary school"
+    },
+    {
+     "trad": "念書",
+     "simp": "念书",
+     "pinyin": "niànshū",
+     "en": "to study"
+    }
+   ],
    "examples": [
     {
      "trad": "他們有兩個孩子，一個兒子，一個女兒。兩個小孩都在小學念書。",
@@ -17575,7 +17958,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v6",
        "group": "Words 1-12",
-       "note": "neutral, light"
+       "note": "Neutral and light. Add it to the end of a statement to make a yes/no question. Word order doesn’t change."
       }
      ]
     },
@@ -18554,7 +18937,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v11",
        "group": "Words 1-12",
-       "note": "ei like ‘vein’"
+       "note": "With 有, the negative is always 没, never 不: 没有. ei like ‘vein’."
       }
      ]
     }
@@ -19053,17 +19436,17 @@
      "words": []
     },
     {
-     "trad": "我也是美國人。",
-     "simp": "我也是美国人。",
-     "pinyin": "Wǒ yě shì Měi guó rén",
-     "en": "I’m also American.",
+     "trad": "我是美國人。您呢？",
+     "simp": "我是美国人。您呢？",
+     "pinyin": "Wǒ shì Měi guó rén Nín ne",
+     "en": "I’m American. And you?",
      "note": "",
-     "href": "#/lesson/lm_b1_l02",
-     "sourceId": "lm_b1_l02",
-     "itemId": "y4",
+     "href": "#/lesson/lm_b1_l01",
+     "sourceId": "lm_b1_l01",
+     "itemId": "d6",
      "origin": "lesson",
      "kind": "textbook",
-     "short": "L02 兩個弟弟 · prep",
+     "short": "L01 您好 · prep",
      "words": []
     }
    ],
@@ -19146,7 +19529,32 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L02 兩個弟弟 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "也",
+       "simp": "也",
+       "pinyin": "yě",
+       "en": "also"
+      },
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "to be"
+      },
+      {
+       "trad": "美國人",
+       "simp": "美国人",
+       "pinyin": "Měiguó rén",
+       "en": "American"
+      }
+     ]
     }
    ],
    "audio": {
@@ -19181,7 +19589,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v14",
        "group": "Supplementary 14",
-       "note": ""
+       "note": "Second syllable is short and light."
       }
      ]
     }
@@ -19200,7 +19608,44 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L02 兩個弟弟 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "沒有",
+       "simp": "没有",
+       "pinyin": "méiyǒu",
+       "en": "not have"
+      },
+      {
+       "trad": "弟弟",
+       "simp": "弟弟",
+       "pinyin": "dìdi",
+       "en": "younger brother"
+      },
+      {
+       "trad": "也",
+       "simp": "也",
+       "pinyin": "yě",
+       "en": "also"
+      },
+      {
+       "trad": "沒有",
+       "simp": "没有",
+       "pinyin": "méiyǒu",
+       "en": "not have"
+      },
+      {
+       "trad": "妹妹",
+       "simp": "妹妹",
+       "pinyin": "mèimei",
+       "en": "younger sister"
+      }
+     ]
     }
    ],
    "audio": {
@@ -20616,7 +21061,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v6",
        "group": "Words 1-17",
-       "note": "also 哪兒 nǎr; 哪裡 is 3+3 → ná lǐ"
+       "note": "3+3, said ná lǐ. Also 哪儿 nǎr."
       },
       {
        "origin": "lesson",
@@ -20679,7 +21124,32 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L03 她不是學生 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "哪裡",
+       "simp": "哪里",
+       "pinyin": "nǎlǐ",
+       "en": "where (said ná lǐ)"
+      },
+      {
+       "trad": "工作",
+       "simp": "工作",
+       "pinyin": "gōngzuò",
+       "en": "to work"
+      }
+     ]
     }
    ],
    "audio": {
@@ -21243,7 +21713,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v5",
        "group": "Words 1-12",
-       "note": "妳 nǐ = you (female only), same sound"
+       "note": "妳 nǐ = you (female only), same sound. 你好 is said ní hǎo (3+3)."
       }
      ]
     },
@@ -21456,7 +21926,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v21",
        "group": "Phrases 18-21",
-       "note": "to attend school / study (literally ‘read books’)"
+       "note": "To attend school / study (literally “read books”)."
       }
      ]
     }
@@ -21489,7 +21959,38 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L03 她不是學生 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "兩個小孩",
+       "simp": "两个小孩",
+       "pinyin": "liǎng ge xiǎohái",
+       "en": "both kids"
+      },
+      {
+       "trad": "都",
+       "simp": "都",
+       "pinyin": "dōu",
+       "en": "both"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "小學",
+       "simp": "小学",
+       "pinyin": "xiǎoxué",
+       "en": "elementary school"
+      },
+      {
+       "trad": "念書",
+       "simp": "念书",
+       "pinyin": "niànshū",
+       "en": "to study"
+      }
+     ]
     }
    ],
    "audio": {
@@ -22658,7 +23159,32 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "妳姊姊",
+     "simp": "你姐姐",
+     "pinyin": "nǐ jiějie",
+     "en": "your older sister"
+    },
+    {
+     "trad": "是",
+     "simp": "是",
+     "pinyin": "shì",
+     "en": "to be"
+    },
+    {
+     "trad": "學生",
+     "simp": "学生",
+     "pinyin": "xuéshēng",
+     "en": "student"
+    },
+    {
+     "trad": "嗎",
+     "simp": "吗",
+     "pinyin": "ma",
+     "en": "(question particle)"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l04/audio/r1.mp3",
@@ -23577,7 +24103,32 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "妳",
+     "simp": "你",
+     "pinyin": "nǐ",
+     "en": "you"
+    },
+    {
+     "trad": "是",
+     "simp": "是",
+     "pinyin": "shì",
+     "en": "to be"
+    },
+    {
+     "trad": "臺灣人",
+     "simp": "台湾人",
+     "pinyin": "Táiwān rén",
+     "en": "Taiwanese"
+    },
+    {
+     "trad": "嗎",
+     "simp": "吗",
+     "pinyin": "ma",
+     "en": "(question particle)"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l02/audio/y3.mp3",
@@ -24563,7 +25114,32 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "妳",
+     "simp": "你",
+     "pinyin": "nǐ",
+     "en": "you"
+    },
+    {
+     "trad": "有",
+     "simp": "有",
+     "pinyin": "yǒu",
+     "en": "to have"
+    },
+    {
+     "trad": "哥哥",
+     "simp": "哥哥",
+     "pinyin": "gēge",
+     "en": "older brother"
+    },
+    {
+     "trad": "嗎",
+     "simp": "吗",
+     "pinyin": "ma",
+     "en": "(question particle)"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l03/audio/r4.mp3",
@@ -24624,7 +25200,32 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "妳",
+     "simp": "你",
+     "pinyin": "nǐ",
+     "en": "you"
+    },
+    {
+     "trad": "有",
+     "simp": "有",
+     "pinyin": "yǒu",
+     "en": "to have"
+    },
+    {
+     "trad": "兄弟姊妹",
+     "simp": "兄弟姐妹",
+     "pinyin": "xiōngdì jiěmèi",
+     "en": "siblings"
+    },
+    {
+     "trad": "嗎",
+     "simp": "吗",
+     "pinyin": "ma",
+     "en": "(question particle)"
+    }
+   ],
    "examples": [
     {
      "trad": "明文，妳有兄弟姊妹嗎？",
@@ -25289,7 +25890,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v14",
        "group": "Words 1-17",
-       "note": "nǚ: ü = say ‘ee’, round the lips"
+       "note": "nǚ: ü = say “ee,” then round the lips."
       }
      ]
     }
@@ -28153,6 +28754,28 @@
      ]
     },
     {
+     "id": "he-him",
+     "gloss": "he, him",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l03",
+       "kind": "textbook",
+       "title": "Lesson 03 · She Is Not a Student 她不是學生",
+       "short": "L03 她不是學生 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:40-05:00",
+       "href": "#/lesson/lm_b1_l03",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v25",
+       "group": "Words",
+       "note": "Same sound as 她 (she). Textbook lists them together: 她/他."
+      }
+     ]
+    },
+    {
      "id": "he-him-supplementary",
      "gloss": "he, him (supplementary)",
      "sources": [
@@ -28223,6 +28846,171 @@
    }
   },
   {
+   "id": "pb-ta-她",
+   "kind": "word",
+   "trad": "她",
+   "simp": "她",
+   "pinyin": "tā",
+   "pinyinPlain": "ta",
+   "senses": [
+    {
+     "id": "she-her",
+     "gloss": "she, her",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l03",
+       "kind": "textbook",
+       "title": "Lesson 03 · She Is Not a Student 她不是學生",
+       "short": "L03 她不是學生 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:40-05:00",
+       "href": "#/lesson/lm_b1_l03",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v24",
+       "group": "Words",
+       "note": "Same sound as 他 (he). Textbook lists them together: 她/他."
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [
+    {
+     "trad": "她不是學生，她大學畢業了。",
+     "simp": "她不是学生，她大学毕业了。",
+     "pinyin": "Tā bú shì xué shēng tā dà xué bì yè le",
+     "en": "She isn’t a student; she graduated from college.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "d2",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L03 她不是學生 · prep",
+     "words": [
+      {
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
+      },
+      {
+       "trad": "不是",
+       "simp": "不是",
+       "pinyin": "bú shì",
+       "en": "is not"
+      },
+      {
+       "trad": "學生",
+       "simp": "学生",
+       "pinyin": "xuéshēng",
+       "en": "student"
+      },
+      {
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
+      },
+      {
+       "trad": "大學",
+       "simp": "大学",
+       "pinyin": "dàxué",
+       "en": "college"
+      },
+      {
+       "trad": "畢業了",
+       "simp": "毕业了",
+       "pinyin": "bìyè le",
+       "en": "graduated"
+      }
+     ]
+    },
+    {
+     "trad": "她在哪裡工作？",
+     "simp": "她在哪里工作？",
+     "pinyin": "Tā zài nǎ lǐ gōng zuò",
+     "en": "Where does she work?",
+     "note": "",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "d3",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L03 她不是學生 · prep",
+     "words": [
+      {
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "哪裡",
+       "simp": "哪里",
+       "pinyin": "nǎlǐ",
+       "en": "where (said ná lǐ)"
+      },
+      {
+       "trad": "工作",
+       "simp": "工作",
+       "pinyin": "gōngzuò",
+       "en": "to work"
+      }
+     ]
+    },
+    {
+     "trad": "她在哪裡工作？",
+     "simp": "她在哪里工作？",
+     "pinyin": "Tā zài nǎ lǐ gōng zuò",
+     "en": "Where does she work?",
+     "note": "",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "y3",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L03 她不是學生 · prep",
+     "words": [
+      {
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "哪裡",
+       "simp": "哪里",
+       "pinyin": "nǎlǐ",
+       "en": "where (said ná lǐ)"
+      },
+      {
+       "trad": "工作",
+       "simp": "工作",
+       "pinyin": "gōngzuò",
+       "en": "to work"
+      }
+     ]
+    }
+   ],
+   "audio": null
+  },
+  {
    "id": "pb-ta-bu-shi-xue-sheng-ta-da-xue-bi-ye-le-她不是学生她大学毕业了",
    "kind": "phrase",
    "trad": "她不是學生，她大學畢業了。",
@@ -28269,7 +29057,44 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "她",
+     "simp": "她",
+     "pinyin": "tā",
+     "en": "she"
+    },
+    {
+     "trad": "不是",
+     "simp": "不是",
+     "pinyin": "bú shì",
+     "en": "is not"
+    },
+    {
+     "trad": "學生",
+     "simp": "学生",
+     "pinyin": "xuéshēng",
+     "en": "student"
+    },
+    {
+     "trad": "她",
+     "simp": "她",
+     "pinyin": "tā",
+     "en": "she"
+    },
+    {
+     "trad": "大學",
+     "simp": "大学",
+     "pinyin": "dàxué",
+     "en": "college"
+    },
+    {
+     "trad": "畢業了",
+     "simp": "毕业了",
+     "pinyin": "bìyè le",
+     "en": "graduated"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l04/audio/r2.mp3",
@@ -28529,20 +29354,6 @@
      ]
     },
     {
-     "trad": "妳是臺灣人嗎？",
-     "simp": "你是台湾人吗？",
-     "pinyin": "Nǐ shì Tái wān rén ma",
-     "en": "Are you Taiwanese?",
-     "note": "",
-     "href": "#/lesson/lm_b1_l02",
-     "sourceId": "lm_b1_l02",
-     "itemId": "y3",
-     "origin": "lesson",
-     "kind": "textbook",
-     "short": "L02 兩個弟弟 · prep",
-     "words": []
-    },
-    {
      "trad": "我是臺灣人。",
      "simp": "我是台湾人。",
      "pinyin": "Wǒ shì Tái wān rén",
@@ -28551,6 +29362,20 @@
      "href": "#/lesson/lm_b1_l01",
      "sourceId": "lm_b1_l01",
      "itemId": "d7",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L01 您好 · prep",
+     "words": []
+    },
+    {
+     "trad": "臺灣人",
+     "simp": "台湾人",
+     "pinyin": "Tái wān rén",
+     "en": "Taiwanese",
+     "note": "also written 台灣",
+     "href": "#/lesson/lm_b1_l01",
+     "sourceId": "lm_b1_l01",
+     "itemId": "v16",
      "origin": "lesson",
      "kind": "textbook",
      "short": "L01 您好 · prep",
@@ -28608,7 +29433,32 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L02 兩個弟弟 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "to be"
+      },
+      {
+       "trad": "臺灣人",
+       "simp": "台湾人",
+       "pinyin": "Táiwān rén",
+       "en": "Taiwanese"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "(question particle)"
+      }
+     ]
     },
     {
      "trad": "我是臺灣人。",
@@ -28721,6 +29571,134 @@
     }
    ],
    "examples": [],
+   "audio": null
+  },
+  {
+   "id": "pb-ta-men-他们",
+   "kind": "word",
+   "trad": "他們",
+   "simp": "他们",
+   "pinyin": "tā men",
+   "pinyinPlain": "tamen",
+   "senses": [
+    {
+     "id": "they-male-or-mixed",
+     "gloss": "they (male or mixed)",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l03",
+       "kind": "textbook",
+       "title": "Lesson 03 · She Is Not a Student 她不是學生",
+       "short": "L03 她不是學生 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:40-05:00",
+       "href": "#/lesson/lm_b1_l03",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v26",
+       "group": "Words",
+       "note": "们 is neutral. Textbook lists 他们/她们 together."
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [
+    {
+     "trad": "妳姊姊結婚了，他們有孩子嗎？",
+     "simp": "你姐姐结婚了，他们有孩子吗？",
+     "pinyin": "Nǐ jiě jie jié hūn le tā men yǒu hái zi ma",
+     "en": "Your older sister is married — do they have children?",
+     "note": "",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "d5",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L03 她不是學生 · prep",
+     "words": []
+    },
+    {
+     "trad": "他們有兩個孩子，一個兒子，一個女兒。兩個小孩都在小學念書。",
+     "simp": "他们有两个孩子，一个儿子，一个女儿。两个小孩都在小学念书。",
+     "pinyin": "Tā men yǒu liǎng ge hái zi yī ge ér zi yī ge nǚ ér Liǎng ge xiǎo hái dōu zài xiǎo xué niàn shū",
+     "en": "They have two children, one son and one daughter. Both kids go to elementary school.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "d6",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L03 她不是學生 · prep",
+     "words": []
+    },
+    {
+     "trad": "他們/她們",
+     "simp": "他们/她们",
+     "pinyin": "tā men tā men",
+     "en": "they",
+     "note": "們 is neutral; 他們 he/they, 她們 she/they",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "v20",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L03 她不是學生 · prep",
+     "words": []
+    }
+   ],
+   "audio": null
+  },
+  {
+   "id": "pb-ta-men-她们",
+   "kind": "word",
+   "trad": "她們",
+   "simp": "她们",
+   "pinyin": "tā men",
+   "pinyinPlain": "tamen",
+   "senses": [
+    {
+     "id": "they-female",
+     "gloss": "they (female)",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l03",
+       "kind": "textbook",
+       "title": "Lesson 03 · She Is Not a Student 她不是學生",
+       "short": "L03 她不是學生 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:40-05:00",
+       "href": "#/lesson/lm_b1_l03",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v27",
+       "group": "Words",
+       "note": "们 is neutral. Same sound as 他们."
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [
+    {
+     "trad": "他們/她們",
+     "simp": "他们/她们",
+     "pinyin": "tā men tā men",
+     "en": "they",
+     "note": "們 is neutral; 他們 he/they, 她們 she/they",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "v20",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L03 她不是學生 · prep",
+     "words": []
+    }
+   ],
    "audio": null
   },
   {
@@ -28863,13 +29841,131 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "他們",
+     "simp": "他们",
+     "pinyin": "tāmen",
+     "en": "they"
+    },
+    {
+     "trad": "有",
+     "simp": "有",
+     "pinyin": "yǒu",
+     "en": "to have"
+    },
+    {
+     "trad": "兩個",
+     "simp": "两个",
+     "pinyin": "liǎng ge",
+     "en": "two (measure)"
+    },
+    {
+     "trad": "孩子",
+     "simp": "孩子",
+     "pinyin": "háizi",
+     "en": "child / children"
+    },
+    {
+     "trad": "嗎",
+     "simp": "吗",
+     "pinyin": "ma",
+     "en": "(question particle)"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l03/audio/y5.mp3",
     "label": "他們有兩個孩子嗎？ · synthetic",
     "real": false
    }
+  },
+  {
+   "id": "pb-ta-men-you-liang-ge-hai-zi-yi-ge-er-zi-yi-ge-nv-er-他们有两个孩子一个儿子一个女儿",
+   "kind": "phrase",
+   "trad": "他們有兩個孩子，一個兒子，一個女兒。",
+   "simp": "他们有两个孩子，一个儿子，一个女儿。",
+   "pinyin": "tāmen yǒu liǎng ge háizi yí ge érzi yí ge nǚ'ér",
+   "pinyinPlain": "tamenyoulianggehaiziyigeerziyigenver",
+   "senses": [
+    {
+     "id": "they-have-two-children-one-son-and-one-daughter",
+     "gloss": "They have two children, one son and one daughter.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l03",
+       "kind": "textbook",
+       "title": "Lesson 03 · She Is Not a Student 她不是學生",
+       "short": "L03 她不是學生 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:40-05:00",
+       "href": "#/lesson/lm_b1_l03",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Your turn",
+       "itemId": "y8",
+       "group": "",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "他們",
+     "simp": "他们",
+     "pinyin": "tāmen",
+     "en": "they"
+    },
+    {
+     "trad": "有",
+     "simp": "有",
+     "pinyin": "yǒu",
+     "en": "to have"
+    },
+    {
+     "trad": "兩個",
+     "simp": "两个",
+     "pinyin": "liǎng ge",
+     "en": "two (measure)"
+    },
+    {
+     "trad": "孩子",
+     "simp": "孩子",
+     "pinyin": "háizi",
+     "en": "child / children"
+    },
+    {
+     "trad": "一個兒子",
+     "simp": "一个儿子",
+     "pinyin": "yí ge érzi",
+     "en": "one son"
+    },
+    {
+     "trad": "一個女兒",
+     "simp": "一个女儿",
+     "pinyin": "yí ge nǚ'ér",
+     "en": "one daughter"
+    }
+   ],
+   "examples": [
+    {
+     "trad": "他們有兩個孩子，一個兒子，一個女兒。兩個小孩都在小學念書。",
+     "simp": "他们有两个孩子，一个儿子，一个女儿。两个小孩都在小学念书。",
+     "pinyin": "Tā men yǒu liǎng ge hái zi yī ge ér zi yī ge nǚ ér Liǎng ge xiǎo hái dōu zài xiǎo xué niàn shū",
+     "en": "They have two children, one son and one daughter. Both kids go to elementary school.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "d6",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L03 她不是學生 · prep",
+     "words": []
+    }
+   ],
+   "audio": null
   },
   {
    "id": "pb-ta-men-you-liang-ge-hai-zi-yi-ge-er-zi-yi-ge-nv-er-liang-ge-xiao-hai-dou-zai-xiao-xue-nian-shu-他们有两个孩子一个儿子一个女儿两个小孩都在小学念书",
@@ -28948,6 +30044,95 @@
     "label": "她/他 · REAL",
     "real": true
    }
+  },
+  {
+   "id": "pb-ta-xian-sheng-zai-dian-nao-gong-si-gong-zuo-她先生在电脑公司工作",
+   "kind": "phrase",
+   "trad": "她先生在電腦公司工作。",
+   "simp": "她先生在电脑公司工作。",
+   "pinyin": "tā xiānsheng zài diànnǎo gōngsī gōngzuò",
+   "pinyinPlain": "taxianshengzaidiannaogongsigongzuo",
+   "senses": [
+    {
+     "id": "her-husband-works-at-a-computer-company",
+     "gloss": "Her husband works at a computer company.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l03",
+       "kind": "textbook",
+       "title": "Lesson 03 · She Is Not a Student 她不是學生",
+       "short": "L03 她不是學生 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:40-05:00",
+       "href": "#/lesson/lm_b1_l03",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Your turn",
+       "itemId": "y9",
+       "group": "",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "她先生",
+     "simp": "她先生",
+     "pinyin": "tā xiānsheng",
+     "en": "her husband"
+    },
+    {
+     "trad": "在",
+     "simp": "在",
+     "pinyin": "zài",
+     "en": "at"
+    },
+    {
+     "trad": "電腦公司",
+     "simp": "电脑公司",
+     "pinyin": "diànnǎo gōngsī",
+     "en": "computer company"
+    },
+    {
+     "trad": "工作",
+     "simp": "工作",
+     "pinyin": "gōngzuò",
+     "en": "to work"
+    }
+   ],
+   "examples": [
+    {
+     "trad": "我姊姊在銀行工作，她先生在電腦公司工作。",
+     "simp": "我姐姐在银行工作，她先生在电脑公司工作。",
+     "pinyin": "Wǒ jiě jie zài yín háng gōng zuò tā xiān sheng zài diàn nǎo gōng sī gōng zuò",
+     "en": "My older sister works at a bank, and her husband works at a computer company.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "r4",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": []
+    },
+    {
+     "trad": "我姊姊在銀行工作，她先生在電腦公司工作。",
+     "simp": "我姐姐在银行工作，她先生在电脑公司工作。",
+     "pinyin": "Wǒ jiě jie zài yín háng gōng zuò tā xiān sheng zài diàn nǎo gōng sī gōng zuò",
+     "en": "My older sister works at a bank, and her husband works at a computer company.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "d4",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L03 她不是學生 · prep",
+     "words": []
+    }
+   ],
+   "audio": null
   },
   {
    "id": "pb-ta-xi-huan-xiao-hai-zi-ta-shuo-jiao-shu-bu-lei-她喜欢小孩子她说教书不累",
@@ -29035,7 +30220,32 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "她",
+     "simp": "她",
+     "pinyin": "tā",
+     "en": "she"
+    },
+    {
+     "trad": "在",
+     "simp": "在",
+     "pinyin": "zài",
+     "en": "at"
+    },
+    {
+     "trad": "哪裡",
+     "simp": "哪里",
+     "pinyin": "nǎlǐ",
+     "en": "where (said ná lǐ)"
+    },
+    {
+     "trad": "工作",
+     "simp": "工作",
+     "pinyin": "gōngzuò",
+     "en": "to work"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l04/audio/r3.mp3",
@@ -31434,6 +32644,75 @@
    }
   },
   {
+   "id": "pb-wo-bu-shi-xue-sheng-我不是学生",
+   "kind": "phrase",
+   "trad": "我不是學生。",
+   "simp": "我不是学生。",
+   "pinyin": "wǒ bú shì xuéshēng",
+   "pinyinPlain": "wobushixuesheng",
+   "senses": [
+    {
+     "id": "i-m-not-a-student",
+     "gloss": "I’m not a student.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l03",
+       "kind": "textbook",
+       "title": "Lesson 03 · She Is Not a Student 她不是學生",
+       "short": "L03 她不是學生 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:40-05:00",
+       "href": "#/lesson/lm_b1_l03",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Your turn",
+       "itemId": "y7",
+       "group": "",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "I"
+    },
+    {
+     "trad": "不是",
+     "simp": "不是",
+     "pinyin": "bú shì",
+     "en": "am not"
+    },
+    {
+     "trad": "學生",
+     "simp": "学生",
+     "pinyin": "xuéshēng",
+     "en": "student"
+    }
+   ],
+   "examples": [
+    {
+     "trad": "我不是學生。我叫田佳森。",
+     "simp": "我不是学生。我叫田佳森。",
+     "pinyin": "Wǒ bú shì xué shēng Wǒ jiào Tián Jiā sēn",
+     "en": "I’m not a student. I’m Tian Jiasen.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "y1",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L03 她不是學生 · prep",
+     "words": []
+    }
+   ],
+   "audio": null
+  },
+  {
    "id": "pb-wo-bu-shi-xue-sheng-wo-jiao-tian-jia-sen-我不是学生我叫田佳森",
    "kind": "phrase",
    "trad": "我不是學生。我叫田佳森。",
@@ -32051,7 +33330,32 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "我姊姊",
+     "simp": "我姐姐",
+     "pinyin": "wǒ jiějie",
+     "en": "my older sister"
+    },
+    {
+     "trad": "在",
+     "simp": "在",
+     "pinyin": "zài",
+     "en": "at"
+    },
+    {
+     "trad": "銀行",
+     "simp": "银行",
+     "pinyin": "yínháng",
+     "en": "bank"
+    },
+    {
+     "trad": "工作",
+     "simp": "工作",
+     "pinyin": "gōngzuò",
+     "en": "to work"
+    }
+   ],
    "examples": [
     {
      "trad": "我姊姊在銀行工作，她先生在電腦公司工作。",
@@ -32856,7 +34160,44 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "I"
+    },
+    {
+     "trad": "沒有",
+     "simp": "没有",
+     "pinyin": "méiyǒu",
+     "en": "not have"
+    },
+    {
+     "trad": "弟弟",
+     "simp": "弟弟",
+     "pinyin": "dìdi",
+     "en": "younger brother"
+    },
+    {
+     "trad": "也",
+     "simp": "也",
+     "pinyin": "yě",
+     "en": "also"
+    },
+    {
+     "trad": "沒有",
+     "simp": "没有",
+     "pinyin": "méiyǒu",
+     "en": "not have"
+    },
+    {
+     "trad": "妹妹",
+     "simp": "妹妹",
+     "pinyin": "mèimei",
+     "en": "younger sister"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l02/audio/y6.mp3",
@@ -32895,7 +34236,68 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "I"
+    },
+    {
+     "trad": "沒有",
+     "simp": "没有",
+     "pinyin": "méiyǒu",
+     "en": "not have"
+    },
+    {
+     "trad": "哥哥",
+     "simp": "哥哥",
+     "pinyin": "gēge",
+     "en": "older brother"
+    },
+    {
+     "trad": "也",
+     "simp": "也",
+     "pinyin": "yě",
+     "en": "also"
+    },
+    {
+     "trad": "沒有",
+     "simp": "没有",
+     "pinyin": "méiyǒu",
+     "en": "not have"
+    },
+    {
+     "trad": "弟弟",
+     "simp": "弟弟",
+     "pinyin": "dìdi",
+     "en": "younger brother"
+    },
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "I"
+    },
+    {
+     "trad": "只有",
+     "simp": "只有",
+     "pinyin": "zhǐyǒu",
+     "en": "only have"
+    },
+    {
+     "trad": "一個",
+     "simp": "一个",
+     "pinyin": "yí ge",
+     "en": "one (measure)"
+    },
+    {
+     "trad": "姊姊",
+     "simp": "姐姐",
+     "pinyin": "jiějie",
+     "en": "older sister"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l02/audio/d7.mp3",
@@ -34623,22 +36025,7 @@
     }
    ],
    "words": [],
-   "examples": [
-    {
-     "trad": "我也是美國人。",
-     "simp": "我也是美国人。",
-     "pinyin": "Wǒ yě shì Měi guó rén",
-     "en": "I’m also American.",
-     "note": "",
-     "href": "#/lesson/lm_b1_l02",
-     "sourceId": "lm_b1_l02",
-     "itemId": "y4",
-     "origin": "lesson",
-     "kind": "textbook",
-     "short": "L02 兩個弟弟 · prep",
-     "words": []
-    }
-   ],
+   "examples": [],
    "audio": {
     "src": "lessons/mftgu_s1_l04/audio/Np5.mp3",
     "label": "我也是 · ⚡ natural",
@@ -34676,7 +36063,32 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "I"
+    },
+    {
+     "trad": "也",
+     "simp": "也",
+     "pinyin": "yě",
+     "en": "also"
+    },
+    {
+     "trad": "是",
+     "simp": "是",
+     "pinyin": "shì",
+     "en": "to be"
+    },
+    {
+     "trad": "美國人",
+     "simp": "美国人",
+     "pinyin": "Měiguó rén",
+     "en": "American"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l02/audio/y4.mp3",
@@ -35143,7 +36555,38 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "I"
+    },
+    {
+     "trad": "也",
+     "simp": "也",
+     "pinyin": "yě",
+     "en": "also"
+    },
+    {
+     "trad": "有",
+     "simp": "有",
+     "pinyin": "yǒu",
+     "en": "to have"
+    },
+    {
+     "trad": "一個",
+     "simp": "一个",
+     "pinyin": "yí ge",
+     "en": "one (measure)"
+    },
+    {
+     "trad": "姊姊",
+     "simp": "姐姐",
+     "pinyin": "jiějie",
+     "en": "older sister"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l03/audio/r3.mp3",
@@ -35440,7 +36883,32 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "I"
+    },
+    {
+     "trad": "有",
+     "simp": "有",
+     "pinyin": "yǒu",
+     "en": "to have"
+    },
+    {
+     "trad": "一個",
+     "simp": "一个",
+     "pinyin": "yí ge",
+     "en": "one (measure)"
+    },
+    {
+     "trad": "哥哥",
+     "simp": "哥哥",
+     "pinyin": "gēge",
+     "en": "older brother"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l02/audio/y5.mp3",
@@ -35495,7 +36963,56 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "I"
+    },
+    {
+     "trad": "有",
+     "simp": "有",
+     "pinyin": "yǒu",
+     "en": "to have"
+    },
+    {
+     "trad": "一個",
+     "simp": "一个",
+     "pinyin": "yí ge",
+     "en": "one (measure)"
+    },
+    {
+     "trad": "姊姊",
+     "simp": "姐姐",
+     "pinyin": "jiějie",
+     "en": "older sister"
+    },
+    {
+     "trad": "兩個",
+     "simp": "两个",
+     "pinyin": "liǎng ge",
+     "en": "two (measure)"
+    },
+    {
+     "trad": "弟弟",
+     "simp": "弟弟",
+     "pinyin": "dìdi",
+     "en": "younger brother"
+    },
+    {
+     "trad": "妳",
+     "simp": "你",
+     "pinyin": "nǐ",
+     "en": "you"
+    },
+    {
+     "trad": "呢",
+     "simp": "呢",
+     "pinyin": "ne",
+     "en": "and you?"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l03/audio/r2.mp3",
@@ -36340,7 +37857,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v9",
        "group": "Words 1-17",
-       "note": "生 is neutral here"
+       "note": "生 is neutral and light here (not shēng)."
       }
      ]
     }
@@ -36549,7 +38066,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v15",
        "group": "Words 1-17",
-       "note": "also 孩子, 小孩子"
+       "note": "Also 孩子, 小孩子."
       }
      ]
     }
@@ -36579,20 +38096,6 @@
      "href": "#/lesson/lm_b1_l03",
      "sourceId": "lm_b1_l03",
      "itemId": "d6",
-     "origin": "lesson",
-     "kind": "textbook",
-     "short": "L03 她不是學生 · prep",
-     "words": []
-    },
-    {
-     "trad": "兩個小孩都在小學念書。",
-     "simp": "两个小孩都在小学念书。",
-     "pinyin": "Liǎng ge xiǎo hái dōu zài xiǎo xué niàn shū",
-     "en": "Both kids go to elementary school.",
-     "note": "",
-     "href": "#/lesson/lm_b1_l03",
-     "sourceId": "lm_b1_l03",
-     "itemId": "y6",
      "origin": "lesson",
      "kind": "textbook",
      "short": "L03 她不是學生 · prep",
@@ -36831,7 +38334,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v17",
        "group": "Words 1-17",
-       "note": "小 is a half-third ↓ before 學"
+       "note": "小 is a half-third before 学."
       }
      ]
     }
@@ -37894,7 +39397,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v13",
        "group": "Phrases 13",
-       "note": "also 兄弟姐妹"
+       "note": "Also written 兄弟姊妹."
       }
      ]
     }
@@ -37913,7 +39416,32 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L03 她不是學生 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "to have"
+      },
+      {
+       "trad": "兄弟姊妹",
+       "simp": "兄弟姐妹",
+       "pinyin": "xiōngdì jiěmèi",
+       "en": "siblings"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "(question particle)"
+      }
+     ]
     },
     {
      "trad": "明文，妳有兄弟姊妹嗎？",
@@ -37941,7 +39469,32 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L02 兩個弟弟 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "to have"
+      },
+      {
+       "trad": "兄弟姊妹",
+       "simp": "兄弟姐妹",
+       "pinyin": "xiōngdì jiěmèi",
+       "en": "siblings"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "(question particle)"
+      }
+     ]
     }
    ],
    "audio": {
@@ -38252,7 +39805,32 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L03 她不是學生 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "妳姊姊",
+       "simp": "你姐姐",
+       "pinyin": "nǐ jiějie",
+       "en": "your older sister"
+      },
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "to be"
+      },
+      {
+       "trad": "學生",
+       "simp": "学生",
+       "pinyin": "xuéshēng",
+       "en": "student"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "(question particle)"
+      }
+     ]
     }
    ],
    "audio": {
@@ -38658,7 +40236,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v9",
        "group": "Words 1-12",
-       "note": "half-third before verbs"
+       "note": "Goes after the subject and before the verb: 我也有一个姐姐. Half-third before verbs; 我也 is said wó yě / 我也有 → yé."
       },
       {
        "origin": "lesson",
@@ -38911,7 +40489,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v7",
        "group": "Words 1-12",
-       "note": "yī / yí / yì by context"
+       "note": "yī / yí / yì by context. Alone: yī. In 一个: yí ge (because 个 is lexically 4th-tone gè)."
       }
      ]
     }
@@ -39133,7 +40711,56 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L03 她不是學生 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "to have"
+      },
+      {
+       "trad": "一個",
+       "simp": "一个",
+       "pinyin": "yí ge",
+       "en": "one (measure)"
+      },
+      {
+       "trad": "姊姊",
+       "simp": "姐姐",
+       "pinyin": "jiějie",
+       "en": "older sister"
+      },
+      {
+       "trad": "兩個",
+       "simp": "两个",
+       "pinyin": "liǎng ge",
+       "en": "two (measure)"
+      },
+      {
+       "trad": "弟弟",
+       "simp": "弟弟",
+       "pinyin": "dìdi",
+       "en": "younger brother"
+      },
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "呢",
+       "simp": "呢",
+       "pinyin": "ne",
+       "en": "and you?"
+      }
+     ]
     },
     {
      "trad": "我也有一個姊姊。",
@@ -39147,7 +40774,38 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L03 她不是學生 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "也",
+       "simp": "也",
+       "pinyin": "yě",
+       "en": "also"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "to have"
+      },
+      {
+       "trad": "一個",
+       "simp": "一个",
+       "pinyin": "yí ge",
+       "en": "one (measure)"
+      },
+      {
+       "trad": "姊姊",
+       "simp": "姐姐",
+       "pinyin": "jiějie",
+       "en": "older sister"
+      }
+     ]
     }
    ],
    "audio": {
@@ -39333,7 +40991,32 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L03 她不是學生 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "我姊姊",
+       "simp": "我姐姐",
+       "pinyin": "wǒ jiějie",
+       "en": "my older sister"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "銀行",
+       "simp": "银行",
+       "pinyin": "yínháng",
+       "en": "bank"
+      },
+      {
+       "trad": "工作",
+       "simp": "工作",
+       "pinyin": "gōngzuò",
+       "en": "to work"
+      }
+     ]
     }
    ],
    "audio": {
@@ -40196,7 +41879,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v1",
        "group": "Words 1-12",
-       "note": "3rd: usually a half-third ↓ before the next word"
+       "note": "3rd tone: usually a half-third before the next word. 3+3 rises in 我有 / 也有 / 只有 / 你有."
       }
      ]
     }
@@ -41114,7 +42797,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v5",
        "group": "Words 1-17",
-       "note": "place word comes right after 在"
+       "note": "The place word comes right after 在, then the verb: 她在银行工作."
       }
      ]
     }
@@ -41212,53 +42895,41 @@
      ]
     },
     {
-     "trad": "妳在喝咖啡還是茶？",
-     "simp": "你在喝咖啡还是茶？",
-     "pinyin": "Nǐ zài hē kā fēi hái shì chá",
-     "en": "Are you drinking coffee or tea (right now)?",
-     "note": "还是 already makes this a question, so you don't add 吗 at the end. In Taiwan's traditional characters: 你在喝咖啡還是茶？",
-     "href": "#/practice/cp_2026_11_10_chat",
-     "sourceId": "cp_2026_11_10_chat",
-     "itemId": "s12",
-     "origin": "conversation",
-     "kind": "conversation",
-     "short": "Nov 9–10 chat",
+     "trad": "她在哪裡工作？",
+     "simp": "她在哪里工作？",
+     "pinyin": "Tā zài nǎ lǐ gōng zuò",
+     "en": "Where does she work?",
+     "note": "",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "d3",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L03 她不是學生 · prep",
      "words": [
       {
-       "trad": "妳",
-       "simp": "你",
-       "pinyin": "nǐ",
-       "en": "you"
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
       },
       {
        "trad": "在",
        "simp": "在",
        "pinyin": "zài",
-       "en": "currently; -ing"
+       "en": "at"
       },
       {
-       "trad": "喝",
-       "simp": "喝",
-       "pinyin": "hē",
-       "en": "to drink"
+       "trad": "哪裡",
+       "simp": "哪里",
+       "pinyin": "nǎlǐ",
+       "en": "where (said ná lǐ)"
       },
       {
-       "trad": "咖啡",
-       "simp": "咖啡",
-       "pinyin": "kāfēi",
-       "en": "coffee"
-      },
-      {
-       "trad": "還是",
-       "simp": "还是",
-       "pinyin": "háishì",
-       "en": "or (in questions)"
-      },
-      {
-       "trad": "茶",
-       "simp": "茶",
-       "pinyin": "chá",
-       "en": "tea"
+       "trad": "工作",
+       "simp": "工作",
+       "pinyin": "gōngzuò",
+       "en": "to work"
       }
      ]
     }
@@ -42850,7 +44521,7 @@
        "sectionTitle": "Vocabulary",
        "itemId": "v12",
        "group": "Words 1-12",
-       "note": "zh = Position 2 + fake i"
+       "note": "Used in 只有 “only have.” 只 is 3rd tone; 只有 is a 3+3 chain. zh = Position 2 + fake i."
       }
      ]
     }

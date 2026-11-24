@@ -235,6 +235,40 @@
     "pb-wo-shi-mei-guo-ren-我是美国人",
     "pb-lai-bao-bao-ju-gao-gao-来抱抱举高高"
    ]
+  },
+  {
+   "id": "textbook-l2-l3",
+   "title": "Textbook L2–L3",
+   "level": 2,
+   "start": true,
+   "blurb": "Let's Learn Mandarin Book 1, Lessons 2 and 3. Family, school, and the class sentences.",
+   "ids": [
+    "pb-ta-她",
+    "pb-bi-ye-le-毕业了",
+    "pb-jie-hun-le-结婚了",
+    "pb-ta-men-他们",
+    "pb-ta-men-她们",
+    "pb-nian-shu-念书",
+    "pb-han-和",
+    "pb-ni-you-xiong-di-jie-mei-ma-你有兄弟姐妹吗",
+    "pb-wo-you-yi-ge-jie-jie-liang-ge-di-di-ni-ne-我有一个姐姐两个弟弟你呢",
+    "pb-wo-ye-you-yi-ge-jie-jie-我也有一个姐姐",
+    "pb-ni-you-ge-ge-ma-你有哥哥吗",
+    "pb-wo-mei-you-ge-ge-ye-mei-you-di-di-wo-zhi-you-yi-ge-jie-jie-我没有哥哥也没有弟弟我只有一个姐姐",
+    "pb-wo-ye-shi-mei-guo-ren-我也是美国人",
+    "pb-ni-shi-tai-wan-ren-ma-你是台湾人吗",
+    "pb-wo-you-yi-ge-ge-ge-我有一个哥哥",
+    "pb-wo-mei-you-di-di-ye-mei-you-mei-mei-我没有弟弟也没有妹妹",
+    "pb-wo-bu-shi-xue-sheng-我不是学生",
+    "pb-ni-jie-jie-shi-xue-sheng-ma-你姐姐是学生吗",
+    "pb-ta-bu-shi-xue-sheng-ta-da-xue-bi-ye-le-她不是学生她大学毕业了",
+    "pb-ta-zai-na-li-gong-zuo-她在哪里工作",
+    "pb-wo-jie-jie-zai-yin-hang-gong-zuo-我姐姐在银行工作",
+    "pb-ta-men-you-liang-ge-hai-zi-ma-他们有两个孩子吗",
+    "pb-liang-ge-xiao-hai-dou-zai-xiao-xue-nian-shu-两个小孩都在小学念书",
+    "pb-ta-men-you-liang-ge-hai-zi-yi-ge-er-zi-yi-ge-nv-er-他们有两个孩子一个儿子一个女儿",
+    "pb-ta-xian-sheng-zai-dian-nao-gong-si-gong-zuo-她先生在电脑公司工作"
+   ]
   }
  ]
 }
