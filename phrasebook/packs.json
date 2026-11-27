@@ -269,6 +269,33 @@
     "pb-ta-men-you-liang-ge-hai-zi-yi-ge-er-zi-yi-ge-nv-er-他们有两个孩子一个儿子一个女儿",
     "pb-ta-xian-sheng-zai-dian-nao-gong-si-gong-zuo-她先生在电脑公司工作"
    ]
+  },
+  {
+   "id": "textbook-l4",
+   "title": "Textbook L4",
+   "level": 2,
+   "start": true,
+   "blurb": "Let's Learn Mandarin Book 1, Lesson 4. Occupations, and the class sentences.",
+   "ids": [
+    "pb-jiao-教",
+    "pb-fa-wen-法文",
+    "pb-jiao-shu-教书",
+    "pb-li-李",
+    "pb-qing-wen-ni-ba-ba-ma-ma-zai-na-li-gong-zuo-请问你爸爸妈妈在哪里工作",
+    "pb-wo-ba-ba-zai-dian-nao-gong-si-gong-zuo-我爸爸在电脑公司工作",
+    "pb-wo-ma-ma-shi-xiao-xue-lao-shi-我妈妈是小学老师",
+    "pb-ni-ba-ba-de-gong-zuo-mang-bu-mang-你爸爸的工作忙不忙",
+    "pb-ta-de-gong-zuo-hen-mang-他的工作很忙",
+    "pb-ta-mei-tian-dou-hen-lei-他每天都很累",
+    "pb-ni-ma-ma-ne-你妈妈呢",
+    "pb-ta-xi-huan-xiao-hai-zi-她喜欢小孩子",
+    "pb-ta-shuo-jiao-shu-bu-lei-她说教书不累",
+    "pb-wo-ba-ba-ye-shi-lao-shi-我爸爸也是老师",
+    "pb-ta-zai-da-xue-jiao-fa-wen-他在大学教法文",
+    "pb-ni-jin-tian-lei-bu-lei-你今天累不累",
+    "pb-ni-you-mei-you-dian-nao-你有没有电脑",
+    "pb-wo-xi-huan-wo-de-gong-zuo-我喜欢我的工作"
+   ]
   }
  ]
 }

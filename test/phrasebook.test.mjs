@@ -170,13 +170,13 @@ test("real index counts, merges, and conversation provenance", () => {
   assert.deepEqual(index.counts, {
     lessons: 14,
     conversations: 4,
-    entries: 550,
+    entries: 560,
     words: 249,
-    phrases: 301,
-    senses: 680,
+    phrases: 311,
+    senses: 690,
     withAudio: 452,
-    withExamples: 253,
-    withBreakdown: 175,
+    withExamples: 264,
+    withBreakdown: 189,
     multiSource: 71,
     incorrectExcluded: 1,
   });
@@ -461,6 +461,62 @@ test("Let's Learn Mandarin lessons 2 and 3 are phrasebook entries and cards", ()
   assert.equal(index.entries.some((entry) => entry.senses.some((sense) => sense.gloss.startsWith("没 goes in front of 有"))), false);
 });
 
+test("Let's Learn Mandarin lesson 4 is in the phrasebook and the cards pack", () => {
+  const index = loadIndex();
+  const packs = JSON.parse(fs.readFileSync(path.join(root, "phrasebook/packs.json"), "utf8"));
+  const pack = packs.packs.find((item) => item.id === "textbook-l4");
+  assert.ok(pack);
+  assert.equal(pack.level, 2);
+  assert.equal(pack.start, true);
+  assert.equal(pack.ids.length, 18);
+  const packed = new Set(pack.ids);
+  const elsewhere = new Set(packs.packs.filter((item) => item.id !== "textbook-l4").flatMap((item) => item.ids));
+  for (const id of pack.ids) assert.equal(elsewhere.has(id), false, id);
+  const vocab = [
+    ["爸爸", "baba"], ["妈妈", "mama"], ["老师", "laoshi"], ["忙", "mang"], ["很", "hen"],
+    ["每天", "meitian"], ["累", "lei"], ["喜欢", "xihuan"], ["小孩子", "xiaohaizi"], ["说", "shuo"],
+    ["教", "jiao"], ["法文", "fawen"], ["教书", "jiaoshu"], ["李", "li"], ["今天", "jintian"],
+  ];
+  const sentences = [
+    ["请问你爸爸妈妈在哪里工作", 5], ["我爸爸在电脑公司工作", 4], ["我妈妈是小学老师", 3],
+    ["你爸爸的工作忙不忙", 4], ["他的工作很忙", 4], ["他每天都很累", 4], ["你妈妈呢", 2],
+    ["她喜欢小孩子", 3], ["她说教书不累", 4], ["我爸爸也是老师", 4], ["他在大学教法文", 5],
+    ["你今天累不累", 3], ["你有没有电脑", 3], ["我喜欢我的工作", 4],
+  ];
+  assert.equal(vocab.length, 15);
+  assert.equal(sentences.length, 14);
+  for (const [simp, plain] of vocab) {
+    const entry = findEntry(index, simp, plain);
+    assert.ok(entry, simp);
+    assert.ok(sourceIds(entry).includes("lm_b1_l04"), simp);
+  }
+  for (const [simp, words] of sentences) {
+    const entry = findEntry(index, simp);
+    assert.ok(entry, simp);
+    assert.equal(entry.kind, "phrase", simp);
+    assert.equal(entry.words.length, words, simp);
+    assert.ok(entry.words.every((word) => word.simp && word.pinyin && word.en), simp);
+    assert.ok(sourceIds(entry).includes("lm_b1_l04"), simp);
+    assert.ok(packed.has(entry.id), simp);
+  }
+  for (const id of ["pb-jiao-教", "pb-fa-wen-法文", "pb-jiao-shu-教书", "pb-li-李", "pb-ni-ma-ma-ne-你妈妈呢"]) {
+    assert.ok(packed.has(id), id);
+  }
+  const like = findEntry(index, "喜欢", "xihuan");
+  assert.equal(like.id, "pb-xi-huan-喜欢");
+  assert.equal(like.pinyin, "xǐhuan");
+  const li = findEntry(index, "李", "li");
+  assert.equal(li.id, "pb-li-李");
+  assert.equal(li.pinyin, "lǐ");
+  assert.equal(findEntry(index, "我", "wo").id, "pb-wo-我");
+  assert.equal(findEntry(index, "你妈妈呢").id, "pb-ni-ma-ma-ne-你妈妈呢");
+  assert.equal(findEntry(index, "她喜欢小孩子").words.find((word) => word.simp === "喜欢").pinyin, "xǐhuan");
+  const on = enabledIds(packs, normalizeSettings({}));
+  assert.ok(on.includes("pb-jiao-教"));
+  assert.ok(on.includes(findEntry(index, "我爸爸在电脑公司工作").id));
+  assert.ok(on.includes("pb-ni-ma-ma-ne-你妈妈呢"));
+});
+
 test("existing lesson ids, practice route, and phrasebook route stay in place", () => {
   const diff = execSync("git diff --name-only origin/main -- lessons conversations/cp_2026_11_07/entry.json scripts/build_conversation.py standalone", { cwd: root }).toString().trim().split("\n").filter(Boolean);
   for (const file of diff) assert.ok(file === "lessons/index.json" || file.startsWith("lessons/mftgu_s1_l08/") || file.startsWith("lessons/mftgu_s1_l09/") || file.startsWith("lessons/mftgu_s1_l10/") || file.startsWith("lessons/lm_b1_l02/") || file.startsWith("lessons/lm_b1_l03/") || file.startsWith("lessons/lm_b1_l04/"), file);
@@ -486,7 +542,7 @@ test("existing lesson ids, practice route, and phrasebook route stay in place", 
   assert.match(css, /\.phrase-q,\.phrase-srcpick\{[^}]*font-size:16px/);
   assert.match(css, /\.phrase-q,\.phrase-srcpick\{[^}]*min-height:44px/);
   const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
-  assert.match(sw, /laoshi-20261126131500/);
+  assert.match(sw, /laoshi-20261127183121/);
   assert.match(sw, /phrasebook\/page\.js/);
   assert.match(sw, /cards\/page\.js/);
   for (const file of ["phrasebook/page.js", "phrasebook/page.css", "phrasebook/SCHEMA.md", "README.md"]) {

@@ -6,13 +6,13 @@
  "counts": {
   "lessons": 14,
   "conversations": 4,
-  "entries": 550,
+  "entries": 560,
   "words": 249,
-  "phrases": 301,
-  "senses": 680,
+  "phrases": 311,
+  "senses": 690,
   "withAudio": 452,
-  "withExamples": 253,
-  "withBreakdown": 175,
+  "withExamples": 264,
+  "withBreakdown": 189,
   "multiSource": 71,
   "incorrectExcluded": 1
  },
@@ -31,7 +31,7 @@
    {
     "id": "lm_b1_l04",
     "vocab": 15,
-    "lines": 17
+    "lines": 27
    },
    {
     "id": "lm_b1_l03",
@@ -1572,14 +1572,14 @@
      "words": []
     },
     {
-     "trad": "妳爸爸的工作忙不忙？",
-     "simp": "你爸爸的工作忙不忙？",
-     "pinyin": "Nǐ bà ba de gōng zuò máng bù máng",
-     "en": "Is your father’s work busy?",
+     "trad": "我爸爸也是老師，他在大學教法文。",
+     "simp": "我爸爸也是老师，他在大学教法文。",
+     "pinyin": "Wǒ bà ba yě shì lǎo shī tā zài dà xué jiāo Fǎ wén",
+     "en": "My father is also a teacher; he teaches French at a college.",
      "note": "",
      "href": "#/lesson/lm_b1_l04",
      "sourceId": "lm_b1_l04",
-     "itemId": "d3",
+     "itemId": "d7",
      "origin": "lesson",
      "kind": "textbook",
      "short": "L04 電腦公司 · prep",
@@ -5545,18 +5545,49 @@
      "words": []
     },
     {
-     "trad": "我爸爸也是老師，他在大學教法文。",
-     "simp": "我爸爸也是老师，他在大学教法文。",
-     "pinyin": "Wǒ bà ba yě shì lǎo shī tā zài dà xué jiāo Fǎ wén",
-     "en": "My father is also a teacher. He teaches French at a college. (template / from the dialogue)",
+     "trad": "他在大學教法文。",
+     "simp": "他在大学教法文。",
+     "pinyin": "tā zài dàxué jiāo Fǎwén",
+     "en": "He teaches French at a college.",
      "note": "",
      "href": "#/lesson/lm_b1_l04",
      "sourceId": "lm_b1_l04",
-     "itemId": "y6",
+     "itemId": "y13",
      "origin": "lesson",
      "kind": "textbook",
      "short": "L04 電腦公司 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "他",
+       "simp": "他",
+       "pinyin": "tā",
+       "en": "he"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "大學",
+       "simp": "大学",
+       "pinyin": "dàxué",
+       "en": "college"
+      },
+      {
+       "trad": "教",
+       "simp": "教",
+       "pinyin": "jiāo",
+       "en": "to teach"
+      },
+      {
+       "trad": "法文",
+       "simp": "法文",
+       "pinyin": "Fǎwén",
+       "en": "French (language)"
+      }
+     ]
     }
    ],
    "audio": {
@@ -6356,18 +6387,37 @@
      "words": []
     },
     {
-     "trad": "我爸爸在電腦公司工作。",
-     "simp": "我爸爸在电脑公司工作。",
-     "pinyin": "Wǒ bà ba zài diàn nǎo gōng sī gōng zuò",
-     "en": "My father works at a computer company. (template: swap in your real family)",
+     "trad": "妳有沒有電腦？",
+     "simp": "你有没有电脑？",
+     "pinyin": "nǐ yǒu méiyǒu diànnǎo",
+     "en": "Do you have a computer?",
      "note": "",
      "href": "#/lesson/lm_b1_l04",
      "sourceId": "lm_b1_l04",
-     "itemId": "y1",
+     "itemId": "y15",
      "origin": "lesson",
      "kind": "textbook",
      "short": "L04 電腦公司 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "有沒有",
+       "simp": "有没有",
+       "pinyin": "yǒu méiyǒu",
+       "en": "have or not?"
+      },
+      {
+       "trad": "電腦",
+       "simp": "电脑",
+       "pinyin": "diànnǎo",
+       "en": "computer"
+      }
+     ]
     }
    ],
    "audio": {
@@ -6984,6 +7034,45 @@
        "simp": "个",
        "pinyin": "ge",
        "en": "measure word"
+      }
+     ]
+    },
+    {
+     "trad": "他每天都很累。",
+     "simp": "他每天都很累。",
+     "pinyin": "tā měitiān dōu hěn lèi",
+     "en": "He is tired every day.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y9",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "他",
+       "simp": "他",
+       "pinyin": "tā",
+       "en": "he"
+      },
+      {
+       "trad": "每天",
+       "simp": "每天",
+       "pinyin": "měitiān",
+       "en": "every day"
+      },
+      {
+       "trad": "都",
+       "simp": "都",
+       "pinyin": "dōu",
+       "en": "all; always"
+      },
+      {
+       "trad": "很累",
+       "simp": "很累",
+       "pinyin": "hěn lèi",
+       "en": "very tired"
       }
      ]
     },
@@ -8691,6 +8780,51 @@
      "words": []
     },
     {
+     "trad": "他在大學教法文。",
+     "simp": "他在大学教法文。",
+     "pinyin": "tā zài dàxué jiāo Fǎwén",
+     "en": "He teaches French at a college.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y13",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "他",
+       "simp": "他",
+       "pinyin": "tā",
+       "en": "he"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "大學",
+       "simp": "大学",
+       "pinyin": "dàxué",
+       "en": "college"
+      },
+      {
+       "trad": "教",
+       "simp": "教",
+       "pinyin": "jiāo",
+       "en": "to teach"
+      },
+      {
+       "trad": "法文",
+       "simp": "法文",
+       "pinyin": "Fǎwén",
+       "en": "French (language)"
+      }
+     ]
+    },
+    {
      "trad": "我爸爸也是老師，他在大學教法文。",
      "simp": "我爸爸也是老师，他在大学教法文。",
      "pinyin": "Wǒ bà ba yě shì lǎo shī tā zài dà xué jiāo Fǎ wén",
@@ -10094,17 +10228,17 @@
      "words": []
     },
     {
-     "trad": "我爸爸在電腦公司工作。",
-     "simp": "我爸爸在电脑公司工作。",
-     "pinyin": "Wǒ bà ba zài diàn nǎo gōng sī gōng zuò",
-     "en": "My father works at a computer company. (template: swap in your real family)",
+     "trad": "我姊姊在銀行工作，她先生在電腦公司工作。",
+     "simp": "我姐姐在银行工作，她先生在电脑公司工作。",
+     "pinyin": "Wǒ jiě jie zài yín háng gōng zuò tā xiān sheng zài diàn nǎo gōng sī gōng zuò",
+     "en": "My older sister works at a bank, and her husband works at a computer company.",
      "note": "",
-     "href": "#/lesson/lm_b1_l04",
-     "sourceId": "lm_b1_l04",
-     "itemId": "y1",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "d4",
      "origin": "lesson",
      "kind": "textbook",
-     "short": "L04 電腦公司 · prep",
+     "short": "L03 她不是學生 · prep",
      "words": []
     }
    ],
@@ -10187,7 +10321,32 @@
      "origin": "lesson",
      "kind": "textbook",
      "short": "L04 電腦公司 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "妳爸爸",
+       "simp": "你爸爸",
+       "pinyin": "nǐ bàba",
+       "en": "your father"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "’s (possessive)"
+      },
+      {
+       "trad": "工作",
+       "simp": "工作",
+       "pinyin": "gōngzuò",
+       "en": "to work; job"
+      },
+      {
+       "trad": "忙不忙",
+       "simp": "忙不忙",
+       "pinyin": "máng bù máng",
+       "en": "busy or not?"
+      }
+     ]
     }
    ],
    "audio": {
@@ -14806,7 +14965,53 @@
     }
    ],
    "words": [],
-   "examples": [],
+   "examples": [
+    {
+     "trad": "他在大學教法文。",
+     "simp": "他在大学教法文。",
+     "pinyin": "tā zài dàxué jiāo Fǎwén",
+     "en": "He teaches French at a college.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y13",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "他",
+       "simp": "他",
+       "pinyin": "tā",
+       "en": "he"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "大學",
+       "simp": "大学",
+       "pinyin": "dàxué",
+       "en": "college"
+      },
+      {
+       "trad": "教",
+       "simp": "教",
+       "pinyin": "jiāo",
+       "en": "to teach"
+      },
+      {
+       "trad": "法文",
+       "simp": "法文",
+       "pinyin": "Fǎwén",
+       "en": "French (language)"
+      }
+     ]
+    }
+   ],
    "audio": {
     "src": "lessons/lm_b1_l04/audio/v11.mp3",
     "label": "教 · REAL",
@@ -15086,6 +15291,45 @@
      "kind": "textbook",
      "short": "L04 電腦公司 · prep",
      "words": []
+    },
+    {
+     "trad": "她說教書不累。",
+     "simp": "她说教书不累。",
+     "pinyin": "tā shuō jiāoshū bú lèi",
+     "en": "She says teaching isn’t tiring.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y11",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
+      },
+      {
+       "trad": "說",
+       "simp": "说",
+       "pinyin": "shuō",
+       "en": "to say"
+      },
+      {
+       "trad": "教書",
+       "simp": "教书",
+       "pinyin": "jiāoshū",
+       "en": "teaching (as a job)"
+      },
+      {
+       "trad": "不累",
+       "simp": "不累",
+       "pinyin": "bú lèi",
+       "en": "not tiring"
+      }
+     ]
     }
    ],
    "audio": {
@@ -15699,6 +15943,39 @@
      ]
     },
     {
+     "trad": "妳今天累不累？",
+     "simp": "你今天累不累？",
+     "pinyin": "nǐ jīntiān lèi bú lèi",
+     "en": "Are you tired today?",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y14",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "今天",
+       "simp": "今天",
+       "pinyin": "jīntiān",
+       "en": "today"
+      },
+      {
+       "trad": "累不累",
+       "simp": "累不累",
+       "pinyin": "lèi bú lèi",
+       "en": "tired or not?"
+      }
+     ]
+    },
+    {
      "trad": "妳今天也在咖啡店？",
      "simp": "你今天也在咖啡店？",
      "pinyin": "Nǐ jīn tiān yě zài kā fēi diàn",
@@ -15707,20 +15984,6 @@
      "href": "#/lesson/mftgu_s1_l07",
      "sourceId": "mftgu_s1_l07",
      "itemId": "d1",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L07 你問我為什麼",
-     "words": []
-    },
-    {
-     "trad": "但是，今天的咖啡店跟昨天的不一樣",
-     "simp": "但是，今天的咖啡店跟昨天的不一样",
-     "pinyin": "Dàn shì jīn tiān de kā fēi diàn gēn zuó tiān de bù yī yàng",
-     "en": "But today's coffee shop is different from yesterday's.",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l07",
-     "sourceId": "mftgu_s1_l07",
-     "itemId": "d3",
      "origin": "lesson",
      "kind": "podcast",
      "short": "MFTGU L07 你問我為什麼",
@@ -18240,18 +18503,43 @@
      "words": []
     },
     {
-     "trad": "我媽媽是小學老師。",
-     "simp": "我妈妈是小学老师。",
-     "pinyin": "Wǒ mā ma shì xiǎo xué lǎo shī",
-     "en": "My mother is an elementary-school teacher. (template)",
+     "trad": "我爸爸也是老師。",
+     "simp": "我爸爸也是老师。",
+     "pinyin": "wǒ bàba yě shì lǎoshī",
+     "en": "My father is also a teacher.",
      "note": "",
      "href": "#/lesson/lm_b1_l04",
      "sourceId": "lm_b1_l04",
-     "itemId": "y5",
+     "itemId": "y12",
      "origin": "lesson",
      "kind": "textbook",
      "short": "L04 電腦公司 · prep",
-     "words": []
+     "words": [
+      {
+       "trad": "我爸爸",
+       "simp": "我爸爸",
+       "pinyin": "wǒ bàba",
+       "en": "my father"
+      },
+      {
+       "trad": "也",
+       "simp": "也",
+       "pinyin": "yě",
+       "en": "also"
+      },
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "to be"
+      },
+      {
+       "trad": "老師",
+       "simp": "老师",
+       "pinyin": "lǎoshī",
+       "en": "teacher"
+      }
+     ]
     }
    ],
    "audio": {
@@ -20289,20 +20577,6 @@
      "kind": "textbook",
      "short": "L04 電腦公司 · prep",
      "words": []
-    },
-    {
-     "trad": "妳媽媽呢？",
-     "simp": "你妈妈呢？",
-     "pinyin": "Nǐ mā ma ne",
-     "en": "How about your mom?",
-     "note": "",
-     "href": "#/lesson/lm_b1_l04",
-     "sourceId": "lm_b1_l04",
-     "itemId": "d5",
-     "origin": "lesson",
-     "kind": "textbook",
-     "short": "L04 電腦公司 · prep",
-     "words": []
     }
    ],
    "audio": {
@@ -20343,7 +20617,47 @@
     }
    ],
    "words": [],
-   "examples": [],
+   "examples": [
+    {
+     "trad": "他的工作很忙。",
+     "simp": "他的工作很忙。",
+     "pinyin": "tā de gōngzuò hěn máng",
+     "en": "His work is very busy.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y8",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "他的",
+       "simp": "他的",
+       "pinyin": "tā de",
+       "en": "his"
+      },
+      {
+       "trad": "工作",
+       "simp": "工作",
+       "pinyin": "gōngzuò",
+       "en": "to work; job"
+      },
+      {
+       "trad": "很",
+       "simp": "很",
+       "pinyin": "hěn",
+       "en": "very"
+      },
+      {
+       "trad": "忙",
+       "simp": "忙",
+       "pinyin": "máng",
+       "en": "busy"
+      }
+     ]
+    }
+   ],
    "audio": {
     "src": "lessons/lm_b1_l04/audio/v4.mp3",
     "label": "忙 · REAL",
@@ -21454,18 +21768,43 @@
      "words": []
     },
     {
-     "trad": "為什麼妳每天都去咖啡店？",
-     "simp": "为什么你每天都去咖啡店？",
-     "pinyin": "Wèi shén me nǐ měi tiān dōu qù kā fēi diàn",
-     "en": "Why do you go to the coffee shop every day?",
+     "trad": "他每天都很累。",
+     "simp": "他每天都很累。",
+     "pinyin": "tā měitiān dōu hěn lèi",
+     "en": "He is tired every day.",
      "note": "",
-     "href": "#/lesson/mftgu_s1_l07",
-     "sourceId": "mftgu_s1_l07",
-     "itemId": "d7",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y9",
      "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L07 你問我為什麼",
-     "words": []
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "他",
+       "simp": "他",
+       "pinyin": "tā",
+       "en": "he"
+      },
+      {
+       "trad": "每天",
+       "simp": "每天",
+       "pinyin": "měitiān",
+       "en": "every day"
+      },
+      {
+       "trad": "都",
+       "simp": "都",
+       "pinyin": "dōu",
+       "en": "all; always"
+      },
+      {
+       "trad": "很累",
+       "simp": "很累",
+       "pinyin": "hěn lèi",
+       "en": "very tired"
+      }
+     ]
     }
    ],
    "audio": {
@@ -23290,23 +23629,29 @@
      "words": []
     },
     {
-     "trad": "她在哪裡工作？",
-     "simp": "她在哪里工作？",
-     "pinyin": "Tā zài nǎ lǐ gōng zuò",
-     "en": "Where does she work?",
+     "trad": "請問妳爸爸媽媽在哪裡工作？",
+     "simp": "请问你爸爸妈妈在哪里工作？",
+     "pinyin": "qǐngwèn nǐ bàba māma zài nǎlǐ gōngzuò",
+     "en": "May I ask, where do your father and mother work?",
      "note": "",
-     "href": "#/lesson/lm_b1_l03",
-     "sourceId": "lm_b1_l03",
-     "itemId": "d3",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y7",
      "origin": "lesson",
      "kind": "textbook",
-     "short": "L03 她不是學生 · prep",
+     "short": "L04 電腦公司 · prep",
      "words": [
       {
-       "trad": "她",
-       "simp": "她",
-       "pinyin": "tā",
-       "en": "she"
+       "trad": "請問",
+       "simp": "请问",
+       "pinyin": "qǐngwèn",
+       "en": "may I ask"
+      },
+      {
+       "trad": "妳爸爸媽媽",
+       "simp": "你爸爸妈妈",
+       "pinyin": "nǐ bàba māma",
+       "en": "your father and mother"
       },
       {
        "trad": "在",
@@ -23318,13 +23663,13 @@
        "trad": "哪裡",
        "simp": "哪里",
        "pinyin": "nǎlǐ",
-       "en": "where (said ná lǐ)"
+       "en": "where"
       },
       {
        "trad": "工作",
        "simp": "工作",
        "pinyin": "gōngzuò",
-       "en": "to work"
+       "en": "to work; job"
       }
      ]
     }
@@ -24261,7 +24606,32 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "妳爸爸",
+     "simp": "你爸爸",
+     "pinyin": "nǐ bàba",
+     "en": "your father"
+    },
+    {
+     "trad": "的",
+     "simp": "的",
+     "pinyin": "de",
+     "en": "’s (possessive)"
+    },
+    {
+     "trad": "工作",
+     "simp": "工作",
+     "pinyin": "gōngzuò",
+     "en": "to work; job"
+    },
+    {
+     "trad": "忙不忙",
+     "simp": "忙不忙",
+     "pinyin": "máng bù máng",
+     "en": "busy or not?"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l04/audio/d3.mp3",
@@ -25494,6 +25864,60 @@
    }
   },
   {
+   "id": "pb-ni-jin-tian-lei-bu-lei-你今天累不累",
+   "kind": "phrase",
+   "trad": "妳今天累不累？",
+   "simp": "你今天累不累？",
+   "pinyin": "nǐ jīntiān lèi bú lèi",
+   "pinyinPlain": "nijintianleibulei",
+   "senses": [
+    {
+     "id": "are-you-tired-today",
+     "gloss": "Are you tired today?",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l04",
+       "kind": "textbook",
+       "title": "Lesson 04 · My Father Works at a Computer Company 我爸爸在電腦公司工作",
+       "short": "L04 電腦公司 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:41-05:00",
+       "href": "#/lesson/lm_b1_l04",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Your turn",
+       "itemId": "y14",
+       "group": "",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "妳",
+     "simp": "你",
+     "pinyin": "nǐ",
+     "en": "you"
+    },
+    {
+     "trad": "今天",
+     "simp": "今天",
+     "pinyin": "jīntiān",
+     "en": "today"
+    },
+    {
+     "trad": "累不累",
+     "simp": "累不累",
+     "pinyin": "lèi bú lèi",
+     "en": "tired or not?"
+    }
+   ],
+   "examples": [],
+   "audio": null
+  },
+  {
    "id": "pb-ni-jin-tian-ye-zai-ka-fei-dian-你今天也在咖啡店",
    "kind": "phrase",
    "trad": "妳今天也在咖啡店？",
@@ -25731,7 +26155,20 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "妳媽媽",
+     "simp": "你妈妈",
+     "pinyin": "nǐ māma",
+     "en": "your mom"
+    },
+    {
+     "trad": "呢",
+     "simp": "呢",
+     "pinyin": "ne",
+     "en": "how about…?"
+    }
+   ],
    "examples": [],
    "audio": {
     "src": "lessons/lm_b1_l04/audio/d5.mp3",
@@ -27447,6 +27884,60 @@
     "label": "妳有哥哥嗎？ · REAL",
     "real": true
    }
+  },
+  {
+   "id": "pb-ni-you-mei-you-dian-nao-你有没有电脑",
+   "kind": "phrase",
+   "trad": "妳有沒有電腦？",
+   "simp": "你有没有电脑？",
+   "pinyin": "nǐ yǒu méiyǒu diànnǎo",
+   "pinyinPlain": "niyoumeiyoudiannao",
+   "senses": [
+    {
+     "id": "do-you-have-a-computer",
+     "gloss": "Do you have a computer?",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l04",
+       "kind": "textbook",
+       "title": "Lesson 04 · My Father Works at a Computer Company 我爸爸在電腦公司工作",
+       "short": "L04 電腦公司 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:41-05:00",
+       "href": "#/lesson/lm_b1_l04",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Your turn",
+       "itemId": "y15",
+       "group": "",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "妳",
+     "simp": "你",
+     "pinyin": "nǐ",
+     "en": "you"
+    },
+    {
+     "trad": "有沒有",
+     "simp": "有没有",
+     "pinyin": "yǒu méiyǒu",
+     "en": "have or not?"
+    },
+    {
+     "trad": "電腦",
+     "simp": "电脑",
+     "pinyin": "diànnǎo",
+     "en": "computer"
+    }
+   ],
+   "examples": [],
+   "audio": null
   },
   {
    "id": "pb-ni-you-xiong-di-jie-mei-ma-你有兄弟姐妹吗",
@@ -29562,6 +30053,51 @@
      "words": []
     },
     {
+     "trad": "請問妳爸爸媽媽在哪裡工作？",
+     "simp": "请问你爸爸妈妈在哪里工作？",
+     "pinyin": "qǐngwèn nǐ bàba māma zài nǎlǐ gōngzuò",
+     "en": "May I ask, where do your father and mother work?",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y7",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "請問",
+       "simp": "请问",
+       "pinyin": "qǐngwèn",
+       "en": "may I ask"
+      },
+      {
+       "trad": "妳爸爸媽媽",
+       "simp": "你爸爸妈妈",
+       "pinyin": "nǐ bàba māma",
+       "en": "your father and mother"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "哪裡",
+       "simp": "哪里",
+       "pinyin": "nǎlǐ",
+       "en": "where"
+      },
+      {
+       "trad": "工作",
+       "simp": "工作",
+       "pinyin": "gōngzuò",
+       "en": "to work; job"
+      }
+     ]
+    },
+    {
      "trad": "我姓王，請問，您貴姓？",
      "simp": "我姓王，请问，您贵姓？",
      "pinyin": "Wǒ xìng Wáng qǐng wèn nín guì xìng",
@@ -29574,20 +30110,6 @@
      "kind": "textbook",
      "short": "L02 兩個弟弟 · prep",
      "words": []
-    },
-    {
-     "trad": "我叫明文。請問，您是哪國人？",
-     "simp": "我叫明文。请问，您是哪国人？",
-     "pinyin": "Wǒ jiào Míng wén Qǐng wèn nín shì nǎ guó rén",
-     "en": "I’m Mingwen. May I ask what country you’re from?",
-     "note": "",
-     "href": "#/lesson/lm_b1_l02",
-     "sourceId": "lm_b1_l02",
-     "itemId": "r3",
-     "origin": "lesson",
-     "kind": "textbook",
-     "short": "L02 兩個弟弟 · prep",
-     "words": []
     }
    ],
    "audio": {
@@ -29595,6 +30117,87 @@
     "label": "請問 · REAL",
     "real": true
    }
+  },
+  {
+   "id": "pb-qing-wen-ni-ba-ba-ma-ma-zai-na-li-gong-zuo-请问你爸爸妈妈在哪里工作",
+   "kind": "phrase",
+   "trad": "請問妳爸爸媽媽在哪裡工作？",
+   "simp": "请问你爸爸妈妈在哪里工作？",
+   "pinyin": "qǐngwèn nǐ bàba māma zài nǎlǐ gōngzuò",
+   "pinyinPlain": "qingwennibabamamazainaligongzuo",
+   "senses": [
+    {
+     "id": "may-i-ask-where-do-your-father-and-mother-work",
+     "gloss": "May I ask, where do your father and mother work?",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l04",
+       "kind": "textbook",
+       "title": "Lesson 04 · My Father Works at a Computer Company 我爸爸在電腦公司工作",
+       "short": "L04 電腦公司 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:41-05:00",
+       "href": "#/lesson/lm_b1_l04",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Your turn",
+       "itemId": "y7",
+       "group": "",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "請問",
+     "simp": "请问",
+     "pinyin": "qǐngwèn",
+     "en": "may I ask"
+    },
+    {
+     "trad": "妳爸爸媽媽",
+     "simp": "你爸爸妈妈",
+     "pinyin": "nǐ bàba māma",
+     "en": "your father and mother"
+    },
+    {
+     "trad": "在",
+     "simp": "在",
+     "pinyin": "zài",
+     "en": "at"
+    },
+    {
+     "trad": "哪裡",
+     "simp": "哪里",
+     "pinyin": "nǎlǐ",
+     "en": "where"
+    },
+    {
+     "trad": "工作",
+     "simp": "工作",
+     "pinyin": "gōngzuò",
+     "en": "to work; job"
+    }
+   ],
+   "examples": [
+    {
+     "trad": "明文，請問，妳爸爸，媽媽在哪裡工作？",
+     "simp": "明文，请问，你爸爸，妈妈在哪里工作？",
+     "pinyin": "Míng wén qǐng wèn nǐ bà ba mā ma zài nǎ lǐ gōng zuò",
+     "en": "Mingwen, may I ask, where do your father and mother work?",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "d1",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": []
+    }
+   ],
+   "audio": null
   },
   {
    "id": "pb-qing-zai-shuo-yi-ci-请再说一次",
@@ -31568,7 +32171,47 @@
     }
    ],
    "words": [],
-   "examples": [],
+   "examples": [
+    {
+     "trad": "她說教書不累。",
+     "simp": "她说教书不累。",
+     "pinyin": "tā shuō jiāoshū bú lèi",
+     "en": "She says teaching isn’t tiring.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y11",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
+      },
+      {
+       "trad": "說",
+       "simp": "说",
+       "pinyin": "shuō",
+       "en": "to say"
+      },
+      {
+       "trad": "教書",
+       "simp": "教书",
+       "pinyin": "jiāoshū",
+       "en": "teaching (as a job)"
+      },
+      {
+       "trad": "不累",
+       "simp": "不累",
+       "pinyin": "bú lèi",
+       "en": "not tiring"
+      }
+     ]
+    }
+   ],
    "audio": {
     "src": "lessons/lm_b1_l04/audio/v10.mp3",
     "label": "說 · REAL",
@@ -31651,7 +32294,92 @@
     }
    ],
    "words": [],
-   "examples": [],
+   "examples": [
+    {
+     "trad": "他在大學教法文。",
+     "simp": "他在大学教法文。",
+     "pinyin": "tā zài dàxué jiāo Fǎwén",
+     "en": "He teaches French at a college.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y13",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "他",
+       "simp": "他",
+       "pinyin": "tā",
+       "en": "he"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "大學",
+       "simp": "大学",
+       "pinyin": "dàxué",
+       "en": "college"
+      },
+      {
+       "trad": "教",
+       "simp": "教",
+       "pinyin": "jiāo",
+       "en": "to teach"
+      },
+      {
+       "trad": "法文",
+       "simp": "法文",
+       "pinyin": "Fǎwén",
+       "en": "French (language)"
+      }
+     ]
+    },
+    {
+     "trad": "他每天都很累。",
+     "simp": "他每天都很累。",
+     "pinyin": "tā měitiān dōu hěn lèi",
+     "en": "He is tired every day.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y9",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "他",
+       "simp": "他",
+       "pinyin": "tā",
+       "en": "he"
+      },
+      {
+       "trad": "每天",
+       "simp": "每天",
+       "pinyin": "měitiān",
+       "en": "every day"
+      },
+      {
+       "trad": "都",
+       "simp": "都",
+       "pinyin": "dōu",
+       "en": "all; always"
+      },
+      {
+       "trad": "很累",
+       "simp": "很累",
+       "pinyin": "hěn lèi",
+       "en": "very tired"
+      }
+     ]
+    }
+   ],
    "audio": {
     "src": "lessons/lm_b1_l01/audio/v20.mp3",
     "label": "他 · REAL",
@@ -31731,6 +32459,78 @@
    "words": [],
    "examples": [
     {
+     "trad": "她喜歡小孩子。",
+     "simp": "她喜欢小孩子。",
+     "pinyin": "tā xǐhuan xiǎoháizi",
+     "en": "She likes kids.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y10",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
+      },
+      {
+       "trad": "喜歡",
+       "simp": "喜欢",
+       "pinyin": "xǐhuan",
+       "en": "to like"
+      },
+      {
+       "trad": "小孩子",
+       "simp": "小孩子",
+       "pinyin": "xiǎoháizi",
+       "en": "kids"
+      }
+     ]
+    },
+    {
+     "trad": "她說教書不累。",
+     "simp": "她说教书不累。",
+     "pinyin": "tā shuō jiāoshū bú lèi",
+     "en": "She says teaching isn’t tiring.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y11",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
+      },
+      {
+       "trad": "說",
+       "simp": "说",
+       "pinyin": "shuō",
+       "en": "to say"
+      },
+      {
+       "trad": "教書",
+       "simp": "教书",
+       "pinyin": "jiāoshū",
+       "en": "teaching (as a job)"
+      },
+      {
+       "trad": "不累",
+       "simp": "不累",
+       "pinyin": "bú lèi",
+       "en": "not tiring"
+      }
+     ]
+    },
+    {
      "trad": "她不是學生，她大學畢業了。",
      "simp": "她不是学生，她大学毕业了。",
      "pinyin": "Tā bú shì xué shēng tā dà xué bì yè le",
@@ -31778,84 +32578,6 @@
        "simp": "毕业了",
        "pinyin": "bìyè le",
        "en": "graduated"
-      }
-     ]
-    },
-    {
-     "trad": "她在哪裡工作？",
-     "simp": "她在哪里工作？",
-     "pinyin": "Tā zài nǎ lǐ gōng zuò",
-     "en": "Where does she work?",
-     "note": "",
-     "href": "#/lesson/lm_b1_l03",
-     "sourceId": "lm_b1_l03",
-     "itemId": "d3",
-     "origin": "lesson",
-     "kind": "textbook",
-     "short": "L03 她不是學生 · prep",
-     "words": [
-      {
-       "trad": "她",
-       "simp": "她",
-       "pinyin": "tā",
-       "en": "she"
-      },
-      {
-       "trad": "在",
-       "simp": "在",
-       "pinyin": "zài",
-       "en": "at"
-      },
-      {
-       "trad": "哪裡",
-       "simp": "哪里",
-       "pinyin": "nǎlǐ",
-       "en": "where (said ná lǐ)"
-      },
-      {
-       "trad": "工作",
-       "simp": "工作",
-       "pinyin": "gōngzuò",
-       "en": "to work"
-      }
-     ]
-    },
-    {
-     "trad": "她在哪裡工作？",
-     "simp": "她在哪里工作？",
-     "pinyin": "Tā zài nǎ lǐ gōng zuò",
-     "en": "Where does she work?",
-     "note": "",
-     "href": "#/lesson/lm_b1_l03",
-     "sourceId": "lm_b1_l03",
-     "itemId": "y3",
-     "origin": "lesson",
-     "kind": "textbook",
-     "short": "L03 她不是學生 · prep",
-     "words": [
-      {
-       "trad": "她",
-       "simp": "她",
-       "pinyin": "tā",
-       "en": "she"
-      },
-      {
-       "trad": "在",
-       "simp": "在",
-       "pinyin": "zài",
-       "en": "at"
-      },
-      {
-       "trad": "哪裡",
-       "simp": "哪里",
-       "pinyin": "nǎlǐ",
-       "en": "where (said ná lǐ)"
-      },
-      {
-       "trad": "工作",
-       "simp": "工作",
-       "pinyin": "gōngzuò",
-       "en": "to work"
       }
      ]
     }
@@ -31953,6 +32675,95 @@
     "label": "她不是學生，她大學畢業了。 · REAL",
     "real": true
    }
+  },
+  {
+   "id": "pb-ta-de-gong-zuo-hen-mang-他的工作很忙",
+   "kind": "phrase",
+   "trad": "他的工作很忙。",
+   "simp": "他的工作很忙。",
+   "pinyin": "tā de gōngzuò hěn máng",
+   "pinyinPlain": "tadegongzuohenmang",
+   "senses": [
+    {
+     "id": "his-work-is-very-busy",
+     "gloss": "His work is very busy.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l04",
+       "kind": "textbook",
+       "title": "Lesson 04 · My Father Works at a Computer Company 我爸爸在電腦公司工作",
+       "short": "L04 電腦公司 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:41-05:00",
+       "href": "#/lesson/lm_b1_l04",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Your turn",
+       "itemId": "y8",
+       "group": "",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "他的",
+     "simp": "他的",
+     "pinyin": "tā de",
+     "en": "his"
+    },
+    {
+     "trad": "工作",
+     "simp": "工作",
+     "pinyin": "gōngzuò",
+     "en": "to work; job"
+    },
+    {
+     "trad": "很",
+     "simp": "很",
+     "pinyin": "hěn",
+     "en": "very"
+    },
+    {
+     "trad": "忙",
+     "simp": "忙",
+     "pinyin": "máng",
+     "en": "busy"
+    }
+   ],
+   "examples": [
+    {
+     "trad": "他的工作很忙，他每天都很累。",
+     "simp": "他的工作很忙，他每天都很累。",
+     "pinyin": "Tā de gōng zuò hěn máng tā měi tiān dōu hěn lèi",
+     "en": "His work is very busy; he’s tired every day.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "d4",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": []
+    },
+    {
+     "trad": "他的工作很忙，他每天都很累。",
+     "simp": "他的工作很忙，他每天都很累。",
+     "pinyin": "Tā de gōng zuò hěn máng tā měi tiān dōu hěn lèi",
+     "en": "His work is very busy. He is tired every day.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y3",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": []
+    }
+   ],
+   "audio": null
   },
   {
    "id": "pb-ta-de-gong-zuo-hen-mang-ta-mei-tian-dou-hen-lei-他的工作很忙他每天都很累",
@@ -32426,6 +33237,95 @@
    "audio": null
   },
   {
+   "id": "pb-ta-mei-tian-dou-hen-lei-他每天都很累",
+   "kind": "phrase",
+   "trad": "他每天都很累。",
+   "simp": "他每天都很累。",
+   "pinyin": "tā měitiān dōu hěn lèi",
+   "pinyinPlain": "tameitiandouhenlei",
+   "senses": [
+    {
+     "id": "he-is-tired-every-day",
+     "gloss": "He is tired every day.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l04",
+       "kind": "textbook",
+       "title": "Lesson 04 · My Father Works at a Computer Company 我爸爸在電腦公司工作",
+       "short": "L04 電腦公司 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:41-05:00",
+       "href": "#/lesson/lm_b1_l04",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Your turn",
+       "itemId": "y9",
+       "group": "",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "他",
+     "simp": "他",
+     "pinyin": "tā",
+     "en": "he"
+    },
+    {
+     "trad": "每天",
+     "simp": "每天",
+     "pinyin": "měitiān",
+     "en": "every day"
+    },
+    {
+     "trad": "都",
+     "simp": "都",
+     "pinyin": "dōu",
+     "en": "all; always"
+    },
+    {
+     "trad": "很累",
+     "simp": "很累",
+     "pinyin": "hěn lèi",
+     "en": "very tired"
+    }
+   ],
+   "examples": [
+    {
+     "trad": "他的工作很忙，他每天都很累。",
+     "simp": "他的工作很忙，他每天都很累。",
+     "pinyin": "Tā de gōng zuò hěn máng tā měi tiān dōu hěn lèi",
+     "en": "His work is very busy; he’s tired every day.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "d4",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": []
+    },
+    {
+     "trad": "他的工作很忙，他每天都很累。",
+     "simp": "他的工作很忙，他每天都很累。",
+     "pinyin": "Tā de gōng zuò hěn máng tā měi tiān dōu hěn lèi",
+     "en": "His work is very busy. He is tired every day.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y3",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": []
+    }
+   ],
+   "audio": null
+  },
+  {
    "id": "pb-ta-men-他们",
    "kind": "word",
    "trad": "他們",
@@ -32859,6 +33759,81 @@
    }
   },
   {
+   "id": "pb-ta-shuo-jiao-shu-bu-lei-她说教书不累",
+   "kind": "phrase",
+   "trad": "她說教書不累。",
+   "simp": "她说教书不累。",
+   "pinyin": "tā shuō jiāoshū bú lèi",
+   "pinyinPlain": "tashuojiaoshubulei",
+   "senses": [
+    {
+     "id": "she-says-teaching-isn-t-tiring",
+     "gloss": "She says teaching isn’t tiring.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l04",
+       "kind": "textbook",
+       "title": "Lesson 04 · My Father Works at a Computer Company 我爸爸在電腦公司工作",
+       "short": "L04 電腦公司 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:41-05:00",
+       "href": "#/lesson/lm_b1_l04",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Your turn",
+       "itemId": "y11",
+       "group": "",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "她",
+     "simp": "她",
+     "pinyin": "tā",
+     "en": "she"
+    },
+    {
+     "trad": "說",
+     "simp": "说",
+     "pinyin": "shuō",
+     "en": "to say"
+    },
+    {
+     "trad": "教書",
+     "simp": "教书",
+     "pinyin": "jiāoshū",
+     "en": "teaching (as a job)"
+    },
+    {
+     "trad": "不累",
+     "simp": "不累",
+     "pinyin": "bú lèi",
+     "en": "not tiring"
+    }
+   ],
+   "examples": [
+    {
+     "trad": "她喜歡小孩子，她說教書不累。",
+     "simp": "她喜欢小孩子，她说教书不累。",
+     "pinyin": "Tā xǐ huān xiǎo hái zi tā shuō jiāo shū bú lèi",
+     "en": "She likes kids; she says teaching isn’t tiring.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "d6",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": []
+    }
+   ],
+   "audio": null
+  },
+  {
    "id": "pb-ta-ta-她他",
    "kind": "word",
    "trad": "她/他",
@@ -32987,6 +33962,75 @@
    "audio": null
   },
   {
+   "id": "pb-ta-xi-huan-xiao-hai-zi-她喜欢小孩子",
+   "kind": "phrase",
+   "trad": "她喜歡小孩子。",
+   "simp": "她喜欢小孩子。",
+   "pinyin": "tā xǐhuan xiǎoháizi",
+   "pinyinPlain": "taxihuanxiaohaizi",
+   "senses": [
+    {
+     "id": "she-likes-kids",
+     "gloss": "She likes kids.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l04",
+       "kind": "textbook",
+       "title": "Lesson 04 · My Father Works at a Computer Company 我爸爸在電腦公司工作",
+       "short": "L04 電腦公司 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:41-05:00",
+       "href": "#/lesson/lm_b1_l04",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Your turn",
+       "itemId": "y10",
+       "group": "",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "她",
+     "simp": "她",
+     "pinyin": "tā",
+     "en": "she"
+    },
+    {
+     "trad": "喜歡",
+     "simp": "喜欢",
+     "pinyin": "xǐhuan",
+     "en": "to like"
+    },
+    {
+     "trad": "小孩子",
+     "simp": "小孩子",
+     "pinyin": "xiǎoháizi",
+     "en": "kids"
+    }
+   ],
+   "examples": [
+    {
+     "trad": "她喜歡小孩子，她說教書不累。",
+     "simp": "她喜欢小孩子，她说教书不累。",
+     "pinyin": "Tā xǐ huān xiǎo hái zi tā shuō jiāo shū bú lèi",
+     "en": "She likes kids; she says teaching isn’t tiring.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "d6",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": []
+    }
+   ],
+   "audio": null
+  },
+  {
    "id": "pb-ta-xi-huan-xiao-hai-zi-ta-shuo-jiao-shu-bu-lei-她喜欢小孩子她说教书不累",
    "kind": "phrase",
    "trad": "她喜歡小孩子，她說教書不累。",
@@ -33024,6 +34068,101 @@
     "label": "她喜歡小孩子，她說教書不累。 · REAL",
     "real": true
    }
+  },
+  {
+   "id": "pb-ta-zai-da-xue-jiao-fa-wen-他在大学教法文",
+   "kind": "phrase",
+   "trad": "他在大學教法文。",
+   "simp": "他在大学教法文。",
+   "pinyin": "tā zài dàxué jiāo Fǎwén",
+   "pinyinPlain": "tazaidaxuejiaofawen",
+   "senses": [
+    {
+     "id": "he-teaches-french-at-a-college",
+     "gloss": "He teaches French at a college.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l04",
+       "kind": "textbook",
+       "title": "Lesson 04 · My Father Works at a Computer Company 我爸爸在電腦公司工作",
+       "short": "L04 電腦公司 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:41-05:00",
+       "href": "#/lesson/lm_b1_l04",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Your turn",
+       "itemId": "y13",
+       "group": "",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "他",
+     "simp": "他",
+     "pinyin": "tā",
+     "en": "he"
+    },
+    {
+     "trad": "在",
+     "simp": "在",
+     "pinyin": "zài",
+     "en": "at"
+    },
+    {
+     "trad": "大學",
+     "simp": "大学",
+     "pinyin": "dàxué",
+     "en": "college"
+    },
+    {
+     "trad": "教",
+     "simp": "教",
+     "pinyin": "jiāo",
+     "en": "to teach"
+    },
+    {
+     "trad": "法文",
+     "simp": "法文",
+     "pinyin": "Fǎwén",
+     "en": "French (language)"
+    }
+   ],
+   "examples": [
+    {
+     "trad": "我爸爸也是老師，他在大學教法文。",
+     "simp": "我爸爸也是老师，他在大学教法文。",
+     "pinyin": "Wǒ bà ba yě shì lǎo shī tā zài dà xué jiāo Fǎ wén",
+     "en": "My father is also a teacher; he teaches French at a college.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "d7",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": []
+    },
+    {
+     "trad": "我爸爸也是老師，他在大學教法文。",
+     "simp": "我爸爸也是老师，他在大学教法文。",
+     "pinyin": "Wǒ bà ba yě shì lǎo shī tā zài dà xué jiāo Fǎ wén",
+     "en": "My father is also a teacher. He teaches French at a college. (template / from the dialogue)",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y6",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": []
+    }
+   ],
+   "audio": null
   },
   {
    "id": "pb-ta-zai-na-li-gong-zuo-她在哪里工作",
@@ -35135,6 +36274,95 @@
    }
   },
   {
+   "id": "pb-wo-ba-ba-ye-shi-lao-shi-我爸爸也是老师",
+   "kind": "phrase",
+   "trad": "我爸爸也是老師。",
+   "simp": "我爸爸也是老师。",
+   "pinyin": "wǒ bàba yě shì lǎoshī",
+   "pinyinPlain": "wobabayeshilaoshi",
+   "senses": [
+    {
+     "id": "my-father-is-also-a-teacher",
+     "gloss": "My father is also a teacher.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l04",
+       "kind": "textbook",
+       "title": "Lesson 04 · My Father Works at a Computer Company 我爸爸在電腦公司工作",
+       "short": "L04 電腦公司 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:41-05:00",
+       "href": "#/lesson/lm_b1_l04",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Your turn",
+       "itemId": "y12",
+       "group": "",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "我爸爸",
+     "simp": "我爸爸",
+     "pinyin": "wǒ bàba",
+     "en": "my father"
+    },
+    {
+     "trad": "也",
+     "simp": "也",
+     "pinyin": "yě",
+     "en": "also"
+    },
+    {
+     "trad": "是",
+     "simp": "是",
+     "pinyin": "shì",
+     "en": "to be"
+    },
+    {
+     "trad": "老師",
+     "simp": "老师",
+     "pinyin": "lǎoshī",
+     "en": "teacher"
+    }
+   ],
+   "examples": [
+    {
+     "trad": "我爸爸也是老師，他在大學教法文。",
+     "simp": "我爸爸也是老师，他在大学教法文。",
+     "pinyin": "Wǒ bà ba yě shì lǎo shī tā zài dà xué jiāo Fǎ wén",
+     "en": "My father is also a teacher; he teaches French at a college.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "d7",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": []
+    },
+    {
+     "trad": "我爸爸也是老師，他在大學教法文。",
+     "simp": "我爸爸也是老师，他在大学教法文。",
+     "pinyin": "Wǒ bà ba yě shì lǎo shī tā zài dà xué jiāo Fǎ wén",
+     "en": "My father is also a teacher. He teaches French at a college. (template / from the dialogue)",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y6",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": []
+    }
+   ],
+   "audio": null
+  },
+  {
    "id": "pb-wo-ba-ba-ye-shi-lao-shi-ta-zai-da-xue-jiao-fa-wen-我爸爸也是老师他在大学教法文",
    "kind": "phrase",
    "trad": "我爸爸也是老師，他在大學教法文。",
@@ -35226,7 +36454,32 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "我爸爸",
+     "simp": "我爸爸",
+     "pinyin": "wǒ bàba",
+     "en": "my father"
+    },
+    {
+     "trad": "在",
+     "simp": "在",
+     "pinyin": "zài",
+     "en": "at"
+    },
+    {
+     "trad": "電腦公司",
+     "simp": "电脑公司",
+     "pinyin": "diànnǎo gōngsī",
+     "en": "computer company"
+    },
+    {
+     "trad": "工作",
+     "simp": "工作",
+     "pinyin": "gōngzuò",
+     "en": "to work; job"
+    }
+   ],
    "examples": [
     {
      "trad": "我爸爸在電腦公司工作，我媽媽是小學老師。",
@@ -36937,7 +38190,26 @@
      ]
     }
    ],
-   "words": [],
+   "words": [
+    {
+     "trad": "我媽媽",
+     "simp": "我妈妈",
+     "pinyin": "wǒ māma",
+     "en": "my mom"
+    },
+    {
+     "trad": "是",
+     "simp": "是",
+     "pinyin": "shì",
+     "en": "to be"
+    },
+    {
+     "trad": "小學老師",
+     "simp": "小学老师",
+     "pinyin": "xiǎoxué lǎoshī",
+     "en": "elementary-school teacher"
+    }
+   ],
    "examples": [
     {
      "trad": "我爸爸在電腦公司工作，我媽媽是小學老師。",
@@ -38687,6 +39959,66 @@
     "label": "我喜欢猫、海豚、棕色的新鞋和你。 · synthetic",
     "real": false
    }
+  },
+  {
+   "id": "pb-wo-xi-huan-wo-de-gong-zuo-我喜欢我的工作",
+   "kind": "phrase",
+   "trad": "我喜歡我的工作。",
+   "simp": "我喜欢我的工作。",
+   "pinyin": "wǒ xǐhuan wǒ de gōngzuò",
+   "pinyinPlain": "woxihuanwodegongzuo",
+   "senses": [
+    {
+     "id": "i-like-my-work",
+     "gloss": "I like my work.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "lm_b1_l04",
+       "kind": "textbook",
+       "title": "Lesson 04 · My Father Works at a Computer Company 我爸爸在電腦公司工作",
+       "short": "L04 電腦公司 · prep",
+       "source": "Textbook: Let's Learn Mandarin Book 1",
+       "date": "2026-11-17T09:41-05:00",
+       "href": "#/lesson/lm_b1_l04",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Your turn",
+       "itemId": "y16",
+       "group": "",
+       "note": ""
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "I"
+    },
+    {
+     "trad": "喜歡",
+     "simp": "喜欢",
+     "pinyin": "xǐhuan",
+     "en": "to like"
+    },
+    {
+     "trad": "我的",
+     "simp": "我的",
+     "pinyin": "wǒ de",
+     "en": "my"
+    },
+    {
+     "trad": "工作",
+     "simp": "工作",
+     "pinyin": "gōngzuò",
+     "en": "to work; job"
+    }
+   ],
+   "examples": [],
+   "audio": null
   },
   {
    "id": "pb-wo-xi-huan-wo-de-xin-zong-se-xie-zi-我喜欢我的新棕色鞋子",
@@ -41568,6 +42900,39 @@
      "kind": "textbook",
      "short": "L04 電腦公司 · prep",
      "words": []
+    },
+    {
+     "trad": "她喜歡小孩子。",
+     "simp": "她喜欢小孩子。",
+     "pinyin": "tā xǐhuan xiǎoháizi",
+     "en": "She likes kids.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y10",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
+     "words": [
+      {
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
+      },
+      {
+       "trad": "喜歡",
+       "simp": "喜欢",
+       "pinyin": "xǐhuan",
+       "en": "to like"
+      },
+      {
+       "trad": "小孩子",
+       "simp": "小孩子",
+       "pinyin": "xiǎoháizi",
+       "en": "kids"
+      }
+     ]
     }
    ],
    "audio": {
@@ -41770,20 +43135,6 @@
      "words": []
     },
     {
-     "trad": "我媽媽是小學老師。",
-     "simp": "我妈妈是小学老师。",
-     "pinyin": "Wǒ mā ma shì xiǎo xué lǎo shī",
-     "en": "My mother is an elementary-school teacher. (template)",
-     "note": "",
-     "href": "#/lesson/lm_b1_l04",
-     "sourceId": "lm_b1_l04",
-     "itemId": "y5",
-     "origin": "lesson",
-     "kind": "textbook",
-     "short": "L04 電腦公司 · prep",
-     "words": []
-    },
-    {
      "trad": "他們有兩個孩子，一個兒子，一個女兒。兩個小孩都在小學念書。",
      "simp": "他们有两个孩子，一个儿子，一个女儿。两个小孩都在小学念书。",
      "pinyin": "Tā men yǒu liǎng ge hái zi yī ge ér zi yī ge nǚ ér Liǎng ge xiǎo hái dōu zài xiǎo xué niàn shū",
@@ -41796,6 +43147,51 @@
      "kind": "textbook",
      "short": "L03 她不是學生 · prep",
      "words": []
+    },
+    {
+     "trad": "兩個小孩都在小學念書。",
+     "simp": "两个小孩都在小学念书。",
+     "pinyin": "Liǎng ge xiǎo hái dōu zài xiǎo xué niàn shū",
+     "en": "Both kids go to elementary school.",
+     "note": "",
+     "href": "#/lesson/lm_b1_l03",
+     "sourceId": "lm_b1_l03",
+     "itemId": "y6",
+     "origin": "lesson",
+     "kind": "textbook",
+     "short": "L03 她不是學生 · prep",
+     "words": [
+      {
+       "trad": "兩個小孩",
+       "simp": "两个小孩",
+       "pinyin": "liǎng ge xiǎohái",
+       "en": "both kids"
+      },
+      {
+       "trad": "都",
+       "simp": "都",
+       "pinyin": "dōu",
+       "en": "both"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "小學",
+       "simp": "小学",
+       "pinyin": "xiǎoxué",
+       "en": "elementary school"
+      },
+      {
+       "trad": "念書",
+       "simp": "念书",
+       "pinyin": "niànshū",
+       "en": "to study"
+      }
+     ]
     }
    ],
    "audio": {
@@ -42426,35 +43822,23 @@
      "words": []
     },
     {
-     "trad": "小李，妳最喜歡吃什麼？",
-     "simp": "小李，你最喜欢吃什么？",
-     "pinyin": "Xiǎo lǐ nǐ zuì xǐ huan chī shén me",
-     "en": "Xiao Li, what's your favorite thing to eat?",
+     "trad": "她喜歡小孩子。",
+     "simp": "她喜欢小孩子。",
+     "pinyin": "tā xǐhuan xiǎoháizi",
+     "en": "She likes kids.",
      "note": "",
-     "href": "#/lesson/mftgu_s1_l08",
-     "sourceId": "mftgu_s1_l08",
-     "itemId": "d1",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y10",
      "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L08 你最喜歡吃什麼",
+     "kind": "textbook",
+     "short": "L04 電腦公司 · prep",
      "words": [
       {
-       "trad": "小李",
-       "simp": "小李",
-       "pinyin": "xiáo Lǐ",
-       "en": "Xiao Li (a name)"
-      },
-      {
-       "trad": "妳",
-       "simp": "你",
-       "pinyin": "nǐ",
-       "en": "you"
-      },
-      {
-       "trad": "最",
-       "simp": "最",
-       "pinyin": "zuì",
-       "en": "most"
+       "trad": "她",
+       "simp": "她",
+       "pinyin": "tā",
+       "en": "she"
       },
       {
        "trad": "喜歡",
@@ -42463,16 +43847,10 @@
        "en": "to like"
       },
       {
-       "trad": "吃",
-       "simp": "吃",
-       "pinyin": "chī",
-       "en": "to eat"
-      },
-      {
-       "trad": "什麼",
-       "simp": "什么",
-       "pinyin": "shénme",
-       "en": "what"
+       "trad": "小孩子",
+       "simp": "小孩子",
+       "pinyin": "xiǎoháizi",
+       "en": "kids"
       }
      ]
     }
@@ -46309,23 +47687,23 @@
      ]
     },
     {
-     "trad": "她在哪裡工作？",
-     "simp": "她在哪里工作？",
-     "pinyin": "Tā zài nǎ lǐ gōng zuò",
-     "en": "Where does she work?",
+     "trad": "我爸爸在電腦公司工作。",
+     "simp": "我爸爸在电脑公司工作。",
+     "pinyin": "Wǒ bà ba zài diàn nǎo gōng sī gōng zuò",
+     "en": "My father works at a computer company. (template: swap in your real family)",
      "note": "",
-     "href": "#/lesson/lm_b1_l03",
-     "sourceId": "lm_b1_l03",
-     "itemId": "d3",
+     "href": "#/lesson/lm_b1_l04",
+     "sourceId": "lm_b1_l04",
+     "itemId": "y1",
      "origin": "lesson",
      "kind": "textbook",
-     "short": "L03 她不是學生 · prep",
+     "short": "L04 電腦公司 · prep",
      "words": [
       {
-       "trad": "她",
-       "simp": "她",
-       "pinyin": "tā",
-       "en": "she"
+       "trad": "我爸爸",
+       "simp": "我爸爸",
+       "pinyin": "wǒ bàba",
+       "en": "my father"
       },
       {
        "trad": "在",
@@ -46334,16 +47712,16 @@
        "en": "at"
       },
       {
-       "trad": "哪裡",
-       "simp": "哪里",
-       "pinyin": "nǎlǐ",
-       "en": "where (said ná lǐ)"
+       "trad": "電腦公司",
+       "simp": "电脑公司",
+       "pinyin": "diànnǎo gōngsī",
+       "en": "computer company"
       },
       {
        "trad": "工作",
        "simp": "工作",
        "pinyin": "gōngzuò",
-       "en": "to work"
+       "en": "to work; job"
       }
      ]
     }
