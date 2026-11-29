@@ -11,7 +11,7 @@ import { enabledIds } from "../cards/queue.mjs";
 import { normalizeSettings } from "../cards/settings.mjs";
 
 const root = path.resolve(import.meta.dirname, "..");
-const OLD = ["lm_b1_l01", "lm_b1_l02", "lm_b1_l03", "lm_b1_l04", "mftgu_s1_l01", "mftgu_s1_l02", "mftgu_s1_l03", "mftgu_s1_l04", "mftgu_s1_l05", "mftgu_s1_l06", "mftgu_s1_l07", "mftgu_s1_l08", "mftgu_s1_l09", "mftgu_s1_l10"];
+const OLD = ["lm_b1_l01", "lm_b1_l02", "lm_b1_l03", "lm_b1_l04", "mftgu_s1_l01", "mftgu_s1_l02", "mftgu_s1_l03", "mftgu_s1_l04", "mftgu_s1_l05", "mftgu_s1_l06", "mftgu_s1_l07", "mftgu_s1_l08", "mftgu_s1_l09", "mftgu_s1_l10", "mftgu_s1_l11"];
 
 function loadIndex() {
   return JSON.parse(fs.readFileSync(path.join(root, "phrasebook/index.json"), "utf8"));
@@ -168,16 +168,16 @@ test("real index counts, merges, and conversation provenance", () => {
   assert.equal(index.schema, 1);
   assert.equal(index.regen, "node phrasebook/build.mjs");
   assert.deepEqual(index.counts, {
-    lessons: 14,
+    lessons: 15,
     conversations: 4,
-    entries: 560,
-    words: 249,
-    phrases: 311,
-    senses: 690,
-    withAudio: 452,
-    withExamples: 264,
-    withBreakdown: 189,
-    multiSource: 71,
+    entries: 589,
+    words: 261,
+    phrases: 328,
+    senses: 721,
+    withAudio: 482,
+    withExamples: 275,
+    withBreakdown: 207,
+    multiSource: 75,
     incorrectExcluded: 1,
   });
   assert.equal(index.charMapConflicts.length, 0);
@@ -519,7 +519,7 @@ test("Let's Learn Mandarin lesson 4 is in the phrasebook and the cards pack", ()
 
 test("existing lesson ids, practice route, and phrasebook route stay in place", () => {
   const diff = execSync("git diff --name-only origin/main -- lessons conversations/cp_2026_11_07/entry.json scripts/build_conversation.py standalone", { cwd: root }).toString().trim().split("\n").filter(Boolean);
-  for (const file of diff) assert.ok(file === "lessons/index.json" || file.startsWith("lessons/mftgu_s1_l08/") || file.startsWith("lessons/mftgu_s1_l09/") || file.startsWith("lessons/mftgu_s1_l10/") || file.startsWith("lessons/lm_b1_l02/") || file.startsWith("lessons/lm_b1_l03/") || file.startsWith("lessons/lm_b1_l04/"), file);
+  for (const file of diff) assert.ok(file === "lessons/index.json" || file.startsWith("lessons/mftgu_s1_l08/") || file.startsWith("lessons/mftgu_s1_l09/") || file.startsWith("lessons/mftgu_s1_l10/") || file.startsWith("lessons/mftgu_s1_l11/") || file.startsWith("lessons/lm_b1_l02/") || file.startsWith("lessons/lm_b1_l03/") || file.startsWith("lessons/lm_b1_l04/"), file);
   const oldCatalog = JSON.parse(execSync("git show origin/main:conversations/index.json", { cwd: root }).toString());
   const nowCatalog = JSON.parse(fs.readFileSync(path.join(root, "conversations/index.json"), "utf8"));
   assert.deepEqual(nowCatalog.entries.find((e) => e.id === "cp_2026_11_07"), oldCatalog.entries.find((e) => e.id === "cp_2026_11_07"));
@@ -542,7 +542,7 @@ test("existing lesson ids, practice route, and phrasebook route stay in place", 
   assert.match(css, /\.phrase-q,\.phrase-srcpick\{[^}]*font-size:16px/);
   assert.match(css, /\.phrase-q,\.phrase-srcpick\{[^}]*min-height:44px/);
   const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
-  assert.match(sw, /laoshi-20261127183121/);
+  assert.match(sw, /laoshi-20261129140000/);
   assert.match(sw, /phrasebook\/page\.js/);
   assert.match(sw, /cards\/page\.js/);
   for (const file of ["phrasebook/page.js", "phrasebook/page.css", "phrasebook/SCHEMA.md", "README.md"]) {

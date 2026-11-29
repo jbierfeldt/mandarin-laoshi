@@ -4,20 +4,25 @@
  "regen": "node phrasebook/build.mjs",
  "description": "Words and phrases copied from lesson files and conversation entries. No extra dictionary, and no record of how well a word is known.",
  "counts": {
-  "lessons": 14,
+  "lessons": 15,
   "conversations": 4,
-  "entries": 560,
-  "words": 249,
-  "phrases": 311,
-  "senses": 690,
-  "withAudio": 452,
-  "withExamples": 264,
-  "withBreakdown": 189,
-  "multiSource": 71,
+  "entries": 589,
+  "words": 261,
+  "phrases": 328,
+  "senses": 721,
+  "withAudio": 482,
+  "withExamples": 275,
+  "withBreakdown": 207,
+  "multiSource": 75,
   "incorrectExcluded": 1
  },
  "inputs": {
   "lessons": [
+   {
+    "id": "mftgu_s1_l11",
+    "vocab": 16,
+    "lines": 27
+   },
    {
     "id": "mftgu_s1_l10",
     "vocab": 16,
@@ -126,6 +131,22 @@
  },
  "charMapConflicts": [],
  "sources": [
+  {
+   "origin": "lesson",
+   "id": "mftgu_s1_l11",
+   "kind": "podcast",
+   "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+   "short": "MFTGU L11 你不知道怎麼去",
+   "source": "Podcast: Mandarin From the Ground Up",
+   "date": "2026-11-29T08:00-05:00",
+   "href": "#/lesson/mftgu_s1_l11",
+   "script": "",
+   "sectionType": "",
+   "sectionTitle": "",
+   "itemId": "",
+   "group": "",
+   "note": ""
+  },
   {
    "origin": "lesson",
    "id": "mftgu_s1_l10",
@@ -417,6 +438,7 @@
  ],
  "charMap": {
   "來": "来",
+  "係": "系",
   "個": "个",
   "們": "们",
   "兒": "儿",
@@ -433,6 +455,7 @@
   "對": "对",
   "帥": "帅",
   "師": "师",
+  "幫": "帮",
   "幹": "干",
   "廳": "厅",
   "張": "张",
@@ -474,6 +497,7 @@
   "貓": "猫",
   "貴": "贵",
   "賣": "卖",
+  "趕": "赶",
   "車": "车",
   "辦": "办",
   "這": "这",
@@ -482,6 +506,7 @@
   "銀": "银",
   "錢": "钱",
   "開": "开",
+  "關": "关",
   "電": "电",
   "靚": "靓",
   "韓": "韩",
@@ -554,119 +579,95 @@
    "words": [],
    "examples": [
     {
-     "trad": "我當然知道啊！沒問題的！",
-     "simp": "我当然知道啊！没问题的！",
-     "pinyin": "Wǒ dāng rán zhī dào a méi wèn tí de",
-     "en": "Of course I know! No problem!",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
+     "trad": "在那裡啊！",
+     "simp": "在那里啊！",
+     "pinyin": "Zài nà lǐ a",
+     "en": "There!",
+     "note": "Show notes: “There!”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
      "itemId": "d10",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I"
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
       },
       {
-       "trad": "當然",
-       "simp": "当然",
-       "pinyin": "dāngrán",
-       "en": "of course"
-      },
-      {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "know"
+       "trad": "那裡",
+       "simp": "那里",
+       "pinyin": "nàlǐ",
+       "en": "there"
       },
       {
        "trad": "啊",
        "simp": "啊",
        "pinyin": "a",
        "en": "particle"
-      },
-      {
-       "trad": "沒問題",
-       "simp": "没问题",
-       "pinyin": "méi wèntí",
-       "en": "no problem"
-      },
-      {
-       "trad": "的",
-       "simp": "的",
-       "pinyin": "de",
-       "en": "particle"
       }
      ]
     },
     {
-     "trad": "可以啊，沒問題！",
-     "simp": "可以啊，没问题！",
-     "pinyin": "Kě yǐ a méi wèn tí",
-     "en": "Sure we can, no problem.",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d4",
+     "trad": "在哪裡啊？",
+     "simp": "在哪里啊？",
+     "pinyin": "Zài nǎ lǐ a",
+     "en": "Where?!",
+     "note": "哪裡 is 3+3: ná lǐ. Before 啊, 裡 stays low.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d9",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
-       "trad": "可以",
-       "simp": "可以",
-       "pinyin": "ké yǐ",
-       "en": "can"
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "哪裡",
+       "simp": "哪里",
+       "pinyin": "ná lǐ",
+       "en": "where"
       },
       {
        "trad": "啊",
        "simp": "啊",
        "pinyin": "a",
        "en": "particle"
-      },
-      {
-       "trad": "沒問題",
-       "simp": "没问题",
-       "pinyin": "méi wèntí",
-       "en": "no problem"
       }
      ]
     },
     {
-     "trad": "我當然知道啊！",
-     "simp": "我当然知道啊！",
-     "pinyin": "Wǒ dāng rán zhī dào a",
-     "en": "Of course I know!",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "p20",
+     "trad": "在哪裡啊？",
+     "simp": "在哪里啊？",
+     "pinyin": "Zài nǎ lǐ a",
+     "en": "Where?!",
+     "note": "哪裡 is 3+3: ná lǐ. Before 啊, 裡 stays low. 啊 after -i is often ya; the character follows the show notes (啊).",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p11",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I"
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
       },
       {
-       "trad": "當然",
-       "simp": "当然",
-       "pinyin": "dāngrán",
-       "en": "of course"
-      },
-      {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "know"
+       "trad": "哪裡",
+       "simp": "哪里",
+       "pinyin": "ná lǐ",
+       "en": "where"
       },
       {
        "trad": "啊",
@@ -2351,6 +2352,84 @@
    "words": [],
    "examples": [
     {
+     "trad": "喔？不是。不是那家",
+     "simp": "喔？不是。不是那家",
+     "pinyin": "Ō bù shì bù shì nà jiā",
+     "en": "Oh? No, it’s not. It’s not that one.",
+     "note": "不 rises before the 4th 是: bú shì.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d7",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "喔",
+       "simp": "喔",
+       "pinyin": "ō",
+       "en": "oh"
+      },
+      {
+       "trad": "不是",
+       "simp": "不是",
+       "pinyin": "bú shì",
+       "en": "no"
+      },
+      {
+       "trad": "不是",
+       "simp": "不是",
+       "pinyin": "bú shì",
+       "en": "is not"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
+      }
+     ]
+    },
+    {
+     "trad": "喔？不是。不是那家",
+     "simp": "喔？不是。不是那家",
+     "pinyin": "Ō bù shì bù shì nà jiā",
+     "en": "Oh? No, it’s not. It’s not that one.",
+     "note": "不 rises before the 4th 是: bú shì.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p8",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "喔",
+       "simp": "喔",
+       "pinyin": "ō",
+       "en": "oh"
+      },
+      {
+       "trad": "不是",
+       "simp": "不是",
+       "pinyin": "bú shì",
+       "en": "no"
+      },
+      {
+       "trad": "不是",
+       "simp": "不是",
+       "pinyin": "bú shì",
+       "en": "is not"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
+      }
+     ]
+    },
+    {
      "trad": "妳不是不會開車嗎？",
      "simp": "你不是不会开车吗？",
      "pinyin": "Nǐ bù shì bù huì kāi chē ma",
@@ -2386,114 +2465,6 @@
        "simp": "开车",
        "pinyin": "kāi chē",
        "en": "to drive"
-      },
-      {
-       "trad": "嗎",
-       "simp": "吗",
-       "pinyin": "ma",
-       "en": "question"
-      }
-     ]
-    },
-    {
-     "trad": "妳不是不會開車嗎？",
-     "simp": "你不是不会开车吗？",
-     "pinyin": "Nǐ bù shì bù huì kāi chē ma",
-     "en": "Aren’t you unable to drive?",
-     "note": "不 rises before the 4th 是 and before the 4th 會: bú shì, bú huì. Show notes: “Aren’t you unable to drive?”",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "p10",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
-     "words": [
-      {
-       "trad": "妳",
-       "simp": "你",
-       "pinyin": "nǐ",
-       "en": "you"
-      },
-      {
-       "trad": "不是",
-       "simp": "不是",
-       "pinyin": "bú shì",
-       "en": "aren’t"
-      },
-      {
-       "trad": "不會",
-       "simp": "不会",
-       "pinyin": "bú huì",
-       "en": "unable to"
-      },
-      {
-       "trad": "開車",
-       "simp": "开车",
-       "pinyin": "kāi chē",
-       "en": "to drive"
-      },
-      {
-       "trad": "嗎",
-       "simp": "吗",
-       "pinyin": "ma",
-       "en": "question"
-      }
-     ]
-    },
-    {
-     "trad": "我開車？不是妳要開的嗎？",
-     "simp": "我开车？不是你要开的吗？",
-     "pinyin": "Wǒ kāi chē bù shì nǐ yào kāi de ma",
-     "en": "Me, drive? Aren't you the one who's going to drive?",
-     "note": "不是…嗎 expects yes: aren't you the one who is going to drive? 的 makes 開的 “the one who drives.” 不 rises before the 4th 是: bú shì.",
-     "href": "#/lesson/mftgu_s1_l09",
-     "sourceId": "mftgu_s1_l09",
-     "itemId": "d12",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L09 不是你要開的嗎",
-     "words": [
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I"
-      },
-      {
-       "trad": "開車",
-       "simp": "开车",
-       "pinyin": "kāi chē",
-       "en": "to drive"
-      },
-      {
-       "trad": "不是",
-       "simp": "不是",
-       "pinyin": "bú shì",
-       "en": "is not"
-      },
-      {
-       "trad": "妳",
-       "simp": "你",
-       "pinyin": "nǐ",
-       "en": "you"
-      },
-      {
-       "trad": "要",
-       "simp": "要",
-       "pinyin": "yào",
-       "en": "going to"
-      },
-      {
-       "trad": "開",
-       "simp": "开",
-       "pinyin": "kāi",
-       "en": "to drive"
-      },
-      {
-       "trad": "的",
-       "simp": "的",
-       "pinyin": "de",
-       "en": "the one who"
       },
       {
        "trad": "嗎",
@@ -2780,6 +2751,306 @@
    }
   },
   {
+   "id": "pb-bu-yong-le-不用了",
+   "kind": "word",
+   "trad": "不用了",
+   "simp": "不用了",
+   "pinyin": "bù yòng le",
+   "pinyinPlain": "buyongle",
+   "senses": [
+    {
+     "id": "don-t-bother",
+     "gloss": "don’t bother",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v7",
+       "group": "",
+       "note": "Say bú yòng le. Show notes: literally “don’t use.” 了 says there is no need anymore."
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [
+    {
+     "trad": "不用了，我可以的",
+     "simp": "不用了，我可以的",
+     "pinyin": "Bù yòng le wǒ kě yǐ de",
+     "en": "Don’t bother, I can do it.",
+     "note": "Show notes: “Don’t bother (literally: don't use), I can do it.” 可以 is 3+3: ké yǐ.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d5",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "不用了",
+       "simp": "不用了",
+       "pinyin": "bú yòng le",
+       "en": "don’t bother"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "可以",
+       "simp": "可以",
+       "pinyin": "ké yǐ",
+       "en": "can"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      }
+     ]
+    },
+    {
+     "trad": "不用了，我可以的",
+     "simp": "不用了，我可以的",
+     "pinyin": "Bù yòng le wǒ kě yǐ de",
+     "en": "Don’t bother, I can do it.",
+     "note": "Show notes: “Don’t bother (literally: don't use), I can do it.” 可以 is 3+3, ké yǐ, and 以 stays low before 的. 不 rises before the 4th 用.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p6",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "不用了",
+       "simp": "不用了",
+       "pinyin": "bú yòng le",
+       "en": "don’t bother"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "可以",
+       "simp": "可以",
+       "pinyin": "ké yǐ",
+       "en": "can"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      }
+     ]
+    }
+   ],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Vv7.mp3",
+    "label": "不用了 · synthetic",
+    "real": false
+   }
+  },
+  {
+   "id": "pb-bu-yong-le-wo-ke-yi-de-不用了我可以的",
+   "kind": "phrase",
+   "trad": "不用了，我可以的",
+   "simp": "不用了，我可以的",
+   "pinyin": "Bù yòng le wǒ kě yǐ de",
+   "pinyinPlain": "buyonglewokeyide",
+   "senses": [
+    {
+     "id": "don-t-bother-i-can-do-it",
+     "gloss": "Don’t bother, I can do it.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p6",
+       "group": "",
+       "note": "Show notes: “Don’t bother (literally: don't use), I can do it.” 可以 is 3+3, ké yǐ, and 以 stays low before 的. 不 rises before the 4th 用."
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "不用了",
+     "simp": "不用了",
+     "pinyin": "bú yòng le",
+     "en": "don’t bother"
+    },
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "I"
+    },
+    {
+     "trad": "可以",
+     "simp": "可以",
+     "pinyin": "ké yǐ",
+     "en": "can"
+    },
+    {
+     "trad": "的",
+     "simp": "的",
+     "pinyin": "de",
+     "en": "particle"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np6.mp3",
+    "label": "不用了，我可以的 · ⚡ natural",
+    "real": true
+   }
+  },
+  {
+   "id": "pb-bu-zhi-dao-不知道",
+   "kind": "word",
+   "trad": "不知道",
+   "simp": "不知道",
+   "pinyin": "bù zhī dào",
+   "pinyinPlain": "buzhidao",
+   "senses": [
+    {
+     "id": "don-t-know",
+     "gloss": "don’t know",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v3",
+       "group": "",
+       "note": "知 is 1st, so 不 stays bù. 你不知道怎麼去 is “you don’t know how to go.”"
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [
+    {
+     "trad": "妳不知道怎麼去？",
+     "simp": "你不知道怎么去？",
+     "pinyin": "Nǐ bù zhī dào zěn me qù",
+     "en": "You don’t know how to go?",
+     "note": "知 is 1st, so 不 stays bù: bù zhīdào.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d2",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "不知道",
+       "simp": "不知道",
+       "pinyin": "bù zhīdào",
+       "en": "don’t know"
+      },
+      {
+       "trad": "怎麼",
+       "simp": "怎么",
+       "pinyin": "zěnme",
+       "en": "how"
+      },
+      {
+       "trad": "去",
+       "simp": "去",
+       "pinyin": "qù",
+       "en": "to go"
+      }
+     ]
+    },
+    {
+     "trad": "妳不知道怎麼去？",
+     "simp": "你不知道怎么去？",
+     "pinyin": "Nǐ bù zhī dào zěn me qù",
+     "en": "You don’t know how to go?",
+     "note": "知 is 1st, so 不 stays bù: bù zhīdào. 怎 stays low before neutral 麼.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p2",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "不知道",
+       "simp": "不知道",
+       "pinyin": "bù zhīdào",
+       "en": "don’t know"
+      },
+      {
+       "trad": "怎麼",
+       "simp": "怎么",
+       "pinyin": "zěnme",
+       "en": "how"
+      },
+      {
+       "trad": "去",
+       "simp": "去",
+       "pinyin": "qù",
+       "en": "to go"
+      }
+     ]
+    }
+   ],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Vv3.mp3",
+    "label": "不知道 · synthetic",
+    "real": false
+   }
+  },
+  {
    "id": "pb-cai-菜",
    "kind": "word",
    "trad": "菜",
@@ -3046,6 +3317,22 @@
      "sources": [
       {
        "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v1",
+       "group": "",
+       "note": "1+1. 餐廳在哪裡 is “where’s the restaurant?” 餐 ends in -n. 廳 starts with an aspirated t and ends in -ng."
+      },
+      {
+       "origin": "lesson",
        "id": "mftgu_s1_l08",
        "kind": "podcast",
        "title": "MFTGU L08 · What's your favorite food? 你最喜歡吃什麼？",
@@ -3066,167 +3353,161 @@
    "words": [],
    "examples": [
     {
-     "trad": "好，去餐廳吃怎麼樣？",
-     "simp": "好，去餐厅吃怎么样？",
-     "pinyin": "Hǎo qù cān tīng chī zěn me yàng",
-     "en": "OK, how about eating at a restaurant?",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l09",
-     "sourceId": "mftgu_s1_l09",
-     "itemId": "d10",
+     "trad": "欸？餐廳在哪裡……",
+     "simp": "欸？餐厅在哪里……",
+     "pinyin": "Ēi cān tīng zài nǎ lǐ",
+     "en": "Huh? Where’s the restaurant…",
+     "note": "哪裡 is 3+3: ná lǐ. 裡 is a full 3rd at the end of the line.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d1",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L09 不是你要開的嗎",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
-       "trad": "好",
-       "simp": "好",
-       "pinyin": "hǎo",
-       "en": "OK"
-      },
-      {
-       "trad": "去",
-       "simp": "去",
-       "pinyin": "qù",
-       "en": "to go"
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "huh"
       },
       {
        "trad": "餐廳",
        "simp": "餐厅",
-       "pinyin": "cān tīng",
+       "pinyin": "cāntīng",
        "en": "restaurant"
       },
       {
-       "trad": "吃",
-       "simp": "吃",
-       "pinyin": "chī",
-       "en": "to eat"
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "is located"
       },
       {
-       "trad": "怎麼樣",
-       "simp": "怎么样",
-       "pinyin": "zěnme yàng",
-       "en": "how about it"
+       "trad": "哪裡",
+       "simp": "哪里",
+       "pinyin": "ná lǐ",
+       "en": "where"
       }
      ]
     },
     {
-     "trad": "好，去餐廳吃怎麼樣？",
-     "simp": "好，去餐厅吃怎么样？",
-     "pinyin": "Hǎo qù cān tīng chī zěn me yàng",
-     "en": "OK, how about eating at a restaurant?",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l09",
-     "sourceId": "mftgu_s1_l09",
-     "itemId": "p11",
+     "trad": "好吧……欸？等一下！是左邊那家很大的餐廳嗎？",
+     "simp": "好吧……欸？等一下！是左边那家很大的餐厅吗？",
+     "pinyin": "Hǎo ba ēi děng yī xià shì zuǒ biān nà jiā hěn dà de cān tīng ma",
+     "en": "Alright… Oh? Wait a sec! Is it that really big restaurant on the left?",
+     "note": "一 is yí before the 4th 下. 家 measures restaurants.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d8",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L09 不是你要開的嗎",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
-       "trad": "好",
-       "simp": "好",
-       "pinyin": "hǎo",
-       "en": "OK"
+       "trad": "好吧",
+       "simp": "好吧",
+       "pinyin": "hǎo ba",
+       "en": "alright"
       },
       {
-       "trad": "去",
-       "simp": "去",
-       "pinyin": "qù",
-       "en": "to go"
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "oh"
+      },
+      {
+       "trad": "等一下",
+       "simp": "等一下",
+       "pinyin": "děng yí xià",
+       "en": "wait a sec"
+      },
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "is it"
+      },
+      {
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "on the left"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that"
+      },
+      {
+       "trad": "很大",
+       "simp": "很大",
+       "pinyin": "hěn dà",
+       "en": "really big"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
       },
       {
        "trad": "餐廳",
        "simp": "餐厅",
-       "pinyin": "cān tīng",
+       "pinyin": "cāntīng",
        "en": "restaurant"
       },
       {
-       "trad": "吃",
-       "simp": "吃",
-       "pinyin": "chī",
-       "en": "to eat"
-      },
-      {
-       "trad": "怎麼樣",
-       "simp": "怎么样",
-       "pinyin": "zěnme yàng",
-       "en": "how about it"
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "question"
       }
      ]
     },
     {
-     "trad": "我要去韓國餐廳，很久沒去",
-     "simp": "我要去韩国餐厅，很久没去",
-     "pinyin": "Wǒ yào qù hán guó cān tīng hěn jiǔ méi qù",
-     "en": "I'm going to a Korean restaurant. I haven't been in a long time.",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l08",
-     "sourceId": "mftgu_s1_l08",
-     "itemId": "d6",
+     "trad": "欸？餐廳在哪裡……",
+     "simp": "欸？餐厅在哪里……",
+     "pinyin": "Ēi cān tīng zài nǎ lǐ",
+     "en": "Huh? Where’s the restaurant…",
+     "note": "哪裡 is 3+3: ná lǐ. 裡 is a full 3rd at the end of the line.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p1",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L08 你最喜歡吃什麼",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I"
-      },
-      {
-       "trad": "要",
-       "simp": "要",
-       "pinyin": "yào",
-       "en": "going to"
-      },
-      {
-       "trad": "去",
-       "simp": "去",
-       "pinyin": "qù",
-       "en": "to go"
-      },
-      {
-       "trad": "韓國",
-       "simp": "韩国",
-       "pinyin": "Hán guó",
-       "en": "Korean"
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "huh"
       },
       {
        "trad": "餐廳",
        "simp": "餐厅",
-       "pinyin": "cān tīng",
+       "pinyin": "cāntīng",
        "en": "restaurant"
       },
       {
-       "trad": "很",
-       "simp": "很",
-       "pinyin": "hén",
-       "en": "very"
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "is located"
       },
       {
-       "trad": "久",
-       "simp": "久",
-       "pinyin": "jiǔ",
-       "en": "a long time"
-      },
-      {
-       "trad": "沒",
-       "simp": "没",
-       "pinyin": "méi",
-       "en": "have not"
-      },
-      {
-       "trad": "去",
-       "simp": "去",
-       "pinyin": "qù",
-       "en": "gone"
+       "trad": "哪裡",
+       "simp": "哪里",
+       "pinyin": "ná lǐ",
+       "en": "where"
       }
      ]
     }
    ],
    "audio": {
-    "src": "lessons/mftgu_s1_l08/audio/Vv9.mp3",
+    "src": "lessons/mftgu_s1_l11/audio/Vv1.mp3",
     "label": "餐廳 · synthetic",
     "real": false
    }
@@ -5837,68 +6118,17 @@
    "words": [],
    "examples": [
     {
-     "trad": "我當然知道啊！沒問題的！",
-     "simp": "我当然知道啊！没问题的！",
-     "pinyin": "Wǒ dāng rán zhī dào a méi wèn tí de",
-     "en": "Of course I know! No problem!",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d10",
+     "trad": "喔！對！就是那家！我的眼睛有問題了",
+     "simp": "喔！对！就是那家！我的眼睛有问题了",
+     "pinyin": "Ō duì jiù shì nà jiā wǒ de yǎn jīng yǒu wèn tí le",
+     "en": "Oh! Yeah! That’s the one! My eyes have a problem.",
+     "note": "Show notes: “Oh! Yeah! That’s the one! My eyes have a problem.”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d11",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
-     "words": [
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I"
-      },
-      {
-       "trad": "當然",
-       "simp": "当然",
-       "pinyin": "dāngrán",
-       "en": "of course"
-      },
-      {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "know"
-      },
-      {
-       "trad": "啊",
-       "simp": "啊",
-       "pinyin": "a",
-       "en": "particle"
-      },
-      {
-       "trad": "沒問題",
-       "simp": "没问题",
-       "pinyin": "méi wèntí",
-       "en": "no problem"
-      },
-      {
-       "trad": "的",
-       "simp": "的",
-       "pinyin": "de",
-       "en": "particle"
-      }
-     ]
-    },
-    {
-     "trad": "喔！我知道了！我們可以開我媽的車",
-     "simp": "喔！我知道了！我们可以开我妈的车",
-     "pinyin": "Ō wǒ zhī dào le wǒ men kě yǐ kāi wǒ mā de chē",
-     "en": "Oh! I got it! We can drive my mom’s car.",
-     "note": "Show notes: 我知道了 is literally closer to “I know,” and it’s what you say for “I got it!” 可以 is 3+3: ké yǐ.",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d2",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
        "trad": "喔",
@@ -5907,40 +6137,22 @@
        "en": "oh"
       },
       {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I"
+       "trad": "對",
+       "simp": "对",
+       "pinyin": "duì",
+       "en": "yeah"
       },
       {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "to know"
+       "trad": "就是",
+       "simp": "就是",
+       "pinyin": "jiùshì",
+       "en": "that’s the one"
       },
       {
-       "trad": "了",
-       "simp": "了",
-       "pinyin": "le",
-       "en": "got it"
-      },
-      {
-       "trad": "我們",
-       "simp": "我们",
-       "pinyin": "wǒmen",
-       "en": "we"
-      },
-      {
-       "trad": "可以",
-       "simp": "可以",
-       "pinyin": "ké yǐ",
-       "en": "can"
-      },
-      {
-       "trad": "開",
-       "simp": "开",
-       "pinyin": "kāi",
-       "en": "to drive"
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
       },
       {
        "trad": "我",
@@ -5949,49 +6161,148 @@
        "en": "my"
       },
       {
-       "trad": "媽",
-       "simp": "妈",
-       "pinyin": "mā",
-       "en": "mom"
-      },
-      {
        "trad": "的",
        "simp": "的",
        "pinyin": "de",
-       "en": "’s"
+       "en": "particle"
       },
       {
-       "trad": "車",
-       "simp": "车",
-       "pinyin": "chē",
-       "en": "car"
+       "trad": "眼睛",
+       "simp": "眼睛",
+       "pinyin": "yǎnjīng",
+       "en": "eyes"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "have"
+      },
+      {
+       "trad": "問題",
+       "simp": "问题",
+       "pinyin": "wèntí",
+       "en": "a problem"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "now"
       }
      ]
     },
     {
-     "trad": "沒問題的！",
-     "simp": "没问题的！",
-     "pinyin": "Méi wèn tí de",
-     "en": "No problem!",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "p21",
+     "trad": "不用了，我可以的",
+     "simp": "不用了，我可以的",
+     "pinyin": "Bù yòng le wǒ kě yǐ de",
+     "en": "Don’t bother, I can do it.",
+     "note": "Show notes: “Don’t bother (literally: don't use), I can do it.” 可以 is 3+3: ké yǐ.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d5",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
-       "trad": "沒問題",
-       "simp": "没问题",
-       "pinyin": "méi wèntí",
-       "en": "no problem"
+       "trad": "不用了",
+       "simp": "不用了",
+       "pinyin": "bú yòng le",
+       "en": "don’t bother"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "可以",
+       "simp": "可以",
+       "pinyin": "ké yǐ",
+       "en": "can"
       },
       {
        "trad": "的",
        "simp": "的",
        "pinyin": "de",
        "en": "particle"
+      }
+     ]
+    },
+    {
+     "trad": "好吧……欸？等一下！是左邊那家很大的餐廳嗎？",
+     "simp": "好吧……欸？等一下！是左边那家很大的餐厅吗？",
+     "pinyin": "Hǎo ba ēi děng yī xià shì zuǒ biān nà jiā hěn dà de cān tīng ma",
+     "en": "Alright… Oh? Wait a sec! Is it that really big restaurant on the left?",
+     "note": "一 is yí before the 4th 下. 家 measures restaurants.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d8",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "好吧",
+       "simp": "好吧",
+       "pinyin": "hǎo ba",
+       "en": "alright"
+      },
+      {
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "oh"
+      },
+      {
+       "trad": "等一下",
+       "simp": "等一下",
+       "pinyin": "děng yí xià",
+       "en": "wait a sec"
+      },
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "is it"
+      },
+      {
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "on the left"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that"
+      },
+      {
+       "trad": "很大",
+       "simp": "很大",
+       "pinyin": "hěn dà",
+       "en": "really big"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "餐廳",
+       "simp": "餐厅",
+       "pinyin": "cāntīng",
+       "en": "restaurant"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "question"
       }
      ]
     }
@@ -6120,6 +6431,199 @@
    "audio": {
     "src": "lessons/mftgu_s1_l06/audio/Vv5.mp3",
     "label": "等 · synthetic",
+    "real": false
+   }
+  },
+  {
+   "id": "pb-deng-yi-xia-等一下",
+   "kind": "word",
+   "trad": "等一下",
+   "simp": "等一下",
+   "pinyin": "děng yī xià",
+   "pinyinPlain": "dengyixia",
+   "senses": [
+    {
+     "id": "wait-a-sec",
+     "gloss": "wait a sec",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v10",
+       "group": "",
+       "note": "下 is 4th, so 一 is yí: děng yí xià. 等 stays low before that 2nd."
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [
+    {
+     "trad": "好吧……欸？等一下！是左邊那家很大的餐廳嗎？",
+     "simp": "好吧……欸？等一下！是左边那家很大的餐厅吗？",
+     "pinyin": "Hǎo ba ēi děng yī xià shì zuǒ biān nà jiā hěn dà de cān tīng ma",
+     "en": "Alright… Oh? Wait a sec! Is it that really big restaurant on the left?",
+     "note": "一 is yí before the 4th 下. 家 measures restaurants.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d8",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "好吧",
+       "simp": "好吧",
+       "pinyin": "hǎo ba",
+       "en": "alright"
+      },
+      {
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "oh"
+      },
+      {
+       "trad": "等一下",
+       "simp": "等一下",
+       "pinyin": "děng yí xià",
+       "en": "wait a sec"
+      },
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "is it"
+      },
+      {
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "on the left"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that"
+      },
+      {
+       "trad": "很大",
+       "simp": "很大",
+       "pinyin": "hěn dà",
+       "en": "really big"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "餐廳",
+       "simp": "餐厅",
+       "pinyin": "cāntīng",
+       "en": "restaurant"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "question"
+      }
+     ]
+    },
+    {
+     "trad": "好吧……欸？等一下！",
+     "simp": "好吧……欸？等一下！",
+     "pinyin": "Hǎo ba ēi děng yī xià",
+     "en": "Alright… Oh? Wait a sec!",
+     "note": "下 is 4th, so 一 is yí: děng yí xià. 等 stays low before that 2nd. 好 stays low before 吧.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p9",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "好吧",
+       "simp": "好吧",
+       "pinyin": "hǎo ba",
+       "en": "alright"
+      },
+      {
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "oh"
+      },
+      {
+       "trad": "等一下",
+       "simp": "等一下",
+       "pinyin": "děng yí xià",
+       "en": "wait a sec"
+      }
+     ]
+    },
+    {
+     "trad": "等一下就要去了",
+     "simp": "等一下就要去了",
+     "pinyin": "Děng yī xià jiù yào qù le",
+     "en": "We're going in just a second.",
+     "note": "",
+     "href": "#/lesson/mftgu_s1_l08",
+     "sourceId": "mftgu_s1_l08",
+     "itemId": "d10",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L08 你最喜歡吃什麼",
+     "words": [
+      {
+       "trad": "等一下",
+       "simp": "等一下",
+       "pinyin": "děng yí xià",
+       "en": "in a moment"
+      },
+      {
+       "trad": "就",
+       "simp": "就",
+       "pinyin": "jiù",
+       "en": "right then"
+      },
+      {
+       "trad": "要",
+       "simp": "要",
+       "pinyin": "yào",
+       "en": "going to"
+      },
+      {
+       "trad": "去",
+       "simp": "去",
+       "pinyin": "qù",
+       "en": "go"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "particle"
+      }
+     ]
+    }
+   ],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Vv10.mp3",
+    "label": "等一下 · synthetic",
     "real": false
    }
   },
@@ -7184,6 +7688,120 @@
    "words": [],
    "examples": [
     {
+     "trad": "喔！對！就是那家！我的眼睛有問題了",
+     "simp": "喔！对！就是那家！我的眼睛有问题了",
+     "pinyin": "Ō duì jiù shì nà jiā wǒ de yǎn jīng yǒu wèn tí le",
+     "en": "Oh! Yeah! That’s the one! My eyes have a problem.",
+     "note": "Show notes: “Oh! Yeah! That’s the one! My eyes have a problem.”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d11",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "喔",
+       "simp": "喔",
+       "pinyin": "ō",
+       "en": "oh"
+      },
+      {
+       "trad": "對",
+       "simp": "对",
+       "pinyin": "duì",
+       "en": "yeah"
+      },
+      {
+       "trad": "就是",
+       "simp": "就是",
+       "pinyin": "jiùshì",
+       "en": "that’s the one"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "my"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "眼睛",
+       "simp": "眼睛",
+       "pinyin": "yǎnjīng",
+       "en": "eyes"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "have"
+      },
+      {
+       "trad": "問題",
+       "simp": "问题",
+       "pinyin": "wèntí",
+       "en": "a problem"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "now"
+      }
+     ]
+    },
+    {
+     "trad": "喔！對！就是那家！",
+     "simp": "喔！对！就是那家！",
+     "pinyin": "Ō duì jiù shì nà jiā",
+     "en": "Oh! Yeah! That’s the one!",
+     "note": "Show notes: “Oh! Yeah! That’s the one!”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p13",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "喔",
+       "simp": "喔",
+       "pinyin": "ō",
+       "en": "oh"
+      },
+      {
+       "trad": "對",
+       "simp": "对",
+       "pinyin": "duì",
+       "en": "yeah"
+      },
+      {
+       "trad": "就是",
+       "simp": "就是",
+       "pinyin": "jiùshì",
+       "en": "that’s the one"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
+      }
+     ]
+    },
+    {
      "trad": "對啊，我開車去",
      "simp": "对啊，我开车去",
      "pinyin": "Duì a wǒ kāi chē qù",
@@ -7225,84 +7843,6 @@
        "simp": "去",
        "pinyin": "qù",
        "en": "there"
-      }
-     ]
-    },
-    {
-     "trad": "對啊，我開車去",
-     "simp": "对啊，我开车去",
-     "pinyin": "Duì a wǒ kāi chē qù",
-     "en": "Yeah, I'm going to drive there.",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l08",
-     "sourceId": "mftgu_s1_l08",
-     "itemId": "p10",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L08 你最喜歡吃什麼",
-     "words": [
-      {
-       "trad": "對",
-       "simp": "对",
-       "pinyin": "duì",
-       "en": "yeah"
-      },
-      {
-       "trad": "啊",
-       "simp": "啊",
-       "pinyin": "a",
-       "en": "particle"
-      },
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I"
-      },
-      {
-       "trad": "開車",
-       "simp": "开车",
-       "pinyin": "kāi chē",
-       "en": "drive"
-      },
-      {
-       "trad": "去",
-       "simp": "去",
-       "pinyin": "qù",
-       "en": "there"
-      }
-     ]
-    },
-    {
-     "trad": "對，我有。",
-     "simp": "对，我有。",
-     "pinyin": "Duì, wǒ yǒu",
-     "en": "Yes, I do.",
-     "note": "Yes, I do. 对 here means yes, or that's right. 有 means have. The thing you have, 脚, is understood from the line before. It is not stated again.",
-     "href": "#/practice/cp_2026_11_07",
-     "sourceId": "cp_2026_11_07",
-     "itemId": "s10",
-     "origin": "conversation",
-     "kind": "conversation",
-     "short": "Nov 7 · New shoes",
-     "words": [
-      {
-       "trad": "對",
-       "simp": "对",
-       "pinyin": "duì",
-       "en": "yes; correct"
-      },
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I; me"
-      },
-      {
-       "trad": "有",
-       "simp": "有",
-       "pinyin": "yǒu",
-       "en": "have (脚, feet, is understood from the line before)"
       }
      ]
     }
@@ -8371,6 +8911,70 @@
    }
   },
   {
+   "id": "pb-ei-can-ting-zai-na-li-欸餐厅在哪里",
+   "kind": "phrase",
+   "trad": "欸？餐廳在哪裡……",
+   "simp": "欸？餐厅在哪里……",
+   "pinyin": "Ēi cān tīng zài nǎ lǐ",
+   "pinyinPlain": "eicantingzainali",
+   "senses": [
+    {
+     "id": "huh-where-s-the-restaurant",
+     "gloss": "Huh? Where’s the restaurant…",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p1",
+       "group": "",
+       "note": "哪裡 is 3+3: ná lǐ. 裡 is a full 3rd at the end of the line."
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "欸",
+     "simp": "欸",
+     "pinyin": "ēi",
+     "en": "huh"
+    },
+    {
+     "trad": "餐廳",
+     "simp": "餐厅",
+     "pinyin": "cāntīng",
+     "en": "restaurant"
+    },
+    {
+     "trad": "在",
+     "simp": "在",
+     "pinyin": "zài",
+     "en": "is located"
+    },
+    {
+     "trad": "哪裡",
+     "simp": "哪里",
+     "pinyin": "ná lǐ",
+     "en": "where"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np1.mp3",
+    "label": "欸？餐廳在哪裡…… · ⚡ natural",
+    "real": true
+   }
+  },
+  {
    "id": "pb-ei-you-dong-xi-lai-le-欸有东西来了",
    "kind": "phrase",
    "trad": "欸！有東西來了！",
@@ -8843,6 +9447,112 @@
     "src": "lessons/lm_b1_l04/audio/v12.mp3",
     "label": "法文 · REAL",
     "real": true
+   }
+  },
+  {
+   "id": "pb-gan-kuai-赶快",
+   "kind": "word",
+   "trad": "趕快",
+   "simp": "赶快",
+   "pinyin": "gǎn kuài",
+   "pinyinPlain": "gankuai",
+   "senses": [
+    {
+     "id": "hurry-up",
+     "gloss": "hurry up",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v15",
+       "group": "",
+       "note": "趕 is 3rd before the 4th 快, so it stays low."
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [
+    {
+     "trad": "沒關係，趕快停車！",
+     "simp": "没关系，赶快停车！",
+     "pinyin": "Méi guān xì gǎn kuài tíng chē",
+     "en": "It’s fine, hurry up and park!",
+     "note": "Show notes: “It’s fine, hurry up and park!”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d12",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "沒關係",
+       "simp": "没关系",
+       "pinyin": "méi guānxì",
+       "en": "it’s fine"
+      },
+      {
+       "trad": "趕快",
+       "simp": "赶快",
+       "pinyin": "gǎnkuài",
+       "en": "hurry up"
+      },
+      {
+       "trad": "停車",
+       "simp": "停车",
+       "pinyin": "tíngchē",
+       "en": "park"
+      }
+     ]
+    },
+    {
+     "trad": "沒關係，趕快停車！",
+     "simp": "没关系，赶快停车！",
+     "pinyin": "Méi guān xì gǎn kuài tíng chē",
+     "en": "It’s fine, hurry up and park!",
+     "note": "Show notes: “It’s fine, hurry up and park!” 趕 stays low before 快.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p15",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "沒關係",
+       "simp": "没关系",
+       "pinyin": "méi guānxì",
+       "en": "it’s fine"
+      },
+      {
+       "trad": "趕快",
+       "simp": "赶快",
+       "pinyin": "gǎnkuài",
+       "en": "hurry up"
+      },
+      {
+       "trad": "停車",
+       "simp": "停车",
+       "pinyin": "tíngchē",
+       "en": "park"
+      }
+     ]
+    }
+   ],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Vv15.mp3",
+    "label": "趕快 · synthetic",
+    "real": false
    }
   },
   {
@@ -12286,6 +12996,114 @@
    "words": [],
    "examples": [
     {
+     "trad": "好吧……欸？等一下！是左邊那家很大的餐廳嗎？",
+     "simp": "好吧……欸？等一下！是左边那家很大的餐厅吗？",
+     "pinyin": "Hǎo ba ēi děng yī xià shì zuǒ biān nà jiā hěn dà de cān tīng ma",
+     "en": "Alright… Oh? Wait a sec! Is it that really big restaurant on the left?",
+     "note": "一 is yí before the 4th 下. 家 measures restaurants.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d8",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "好吧",
+       "simp": "好吧",
+       "pinyin": "hǎo ba",
+       "en": "alright"
+      },
+      {
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "oh"
+      },
+      {
+       "trad": "等一下",
+       "simp": "等一下",
+       "pinyin": "děng yí xià",
+       "en": "wait a sec"
+      },
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "is it"
+      },
+      {
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "on the left"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that"
+      },
+      {
+       "trad": "很大",
+       "simp": "很大",
+       "pinyin": "hěn dà",
+       "en": "really big"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "餐廳",
+       "simp": "餐厅",
+       "pinyin": "cāntīng",
+       "en": "restaurant"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "question"
+      }
+     ]
+    },
+    {
+     "trad": "好吧……欸？等一下！",
+     "simp": "好吧……欸？等一下！",
+     "pinyin": "Hǎo ba ēi děng yī xià",
+     "en": "Alright… Oh? Wait a sec!",
+     "note": "下 is 4th, so 一 is yí: děng yí xià. 等 stays low before that 2nd. 好 stays low before 吧.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p9",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "好吧",
+       "simp": "好吧",
+       "pinyin": "hǎo ba",
+       "en": "alright"
+      },
+      {
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "oh"
+      },
+      {
+       "trad": "等一下",
+       "simp": "等一下",
+       "pinyin": "děng yí xià",
+       "en": "wait a sec"
+      }
+     ]
+    },
+    {
      "trad": "好吧，那……我們走吧。妳知道怎麼去嗎？",
      "simp": "好吧，那……我们走吧。你知道怎么去吗？",
      "pinyin": "Hǎo ba nà wǒ men zǒu ba nǐ zhī dào zěn me qù ma",
@@ -12359,83 +13177,169 @@
        "en": "question"
       }
      ]
-    },
-    {
-     "trad": "好吧，那……",
-     "simp": "好吧，那……",
-     "pinyin": "Hǎo ba nà",
-     "en": "Fine…",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "p17",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
-     "words": [
-      {
-       "trad": "好吧",
-       "simp": "好吧",
-       "pinyin": "hǎo ba",
-       "en": "fine"
-      },
-      {
-       "trad": "那",
-       "simp": "那",
-       "pinyin": "nà",
-       "en": "so"
-      }
-     ]
-    },
-    {
-     "trad": "好吧，六個也很好",
-     "simp": "好吧，六个也很好",
-     "pinyin": "Hǎo ba liù ge yě hěn hǎo",
-     "en": "Okay, six is great too.",
-     "note": "",
-     "href": "#/practice/cp_2026_11_20_chat",
-     "sourceId": "cp_2026_11_20_chat",
-     "itemId": "s25",
-     "origin": "conversation",
-     "kind": "conversation",
-     "short": "Nov 20 texting",
-     "words": [
-      {
-       "trad": "好吧",
-       "simp": "好吧",
-       "pinyin": "hǎoba",
-       "en": "okay then"
-      },
-      {
-       "trad": "六",
-       "simp": "六",
-       "pinyin": "liù",
-       "en": "six"
-      },
-      {
-       "trad": "個",
-       "simp": "个",
-       "pinyin": "ge",
-       "en": "measure word"
-      },
-      {
-       "trad": "也",
-       "simp": "也",
-       "pinyin": "yě",
-       "en": "also; too"
-      },
-      {
-       "trad": "很好",
-       "simp": "很好",
-       "pinyin": "hěnhǎo",
-       "en": "very good"
-      }
-     ]
     }
    ],
    "audio": {
     "src": "lessons/mftgu_s1_l07/audio/Np16.mp3",
     "label": "好吧 · ⚡ natural",
+    "real": true
+   }
+  },
+  {
+   "id": "pb-hao-ba-ei-deng-yi-xia-好吧欸等一下",
+   "kind": "phrase",
+   "trad": "好吧……欸？等一下！",
+   "simp": "好吧……欸？等一下！",
+   "pinyin": "Hǎo ba ēi děng yī xià",
+   "pinyinPlain": "haobaeidengyixia",
+   "senses": [
+    {
+     "id": "alright-oh-wait-a-sec",
+     "gloss": "Alright… Oh? Wait a sec!",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p9",
+       "group": "",
+       "note": "下 is 4th, so 一 is yí: děng yí xià. 等 stays low before that 2nd. 好 stays low before 吧."
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "好吧",
+     "simp": "好吧",
+     "pinyin": "hǎo ba",
+     "en": "alright"
+    },
+    {
+     "trad": "欸",
+     "simp": "欸",
+     "pinyin": "ēi",
+     "en": "oh"
+    },
+    {
+     "trad": "等一下",
+     "simp": "等一下",
+     "pinyin": "děng yí xià",
+     "en": "wait a sec"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np9.mp3",
+    "label": "好吧……欸？等一下！ · ⚡ natural",
+    "real": true
+   }
+  },
+  {
+   "id": "pb-hao-ba-ei-deng-yi-xia-shi-zuo-bian-na-jia-hen-da-de-can-ting-ma-好吧欸等一下是左边那家很大的餐厅吗",
+   "kind": "phrase",
+   "trad": "好吧……欸？等一下！是左邊那家很大的餐廳嗎？",
+   "simp": "好吧……欸？等一下！是左边那家很大的餐厅吗？",
+   "pinyin": "Hǎo ba ēi děng yī xià shì zuǒ biān nà jiā hěn dà de cān tīng ma",
+   "pinyinPlain": "haobaeidengyixiashizuobiannajiahendadecantingma",
+   "senses": [
+    {
+     "id": "alright-oh-wait-a-sec-is-it-that-really-big-rest",
+     "gloss": "Alright… Oh? Wait a sec! Is it that really big restaurant on the left?",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Dialogue",
+       "itemId": "d8",
+       "group": "",
+       "note": "一 is yí before the 4th 下. 家 measures restaurants."
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "好吧",
+     "simp": "好吧",
+     "pinyin": "hǎo ba",
+     "en": "alright"
+    },
+    {
+     "trad": "欸",
+     "simp": "欸",
+     "pinyin": "ēi",
+     "en": "oh"
+    },
+    {
+     "trad": "等一下",
+     "simp": "等一下",
+     "pinyin": "děng yí xià",
+     "en": "wait a sec"
+    },
+    {
+     "trad": "是",
+     "simp": "是",
+     "pinyin": "shì",
+     "en": "is it"
+    },
+    {
+     "trad": "左邊",
+     "simp": "左边",
+     "pinyin": "zuǒbiān",
+     "en": "on the left"
+    },
+    {
+     "trad": "那家",
+     "simp": "那家",
+     "pinyin": "nà jiā",
+     "en": "that"
+    },
+    {
+     "trad": "很大",
+     "simp": "很大",
+     "pinyin": "hěn dà",
+     "en": "really big"
+    },
+    {
+     "trad": "的",
+     "simp": "的",
+     "pinyin": "de",
+     "en": "particle"
+    },
+    {
+     "trad": "餐廳",
+     "simp": "餐厅",
+     "pinyin": "cāntīng",
+     "en": "restaurant"
+    },
+    {
+     "trad": "嗎",
+     "simp": "吗",
+     "pinyin": "ma",
+     "en": "question"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Fd8.mp3",
+    "label": "好吧……欸？等一下！是左邊那家很大的餐廳嗎？ · dialogue (natural)",
     "real": true
    }
   },
@@ -14528,6 +15432,45 @@
    "audio": null
   },
   {
+   "id": "pb-jia-家",
+   "kind": "word",
+   "trad": "家",
+   "simp": "家",
+   "pinyin": "jiā",
+   "pinyinPlain": "jia",
+   "senses": [
+    {
+     "id": "measure-word-for-a-restaurant",
+     "gloss": "measure word for a restaurant",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v9",
+       "group": "",
+       "note": "Also “house” or “home.” The host says 家 does double duty, and 那家 means that restaurant without saying 餐廳."
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Vv9.mp3",
+    "label": "家 · synthetic",
+    "real": false
+   }
+  },
+  {
    "id": "pb-jia-li-家里",
    "kind": "word",
    "trad": "家裡",
@@ -16392,6 +17335,28 @@
    "pinyinPlain": "jiushi",
    "senses": [
     {
+     "id": "exactly-that-s-the-one",
+     "gloss": "exactly; that’s the one",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v11",
+       "group": "",
+       "note": "4+4. 就是那家 is “that’s the one.”"
+      }
+     ]
+    },
+    {
      "id": "just-am-simply-am",
      "gloss": "just am; simply am",
      "sources": [
@@ -16416,6 +17381,120 @@
    ],
    "words": [],
    "examples": [
+    {
+     "trad": "喔！對！就是那家！我的眼睛有問題了",
+     "simp": "喔！对！就是那家！我的眼睛有问题了",
+     "pinyin": "Ō duì jiù shì nà jiā wǒ de yǎn jīng yǒu wèn tí le",
+     "en": "Oh! Yeah! That’s the one! My eyes have a problem.",
+     "note": "Show notes: “Oh! Yeah! That’s the one! My eyes have a problem.”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d11",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "喔",
+       "simp": "喔",
+       "pinyin": "ō",
+       "en": "oh"
+      },
+      {
+       "trad": "對",
+       "simp": "对",
+       "pinyin": "duì",
+       "en": "yeah"
+      },
+      {
+       "trad": "就是",
+       "simp": "就是",
+       "pinyin": "jiùshì",
+       "en": "that’s the one"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "my"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "眼睛",
+       "simp": "眼睛",
+       "pinyin": "yǎnjīng",
+       "en": "eyes"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "have"
+      },
+      {
+       "trad": "問題",
+       "simp": "问题",
+       "pinyin": "wèntí",
+       "en": "a problem"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "now"
+      }
+     ]
+    },
+    {
+     "trad": "喔！對！就是那家！",
+     "simp": "喔！对！就是那家！",
+     "pinyin": "Ō duì jiù shì nà jiā",
+     "en": "Oh! Yeah! That’s the one!",
+     "note": "Show notes: “Oh! Yeah! That’s the one!”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p13",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "喔",
+       "simp": "喔",
+       "pinyin": "ō",
+       "en": "oh"
+      },
+      {
+       "trad": "對",
+       "simp": "对",
+       "pinyin": "duì",
+       "en": "yeah"
+      },
+      {
+       "trad": "就是",
+       "simp": "就是",
+       "pinyin": "jiùshì",
+       "en": "that’s the one"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
+      }
+     ]
+    },
     {
      "trad": "我就是挑剔",
      "simp": "我就是挑剔",
@@ -16450,7 +17529,11 @@
      ]
     }
    ],
-   "audio": null
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Vv11.mp3",
+    "label": "就是 · synthetic",
+    "real": false
+   }
   },
   {
    "id": "pb-ju-举",
@@ -17391,7 +18474,185 @@
     }
    ],
    "words": [],
-   "examples": [],
+   "examples": [
+    {
+     "trad": "妳忘記怎麼去！要不要我幫妳看？",
+     "simp": "你忘记怎么去！要不要我帮你看？",
+     "pinyin": "Nǐ wàng jì zěn me qù yào bù yào wǒ bāng nǐ kàn",
+     "en": "You forgot how to go?! Do you want me to help you look at Google Maps?",
+     "note": "不 rises before the 4th 要: yào bú yào.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d4",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "忘記",
+       "simp": "忘记",
+       "pinyin": "wàngjì",
+       "en": "forgot"
+      },
+      {
+       "trad": "怎麼",
+       "simp": "怎么",
+       "pinyin": "zěnme",
+       "en": "how"
+      },
+      {
+       "trad": "去",
+       "simp": "去",
+       "pinyin": "qù",
+       "en": "to go"
+      },
+      {
+       "trad": "要不要",
+       "simp": "要不要",
+       "pinyin": "yào bú yào",
+       "en": "do you want"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "me"
+      },
+      {
+       "trad": "幫",
+       "simp": "帮",
+       "pinyin": "bāng",
+       "en": "to help"
+      },
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look at"
+      },
+      {
+       "trad": "Google Maps",
+       "simp": "Google Maps",
+       "pinyin": "Google Maps",
+       "en": "Google Maps"
+      }
+     ]
+    },
+    {
+     "trad": "妳看左邊！是那家嗎？",
+     "simp": "你看左边！是那家吗？",
+     "pinyin": "Nǐ kàn zuǒ biān shì nà jiā ma",
+     "en": "Look to the left! Is it that one?",
+     "note": "左 stays low before 邊. Show notes: “Look to the left! Is it that one?”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d6",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look"
+      },
+      {
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "the left"
+      },
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "is it"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "question"
+      }
+     ]
+    },
+    {
+     "trad": "要不要我幫妳看？",
+     "simp": "要不要我帮你看？",
+     "pinyin": "Yào bù yào wǒ bāng nǐ kàn",
+     "en": "Do you want me to help you look at Google Maps?",
+     "note": "不 rises before the 4th 要: yào bú yào. Show notes keep “Google Maps” in the Mandarin line.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p5",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "要不要",
+       "simp": "要不要",
+       "pinyin": "yào bú yào",
+       "en": "do you want"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "me"
+      },
+      {
+       "trad": "幫",
+       "simp": "帮",
+       "pinyin": "bāng",
+       "en": "to help"
+      },
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look at"
+      },
+      {
+       "trad": "Google Maps",
+       "simp": "Google Maps",
+       "pinyin": "Google Maps",
+       "en": "Google Maps"
+      }
+     ]
+    }
+   ],
    "audio": {
     "src": "lessons/mftgu_s1_l05/audio/Vv1.mp3",
     "label": "看 · synthetic",
@@ -17761,6 +19022,84 @@
    "words": [],
    "examples": [
     {
+     "trad": "不用了，我可以的",
+     "simp": "不用了，我可以的",
+     "pinyin": "Bù yòng le wǒ kě yǐ de",
+     "en": "Don’t bother, I can do it.",
+     "note": "Show notes: “Don’t bother (literally: don't use), I can do it.” 可以 is 3+3: ké yǐ.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d5",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "不用了",
+       "simp": "不用了",
+       "pinyin": "bú yòng le",
+       "en": "don’t bother"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "可以",
+       "simp": "可以",
+       "pinyin": "ké yǐ",
+       "en": "can"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      }
+     ]
+    },
+    {
+     "trad": "不用了，我可以的",
+     "simp": "不用了，我可以的",
+     "pinyin": "Bù yòng le wǒ kě yǐ de",
+     "en": "Don’t bother, I can do it.",
+     "note": "Show notes: “Don’t bother (literally: don't use), I can do it.” 可以 is 3+3, ké yǐ, and 以 stays low before 的. 不 rises before the 4th 用.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p6",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "不用了",
+       "simp": "不用了",
+       "pinyin": "bú yòng le",
+       "en": "don’t bother"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "可以",
+       "simp": "可以",
+       "pinyin": "ké yǐ",
+       "en": "can"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      }
+     ]
+    },
+    {
      "trad": "喔！我知道了！我們可以開我媽的車",
      "simp": "喔！我知道了！我们可以开我妈的车",
      "pinyin": "Ō wǒ zhī dào le wǒ men kě yǐ kāi wǒ mā de chē",
@@ -17838,84 +19177,6 @@
        "simp": "车",
        "pinyin": "chē",
        "en": "car"
-      }
-     ]
-    },
-    {
-     "trad": "真的嗎？真的可以嗎？",
-     "simp": "真的吗？真的可以吗？",
-     "pinyin": "Zhēn de ma zhēn de kě yǐ ma",
-     "en": "Really? Really can we?",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d3",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
-     "words": [
-      {
-       "trad": "真的",
-       "simp": "真的",
-       "pinyin": "zhēn de",
-       "en": "really"
-      },
-      {
-       "trad": "嗎",
-       "simp": "吗",
-       "pinyin": "ma",
-       "en": "question"
-      },
-      {
-       "trad": "真的",
-       "simp": "真的",
-       "pinyin": "zhēn de",
-       "en": "really"
-      },
-      {
-       "trad": "可以",
-       "simp": "可以",
-       "pinyin": "ké yǐ",
-       "en": "can"
-      },
-      {
-       "trad": "嗎",
-       "simp": "吗",
-       "pinyin": "ma",
-       "en": "question"
-      }
-     ]
-    },
-    {
-     "trad": "可以啊，沒問題！",
-     "simp": "可以啊，没问题！",
-     "pinyin": "Kě yǐ a méi wèn tí",
-     "en": "Sure we can, no problem.",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d4",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
-     "words": [
-      {
-       "trad": "可以",
-       "simp": "可以",
-       "pinyin": "ké yǐ",
-       "en": "can"
-      },
-      {
-       "trad": "啊",
-       "simp": "啊",
-       "pinyin": "a",
-       "en": "particle"
-      },
-      {
-       "trad": "沒問題",
-       "simp": "没问题",
-       "pinyin": "méi wèntí",
-       "en": "no problem"
       }
      ]
     }
@@ -18648,17 +19909,17 @@
    "words": [],
    "examples": [
     {
-     "trad": "喔！我知道了！我們可以開我媽的車",
-     "simp": "喔！我知道了！我们可以开我妈的车",
-     "pinyin": "Ō wǒ zhī dào le wǒ men kě yǐ kāi wǒ mā de chē",
-     "en": "Oh! I got it! We can drive my mom’s car.",
-     "note": "Show notes: 我知道了 is literally closer to “I know,” and it’s what you say for “I got it!” 可以 is 3+3: ké yǐ.",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d2",
+     "trad": "喔！對！就是那家！我的眼睛有問題了",
+     "simp": "喔！对！就是那家！我的眼睛有问题了",
+     "pinyin": "Ō duì jiù shì nà jiā wǒ de yǎn jīng yǒu wèn tí le",
+     "en": "Oh! Yeah! That’s the one! My eyes have a problem.",
+     "note": "Show notes: “Oh! Yeah! That’s the one! My eyes have a problem.”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d11",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
        "trad": "喔",
@@ -18667,40 +19928,22 @@
        "en": "oh"
       },
       {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I"
+       "trad": "對",
+       "simp": "对",
+       "pinyin": "duì",
+       "en": "yeah"
       },
       {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "to know"
+       "trad": "就是",
+       "simp": "就是",
+       "pinyin": "jiùshì",
+       "en": "that’s the one"
       },
       {
-       "trad": "了",
-       "simp": "了",
-       "pinyin": "le",
-       "en": "got it"
-      },
-      {
-       "trad": "我們",
-       "simp": "我们",
-       "pinyin": "wǒmen",
-       "en": "we"
-      },
-      {
-       "trad": "可以",
-       "simp": "可以",
-       "pinyin": "ké yǐ",
-       "en": "can"
-      },
-      {
-       "trad": "開",
-       "simp": "开",
-       "pinyin": "kāi",
-       "en": "to drive"
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
       },
       {
        "trad": "我",
@@ -18709,44 +19952,50 @@
        "en": "my"
       },
       {
-       "trad": "媽",
-       "simp": "妈",
-       "pinyin": "mā",
-       "en": "mom"
-      },
-      {
        "trad": "的",
        "simp": "的",
        "pinyin": "de",
-       "en": "’s"
+       "en": "particle"
       },
       {
-       "trad": "車",
-       "simp": "车",
-       "pinyin": "chē",
-       "en": "car"
+       "trad": "眼睛",
+       "simp": "眼睛",
+       "pinyin": "yǎnjīng",
+       "en": "eyes"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "have"
+      },
+      {
+       "trad": "問題",
+       "simp": "问题",
+       "pinyin": "wèntí",
+       "en": "a problem"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "now"
       }
      ]
     },
     {
-     "trad": "喔！我知道了！",
-     "simp": "喔！我知道了！",
-     "pinyin": "Ō wǒ zhī dào le",
-     "en": "Oh! I got it!",
-     "note": "Show notes: 我知道了 is literally closer to “I know,” and it’s what you say for “I got it!”",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "p4",
+     "trad": "我忘記了……",
+     "simp": "我忘记了……",
+     "pinyin": "Wǒ wàng jì le",
+     "en": "I forgot…",
+     "note": "我 stays low before 忘.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d3",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
-      {
-       "trad": "喔",
-       "simp": "喔",
-       "pinyin": "ō",
-       "en": "oh"
-      },
       {
        "trad": "我",
        "simp": "我",
@@ -18754,61 +20003,67 @@
        "en": "I"
       },
       {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "to know"
+       "trad": "忘記",
+       "simp": "忘记",
+       "pinyin": "wàngjì",
+       "en": "forgot"
       },
       {
        "trad": "了",
        "simp": "了",
        "pinyin": "le",
-       "en": "got it"
+       "en": "particle"
       }
      ]
     },
     {
-     "trad": "小李，妳吃飯了嗎？",
-     "simp": "小李，你吃饭了吗？",
-     "pinyin": "Xiǎo lǐ nǐ chī fàn le ma",
-     "en": "Xiao Li, have you eaten yet?",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l09",
-     "sourceId": "mftgu_s1_l09",
-     "itemId": "d1",
+     "trad": "我的眼睛有問題了",
+     "simp": "我的眼睛有问题了",
+     "pinyin": "Wǒ de yǎn jīng yǒu wèn tí le",
+     "en": "My eyes have a problem.",
+     "note": "Show notes: “My eyes have a problem.” 了 marks the new situation. 眼 stays low before 睛, and 有 stays low before 問.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p14",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L09 不是你要開的嗎",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
-       "trad": "小李",
-       "simp": "小李",
-       "pinyin": "xiáo Lǐ",
-       "en": "Xiao Li (a name)"
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "my"
       },
       {
-       "trad": "妳",
-       "simp": "你",
-       "pinyin": "nǐ",
-       "en": "you"
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
       },
       {
-       "trad": "吃飯",
-       "simp": "吃饭",
-       "pinyin": "chī fàn",
-       "en": "to eat a meal"
+       "trad": "眼睛",
+       "simp": "眼睛",
+       "pinyin": "yǎnjīng",
+       "en": "eyes"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "have"
+      },
+      {
+       "trad": "問題",
+       "simp": "问题",
+       "pinyin": "wèntí",
+       "en": "a problem"
       },
       {
        "trad": "了",
        "simp": "了",
        "pinyin": "le",
-       "en": "already / change"
-      },
-      {
-       "trad": "嗎",
-       "simp": "吗",
-       "pinyin": "ma",
-       "en": "question"
+       "en": "now"
       }
      ]
     }
@@ -19900,62 +21155,17 @@
    "words": [],
    "examples": [
     {
-     "trad": "真的嗎？真的可以嗎？",
-     "simp": "真的吗？真的可以吗？",
-     "pinyin": "Zhēn de ma zhēn de kě yǐ ma",
-     "en": "Really? Really can we?",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d3",
+     "trad": "妳看左邊！是那家嗎？",
+     "simp": "你看左边！是那家吗？",
+     "pinyin": "Nǐ kàn zuǒ biān shì nà jiā ma",
+     "en": "Look to the left! Is it that one?",
+     "note": "左 stays low before 邊. Show notes: “Look to the left! Is it that one?”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d6",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
-     "words": [
-      {
-       "trad": "真的",
-       "simp": "真的",
-       "pinyin": "zhēn de",
-       "en": "really"
-      },
-      {
-       "trad": "嗎",
-       "simp": "吗",
-       "pinyin": "ma",
-       "en": "question"
-      },
-      {
-       "trad": "真的",
-       "simp": "真的",
-       "pinyin": "zhēn de",
-       "en": "really"
-      },
-      {
-       "trad": "可以",
-       "simp": "可以",
-       "pinyin": "ké yǐ",
-       "en": "can"
-      },
-      {
-       "trad": "嗎",
-       "simp": "吗",
-       "pinyin": "ma",
-       "en": "question"
-      }
-     ]
-    },
-    {
-     "trad": "妳不是不會開車嗎？",
-     "simp": "你不是不会开车吗？",
-     "pinyin": "Nǐ bù shì bù huì kāi chē ma",
-     "en": "Aren’t you unable to drive?",
-     "note": "不 rises before the 4th 是 and before the 4th 會: bú shì, bú huì.",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d5",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
        "trad": "妳",
@@ -19964,22 +21174,28 @@
        "en": "you"
       },
       {
-       "trad": "不是",
-       "simp": "不是",
-       "pinyin": "bú shì",
-       "en": "aren’t"
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look"
       },
       {
-       "trad": "不會",
-       "simp": "不会",
-       "pinyin": "bú huì",
-       "en": "unable to"
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "the left"
       },
       {
-       "trad": "開車",
-       "simp": "开车",
-       "pinyin": "kāi chē",
-       "en": "to drive"
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "is it"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
       },
       {
        "trad": "嗎",
@@ -19990,41 +21206,128 @@
      ]
     },
     {
-     "trad": "沒有駕照……這樣可以嗎？",
-     "simp": "没有驾照……这样可以吗？",
-     "pinyin": "Méi yǒu jià zhào zhè yàng kě yǐ ma",
-     "en": "You don’t have a license… is that OK?",
-     "note": "Show notes literal: “No license... this way can?”",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d7",
+     "trad": "好吧……欸？等一下！是左邊那家很大的餐廳嗎？",
+     "simp": "好吧……欸？等一下！是左边那家很大的餐厅吗？",
+     "pinyin": "Hǎo ba ēi děng yī xià shì zuǒ biān nà jiā hěn dà de cān tīng ma",
+     "en": "Alright… Oh? Wait a sec! Is it that really big restaurant on the left?",
+     "note": "一 is yí before the 4th 下. 家 measures restaurants.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d8",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
-       "trad": "沒有",
-       "simp": "没有",
-       "pinyin": "méi yǒu",
-       "en": "do not have"
+       "trad": "好吧",
+       "simp": "好吧",
+       "pinyin": "hǎo ba",
+       "en": "alright"
       },
       {
-       "trad": "駕照",
-       "simp": "驾照",
-       "pinyin": "jiàzhào",
-       "en": "a license"
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "oh"
       },
       {
-       "trad": "這樣",
-       "simp": "这样",
-       "pinyin": "zhèyàng",
-       "en": "this way"
+       "trad": "等一下",
+       "simp": "等一下",
+       "pinyin": "děng yí xià",
+       "en": "wait a sec"
       },
       {
-       "trad": "可以",
-       "simp": "可以",
-       "pinyin": "ké yǐ",
-       "en": "can"
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "is it"
+      },
+      {
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "on the left"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that"
+      },
+      {
+       "trad": "很大",
+       "simp": "很大",
+       "pinyin": "hěn dà",
+       "en": "really big"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "餐廳",
+       "simp": "餐厅",
+       "pinyin": "cāntīng",
+       "en": "restaurant"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "question"
+      }
+     ]
+    },
+    {
+     "trad": "是左邊那家很大的餐廳嗎？",
+     "simp": "是左边那家很大的餐厅吗？",
+     "pinyin": "Shì zuǒ biān nà jiā hěn dà de cān tīng ma",
+     "en": "Is it that really big restaurant on the left?",
+     "note": "家 is a measure word for restaurants. 很 stays low before 大. Show notes: “that really big restaurant on the left.”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p10",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "is it"
+      },
+      {
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "on the left"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that"
+      },
+      {
+       "trad": "很大",
+       "simp": "很大",
+       "pinyin": "hěn dà",
+       "en": "really big"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "餐廳",
+       "simp": "餐厅",
+       "pinyin": "cāntīng",
+       "en": "restaurant"
       },
       {
        "trad": "嗎",
@@ -21387,6 +22690,170 @@
    ],
    "examples": [],
    "audio": null
+  },
+  {
+   "id": "pb-mei-guan-xi-没关系",
+   "kind": "word",
+   "trad": "沒關係",
+   "simp": "没关系",
+   "pinyin": "méi guān xì",
+   "pinyinPlain": "meiguanxi",
+   "senses": [
+    {
+     "id": "it-s-fine",
+     "gloss": "it’s fine",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v14",
+       "group": "",
+       "note": "Show notes: méi guānxì. 2+1+4. 沒關係，趕快停車 is “it’s fine, hurry up and park.”"
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [
+    {
+     "trad": "沒關係，趕快停車！",
+     "simp": "没关系，赶快停车！",
+     "pinyin": "Méi guān xì gǎn kuài tíng chē",
+     "en": "It’s fine, hurry up and park!",
+     "note": "Show notes: “It’s fine, hurry up and park!”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d12",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "沒關係",
+       "simp": "没关系",
+       "pinyin": "méi guānxì",
+       "en": "it’s fine"
+      },
+      {
+       "trad": "趕快",
+       "simp": "赶快",
+       "pinyin": "gǎnkuài",
+       "en": "hurry up"
+      },
+      {
+       "trad": "停車",
+       "simp": "停车",
+       "pinyin": "tíngchē",
+       "en": "park"
+      }
+     ]
+    },
+    {
+     "trad": "沒關係，趕快停車！",
+     "simp": "没关系，赶快停车！",
+     "pinyin": "Méi guān xì gǎn kuài tíng chē",
+     "en": "It’s fine, hurry up and park!",
+     "note": "Show notes: “It’s fine, hurry up and park!” 趕 stays low before 快.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p15",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "沒關係",
+       "simp": "没关系",
+       "pinyin": "méi guānxì",
+       "en": "it’s fine"
+      },
+      {
+       "trad": "趕快",
+       "simp": "赶快",
+       "pinyin": "gǎnkuài",
+       "en": "hurry up"
+      },
+      {
+       "trad": "停車",
+       "simp": "停车",
+       "pinyin": "tíngchē",
+       "en": "park"
+      }
+     ]
+    }
+   ],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Vv14.mp3",
+    "label": "沒關係 · synthetic",
+    "real": false
+   }
+  },
+  {
+   "id": "pb-mei-guan-xi-gan-kuai-ting-che-没关系赶快停车",
+   "kind": "phrase",
+   "trad": "沒關係，趕快停車！",
+   "simp": "没关系，赶快停车！",
+   "pinyin": "Méi guān xì gǎn kuài tíng chē",
+   "pinyinPlain": "meiguanxigankuaitingche",
+   "senses": [
+    {
+     "id": "it-s-fine-hurry-up-and-park",
+     "gloss": "It’s fine, hurry up and park!",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p15",
+       "group": "",
+       "note": "Show notes: “It’s fine, hurry up and park!” 趕 stays low before 快."
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "沒關係",
+     "simp": "没关系",
+     "pinyin": "méi guānxì",
+     "en": "it’s fine"
+    },
+    {
+     "trad": "趕快",
+     "simp": "赶快",
+     "pinyin": "gǎnkuài",
+     "en": "hurry up"
+    },
+    {
+     "trad": "停車",
+     "simp": "停车",
+     "pinyin": "tíngchē",
+     "en": "park"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np15.mp3",
+    "label": "沒關係，趕快停車！ · ⚡ natural",
+    "real": true
+   }
   },
   {
    "id": "pb-mei-guo-美国",
@@ -23565,6 +25032,22 @@
      "sources": [
       {
        "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v2",
+       "group": "",
+       "note": "3+3: say ná lǐ. 裡 is a full 3rd when the word ends. Same pair as 哪裡 in lesson 03. Before 啊 it stays low."
+      },
+      {
+       "origin": "lesson",
        "id": "lm_b1_l03",
        "kind": "textbook",
        "title": "Lesson 03 · She Is Not a Student 她不是學生",
@@ -23601,58 +25084,57 @@
    "words": [],
    "examples": [
     {
-     "trad": "明文，請問，妳爸爸，媽媽在哪裡工作？",
-     "simp": "明文，请问，你爸爸，妈妈在哪里工作？",
-     "pinyin": "Míng wén qǐng wèn nǐ bà ba mā ma zài nǎ lǐ gōng zuò",
-     "en": "Mingwen, may I ask, where do your father and mother work?",
-     "note": "",
-     "href": "#/lesson/lm_b1_l04",
-     "sourceId": "lm_b1_l04",
+     "trad": "欸？餐廳在哪裡……",
+     "simp": "欸？餐厅在哪里……",
+     "pinyin": "Ēi cān tīng zài nǎ lǐ",
+     "en": "Huh? Where’s the restaurant…",
+     "note": "哪裡 is 3+3: ná lǐ. 裡 is a full 3rd at the end of the line.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
      "itemId": "d1",
      "origin": "lesson",
-     "kind": "textbook",
-     "short": "L04 電腦公司 · prep",
-     "words": []
-    },
-    {
-     "trad": "她在哪裡工作？",
-     "simp": "她在哪里工作？",
-     "pinyin": "Tā zài nǎ lǐ gōng zuò",
-     "en": "Where does she work?",
-     "note": "",
-     "href": "#/lesson/lm_b1_l04",
-     "sourceId": "lm_b1_l04",
-     "itemId": "r3",
-     "origin": "lesson",
-     "kind": "textbook",
-     "short": "L04 電腦公司 · prep",
-     "words": []
-    },
-    {
-     "trad": "請問妳爸爸媽媽在哪裡工作？",
-     "simp": "请问你爸爸妈妈在哪里工作？",
-     "pinyin": "qǐngwèn nǐ bàba māma zài nǎlǐ gōngzuò",
-     "en": "May I ask, where do your father and mother work?",
-     "note": "",
-     "href": "#/lesson/lm_b1_l04",
-     "sourceId": "lm_b1_l04",
-     "itemId": "y7",
-     "origin": "lesson",
-     "kind": "textbook",
-     "short": "L04 電腦公司 · prep",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
-       "trad": "請問",
-       "simp": "请问",
-       "pinyin": "qǐngwèn",
-       "en": "may I ask"
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "huh"
       },
       {
-       "trad": "妳爸爸媽媽",
-       "simp": "你爸爸妈妈",
-       "pinyin": "nǐ bàba māma",
-       "en": "your father and mother"
+       "trad": "餐廳",
+       "simp": "餐厅",
+       "pinyin": "cāntīng",
+       "en": "restaurant"
       },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "is located"
+      },
+      {
+       "trad": "哪裡",
+       "simp": "哪里",
+       "pinyin": "ná lǐ",
+       "en": "where"
+      }
+     ]
+    },
+    {
+     "trad": "在哪裡啊？",
+     "simp": "在哪里啊？",
+     "pinyin": "Zài nǎ lǐ a",
+     "en": "Where?!",
+     "note": "哪裡 is 3+3: ná lǐ. Before 啊, 裡 stays low.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d9",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
       {
        "trad": "在",
        "simp": "在",
@@ -23662,14 +25144,53 @@
       {
        "trad": "哪裡",
        "simp": "哪里",
-       "pinyin": "nǎlǐ",
+       "pinyin": "ná lǐ",
        "en": "where"
       },
       {
-       "trad": "工作",
-       "simp": "工作",
-       "pinyin": "gōngzuò",
-       "en": "to work; job"
+       "trad": "啊",
+       "simp": "啊",
+       "pinyin": "a",
+       "en": "particle"
+      }
+     ]
+    },
+    {
+     "trad": "欸？餐廳在哪裡……",
+     "simp": "欸？餐厅在哪里……",
+     "pinyin": "Ēi cān tīng zài nǎ lǐ",
+     "en": "Huh? Where’s the restaurant…",
+     "note": "哪裡 is 3+3: ná lǐ. 裡 is a full 3rd at the end of the line.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p1",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "huh"
+      },
+      {
+       "trad": "餐廳",
+       "simp": "餐厅",
+       "pinyin": "cāntīng",
+       "en": "restaurant"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "is located"
+      },
+      {
+       "trad": "哪裡",
+       "simp": "哪里",
+       "pinyin": "ná lǐ",
+       "en": "where"
       }
      ]
     }
@@ -24287,17 +25808,17 @@
    "words": [],
    "examples": [
     {
-     "trad": "妳不是不會開車嗎？",
-     "simp": "你不是不会开车吗？",
-     "pinyin": "Nǐ bù shì bù huì kāi chē ma",
-     "en": "Aren’t you unable to drive?",
-     "note": "不 rises before the 4th 是 and before the 4th 會: bú shì, bú huì.",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d5",
+     "trad": "妳不知道怎麼去？",
+     "simp": "你不知道怎么去？",
+     "pinyin": "Nǐ bù zhī dào zěn me qù",
+     "en": "You don’t know how to go?",
+     "note": "知 is 1st, so 不 stays bù: bù zhīdào.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d2",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
        "trad": "妳",
@@ -24306,148 +25827,10 @@
        "en": "you"
       },
       {
-       "trad": "不是",
-       "simp": "不是",
-       "pinyin": "bú shì",
-       "en": "aren’t"
-      },
-      {
-       "trad": "不會",
-       "simp": "不会",
-       "pinyin": "bú huì",
-       "en": "unable to"
-      },
-      {
-       "trad": "開車",
-       "simp": "开车",
-       "pinyin": "kāi chē",
-       "en": "to drive"
-      },
-      {
-       "trad": "嗎",
-       "simp": "吗",
-       "pinyin": "ma",
-       "en": "question"
-      }
-     ]
-    },
-    {
-     "trad": "呃……騙妳啦！我只是沒有駕照。",
-     "simp": "呃……骗你啦！我只是没有驾照。",
-     "pinyin": "È piàn nǐ la wǒ zhǐ shì méi yǒu jià zhào",
-     "en": "Uh… I was kidding! I just don’t have a license.",
-     "note": "Show notes: 騙你啦 “I was kidding!” 我只 is 3+3: wó zhǐ.",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d6",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
-     "words": [
-      {
-       "trad": "呃",
-       "simp": "呃",
-       "pinyin": "è",
-       "en": "uh"
-      },
-      {
-       "trad": "騙",
-       "simp": "骗",
-       "pinyin": "piàn",
-       "en": "was kidding"
-      },
-      {
-       "trad": "妳",
-       "simp": "你",
-       "pinyin": "nǐ",
-       "en": "you"
-      },
-      {
-       "trad": "啦",
-       "simp": "啦",
-       "pinyin": "la",
-       "en": "particle"
-      },
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wó",
-       "en": "I"
-      },
-      {
-       "trad": "只是",
-       "simp": "只是",
-       "pinyin": "zhǐshì",
-       "en": "just"
-      },
-      {
-       "trad": "沒有",
-       "simp": "没有",
-       "pinyin": "méi yǒu",
-       "en": "do not have"
-      },
-      {
-       "trad": "駕照",
-       "simp": "驾照",
-       "pinyin": "jiàzhào",
-       "en": "a license"
-      }
-     ]
-    },
-    {
-     "trad": "好吧，那……我們走吧。妳知道怎麼去嗎？",
-     "simp": "好吧，那……我们走吧。你知道怎么去吗？",
-     "pinyin": "Hǎo ba nà wǒ men zǒu ba nǐ zhī dào zěn me qù ma",
-     "en": "Fine… so, let’s go. Do you know how to go there?",
-     "note": "走 before 吧 stays low. The show notes’ literal for 走 is “walk”; 我們走吧 is “let’s go.”",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d9",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
-     "words": [
-      {
-       "trad": "好吧",
-       "simp": "好吧",
-       "pinyin": "hǎo ba",
-       "en": "fine"
-      },
-      {
-       "trad": "那",
-       "simp": "那",
-       "pinyin": "nà",
-       "en": "so"
-      },
-      {
-       "trad": "我們",
-       "simp": "我们",
-       "pinyin": "wǒmen",
-       "en": "we"
-      },
-      {
-       "trad": "走",
-       "simp": "走",
-       "pinyin": "zǒu",
-       "en": "go"
-      },
-      {
-       "trad": "吧",
-       "simp": "吧",
-       "pinyin": "ba",
-       "en": "let’s"
-      },
-      {
-       "trad": "妳",
-       "simp": "你",
-       "pinyin": "nǐ",
-       "en": "you"
-      },
-      {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "to know"
+       "trad": "不知道",
+       "simp": "不知道",
+       "pinyin": "bù zhīdào",
+       "en": "don’t know"
       },
       {
        "trad": "怎麼",
@@ -24460,6 +25843,126 @@
        "simp": "去",
        "pinyin": "qù",
        "en": "to go"
+      }
+     ]
+    },
+    {
+     "trad": "妳忘記怎麼去！要不要我幫妳看？",
+     "simp": "你忘记怎么去！要不要我帮你看？",
+     "pinyin": "Nǐ wàng jì zěn me qù yào bù yào wǒ bāng nǐ kàn",
+     "en": "You forgot how to go?! Do you want me to help you look at Google Maps?",
+     "note": "不 rises before the 4th 要: yào bú yào.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d4",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "忘記",
+       "simp": "忘记",
+       "pinyin": "wàngjì",
+       "en": "forgot"
+      },
+      {
+       "trad": "怎麼",
+       "simp": "怎么",
+       "pinyin": "zěnme",
+       "en": "how"
+      },
+      {
+       "trad": "去",
+       "simp": "去",
+       "pinyin": "qù",
+       "en": "to go"
+      },
+      {
+       "trad": "要不要",
+       "simp": "要不要",
+       "pinyin": "yào bú yào",
+       "en": "do you want"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "me"
+      },
+      {
+       "trad": "幫",
+       "simp": "帮",
+       "pinyin": "bāng",
+       "en": "to help"
+      },
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look at"
+      },
+      {
+       "trad": "Google Maps",
+       "simp": "Google Maps",
+       "pinyin": "Google Maps",
+       "en": "Google Maps"
+      }
+     ]
+    },
+    {
+     "trad": "妳看左邊！是那家嗎？",
+     "simp": "你看左边！是那家吗？",
+     "pinyin": "Nǐ kàn zuǒ biān shì nà jiā ma",
+     "en": "Look to the left! Is it that one?",
+     "note": "左 stays low before 邊. Show notes: “Look to the left! Is it that one?”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d6",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look"
+      },
+      {
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "the left"
+      },
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "is it"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
       },
       {
        "trad": "嗎",
@@ -25022,6 +26525,70 @@
    "audio": {
     "src": "lessons/mftgu_s1_l07/audio/Np13.mp3",
     "label": "你不喜歡待在家裡 · ⚡ natural",
+    "real": true
+   }
+  },
+  {
+   "id": "pb-ni-bu-zhi-dao-zen-me-qu-你不知道怎么去",
+   "kind": "phrase",
+   "trad": "妳不知道怎麼去？",
+   "simp": "你不知道怎么去？",
+   "pinyin": "Nǐ bù zhī dào zěn me qù",
+   "pinyinPlain": "nibuzhidaozenmequ",
+   "senses": [
+    {
+     "id": "you-don-t-know-how-to-go",
+     "gloss": "You don’t know how to go?",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p2",
+       "group": "",
+       "note": "知 is 1st, so 不 stays bù: bù zhīdào. 怎 stays low before neutral 麼."
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "妳",
+     "simp": "你",
+     "pinyin": "nǐ",
+     "en": "you"
+    },
+    {
+     "trad": "不知道",
+     "simp": "不知道",
+     "pinyin": "bù zhīdào",
+     "en": "don’t know"
+    },
+    {
+     "trad": "怎麼",
+     "simp": "怎么",
+     "pinyin": "zěnme",
+     "en": "how"
+    },
+    {
+     "trad": "去",
+     "simp": "去",
+     "pinyin": "qù",
+     "en": "to go"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np2.mp3",
+    "label": "你不知道怎麼去？ · ⚡ natural",
     "real": true
    }
   },
@@ -25953,6 +27520,82 @@
    "audio": {
     "src": "lessons/mftgu_s1_l07/audio/Np1.mp3",
     "label": "你今天也在咖啡店？ · ⚡ natural",
+    "real": true
+   }
+  },
+  {
+   "id": "pb-ni-kan-zuo-bian-shi-na-jia-ma-你看左边是那家吗",
+   "kind": "phrase",
+   "trad": "妳看左邊！是那家嗎？",
+   "simp": "你看左边！是那家吗？",
+   "pinyin": "Nǐ kàn zuǒ biān shì nà jiā ma",
+   "pinyinPlain": "nikanzuobianshinajiama",
+   "senses": [
+    {
+     "id": "look-to-the-left-is-it-that-one",
+     "gloss": "Look to the left! Is it that one?",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p7",
+       "group": "",
+       "note": "左 stays low before 邊. 那家 is “that one.”"
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "妳",
+     "simp": "你",
+     "pinyin": "nǐ",
+     "en": "you"
+    },
+    {
+     "trad": "看",
+     "simp": "看",
+     "pinyin": "kàn",
+     "en": "look"
+    },
+    {
+     "trad": "左邊",
+     "simp": "左边",
+     "pinyin": "zuǒbiān",
+     "en": "the left"
+    },
+    {
+     "trad": "是",
+     "simp": "是",
+     "pinyin": "shì",
+     "en": "is it"
+    },
+    {
+     "trad": "那家",
+     "simp": "那家",
+     "pinyin": "nà jiā",
+     "en": "that one"
+    },
+    {
+     "trad": "嗎",
+     "simp": "吗",
+     "pinyin": "ma",
+     "en": "question"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np7.mp3",
+    "label": "你看左邊！是那家嗎？ · ⚡ natural",
     "real": true
    }
   },
@@ -27103,6 +28746,170 @@
     "src": "conversations/cp_2026_11_07/audio/s19.mp3",
     "label": "牛逼 · synthetic",
     "real": false
+   }
+  },
+  {
+   "id": "pb-ni-wang-ji-zen-me-qu-你忘记怎么去",
+   "kind": "phrase",
+   "trad": "妳忘記怎麼去！",
+   "simp": "你忘记怎么去！",
+   "pinyin": "Nǐ wàng jì zěn me qù",
+   "pinyinPlain": "niwangjizenmequ",
+   "senses": [
+    {
+     "id": "you-forgot-how-to-go",
+     "gloss": "You forgot how to go?!",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p4",
+       "group": "",
+       "note": "怎 stays low before neutral 麼."
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "妳",
+     "simp": "你",
+     "pinyin": "nǐ",
+     "en": "you"
+    },
+    {
+     "trad": "忘記",
+     "simp": "忘记",
+     "pinyin": "wàngjì",
+     "en": "forgot"
+    },
+    {
+     "trad": "怎麼",
+     "simp": "怎么",
+     "pinyin": "zěnme",
+     "en": "how"
+    },
+    {
+     "trad": "去",
+     "simp": "去",
+     "pinyin": "qù",
+     "en": "to go"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np4.mp3",
+    "label": "你忘記怎麼去！ · ⚡ natural",
+    "real": true
+   }
+  },
+  {
+   "id": "pb-ni-wang-ji-zen-me-qu-yao-bu-yao-wo-bang-ni-kan-你忘记怎么去要不要我帮你看",
+   "kind": "phrase",
+   "trad": "妳忘記怎麼去！要不要我幫妳看？",
+   "simp": "你忘记怎么去！要不要我帮你看？",
+   "pinyin": "Nǐ wàng jì zěn me qù yào bù yào wǒ bāng nǐ kàn",
+   "pinyinPlain": "niwangjizenmequyaobuyaowobangnikan",
+   "senses": [
+    {
+     "id": "you-forgot-how-to-go-do-you-want-me-to-help-you-",
+     "gloss": "You forgot how to go?! Do you want me to help you look at Google Maps?",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Dialogue",
+       "itemId": "d4",
+       "group": "",
+       "note": "不 rises before the 4th 要: yào bú yào."
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "妳",
+     "simp": "你",
+     "pinyin": "nǐ",
+     "en": "you"
+    },
+    {
+     "trad": "忘記",
+     "simp": "忘记",
+     "pinyin": "wàngjì",
+     "en": "forgot"
+    },
+    {
+     "trad": "怎麼",
+     "simp": "怎么",
+     "pinyin": "zěnme",
+     "en": "how"
+    },
+    {
+     "trad": "去",
+     "simp": "去",
+     "pinyin": "qù",
+     "en": "to go"
+    },
+    {
+     "trad": "要不要",
+     "simp": "要不要",
+     "pinyin": "yào bú yào",
+     "en": "do you want"
+    },
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "me"
+    },
+    {
+     "trad": "幫",
+     "simp": "帮",
+     "pinyin": "bāng",
+     "en": "to help"
+    },
+    {
+     "trad": "妳",
+     "simp": "你",
+     "pinyin": "nǐ",
+     "en": "you"
+    },
+    {
+     "trad": "看",
+     "simp": "看",
+     "pinyin": "kàn",
+     "en": "look at"
+    },
+    {
+     "trad": "Google Maps",
+     "simp": "Google Maps",
+     "pinyin": "Google Maps",
+     "en": "Google Maps"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Fd4.mp3",
+    "label": "你忘記怎麼去！要不要我幫你看Google Maps？ · dialogue (natural)",
+    "real": true
    }
   },
   {
@@ -28814,17 +30621,17 @@
    "words": [],
    "examples": [
     {
-     "trad": "喔！我知道了！我們可以開我媽的車",
-     "simp": "喔！我知道了！我们可以开我妈的车",
-     "pinyin": "Ō wǒ zhī dào le wǒ men kě yǐ kāi wǒ mā de chē",
-     "en": "Oh! I got it! We can drive my mom’s car.",
-     "note": "Show notes: 我知道了 is literally closer to “I know,” and it’s what you say for “I got it!” 可以 is 3+3: ké yǐ.",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d2",
+     "trad": "喔！對！就是那家！我的眼睛有問題了",
+     "simp": "喔！对！就是那家！我的眼睛有问题了",
+     "pinyin": "Ō duì jiù shì nà jiā wǒ de yǎn jīng yǒu wèn tí le",
+     "en": "Oh! Yeah! That’s the one! My eyes have a problem.",
+     "note": "Show notes: “Oh! Yeah! That’s the one! My eyes have a problem.”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d11",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
        "trad": "喔",
@@ -28833,40 +30640,22 @@
        "en": "oh"
       },
       {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I"
+       "trad": "對",
+       "simp": "对",
+       "pinyin": "duì",
+       "en": "yeah"
       },
       {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "to know"
+       "trad": "就是",
+       "simp": "就是",
+       "pinyin": "jiùshì",
+       "en": "that’s the one"
       },
       {
-       "trad": "了",
-       "simp": "了",
-       "pinyin": "le",
-       "en": "got it"
-      },
-      {
-       "trad": "我們",
-       "simp": "我们",
-       "pinyin": "wǒmen",
-       "en": "we"
-      },
-      {
-       "trad": "可以",
-       "simp": "可以",
-       "pinyin": "ké yǐ",
-       "en": "can"
-      },
-      {
-       "trad": "開",
-       "simp": "开",
-       "pinyin": "kāi",
-       "en": "to drive"
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
       },
       {
        "trad": "我",
@@ -28875,37 +30664,49 @@
        "en": "my"
       },
       {
-       "trad": "媽",
-       "simp": "妈",
-       "pinyin": "mā",
-       "en": "mom"
-      },
-      {
        "trad": "的",
        "simp": "的",
        "pinyin": "de",
-       "en": "’s"
+       "en": "particle"
       },
       {
-       "trad": "車",
-       "simp": "车",
-       "pinyin": "chē",
-       "en": "car"
+       "trad": "眼睛",
+       "simp": "眼睛",
+       "pinyin": "yǎnjīng",
+       "en": "eyes"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "have"
+      },
+      {
+       "trad": "問題",
+       "simp": "问题",
+       "pinyin": "wèntí",
+       "en": "a problem"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "now"
       }
      ]
     },
     {
-     "trad": "喔！我知道了！",
-     "simp": "喔！我知道了！",
-     "pinyin": "Ō wǒ zhī dào le",
-     "en": "Oh! I got it!",
-     "note": "Show notes: 我知道了 is literally closer to “I know,” and it’s what you say for “I got it!”",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "p4",
+     "trad": "喔？不是。不是那家",
+     "simp": "喔？不是。不是那家",
+     "pinyin": "Ō bù shì bù shì nà jiā",
+     "en": "Oh? No, it’s not. It’s not that one.",
+     "note": "不 rises before the 4th 是: bú shì.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d7",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
        "trad": "喔",
@@ -28914,22 +30715,61 @@
        "en": "oh"
       },
       {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I"
+       "trad": "不是",
+       "simp": "不是",
+       "pinyin": "bú shì",
+       "en": "no"
       },
       {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "to know"
+       "trad": "不是",
+       "simp": "不是",
+       "pinyin": "bú shì",
+       "en": "is not"
       },
       {
-       "trad": "了",
-       "simp": "了",
-       "pinyin": "le",
-       "en": "got it"
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
+      }
+     ]
+    },
+    {
+     "trad": "喔！對！就是那家！",
+     "simp": "喔！对！就是那家！",
+     "pinyin": "Ō duì jiù shì nà jiā",
+     "en": "Oh! Yeah! That’s the one!",
+     "note": "Show notes: “Oh! Yeah! That’s the one!”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p13",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "喔",
+       "simp": "喔",
+       "pinyin": "ō",
+       "en": "oh"
+      },
+      {
+       "trad": "對",
+       "simp": "对",
+       "pinyin": "duì",
+       "en": "yeah"
+      },
+      {
+       "trad": "就是",
+       "simp": "就是",
+       "pinyin": "jiùshì",
+       "en": "that’s the one"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
       }
      ]
     }
@@ -28937,6 +30777,234 @@
    "audio": {
     "src": "lessons/mftgu_s1_l01/audio/Np13.mp3",
     "label": "喔… · ⚡ natural",
+    "real": true
+   }
+  },
+  {
+   "id": "pb-o-bu-shi-bu-shi-na-jia-喔不是不是那家",
+   "kind": "phrase",
+   "trad": "喔？不是。不是那家",
+   "simp": "喔？不是。不是那家",
+   "pinyin": "Ō bù shì bù shì nà jiā",
+   "pinyinPlain": "obushibushinajia",
+   "senses": [
+    {
+     "id": "oh-no-it-s-not-it-s-not-that-one",
+     "gloss": "Oh? No, it’s not. It’s not that one.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p8",
+       "group": "",
+       "note": "不 rises before the 4th 是: bú shì."
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "喔",
+     "simp": "喔",
+     "pinyin": "ō",
+     "en": "oh"
+    },
+    {
+     "trad": "不是",
+     "simp": "不是",
+     "pinyin": "bú shì",
+     "en": "no"
+    },
+    {
+     "trad": "不是",
+     "simp": "不是",
+     "pinyin": "bú shì",
+     "en": "is not"
+    },
+    {
+     "trad": "那家",
+     "simp": "那家",
+     "pinyin": "nà jiā",
+     "en": "that one"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np8.mp3",
+    "label": "喔？不是。不是那家 · ⚡ natural",
+    "real": true
+   }
+  },
+  {
+   "id": "pb-o-dui-jiu-shi-na-jia-喔对就是那家",
+   "kind": "phrase",
+   "trad": "喔！對！就是那家！",
+   "simp": "喔！对！就是那家！",
+   "pinyin": "Ō duì jiù shì nà jiā",
+   "pinyinPlain": "oduijiushinajia",
+   "senses": [
+    {
+     "id": "oh-yeah-that-s-the-one",
+     "gloss": "Oh! Yeah! That’s the one!",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p13",
+       "group": "",
+       "note": "Show notes: “Oh! Yeah! That’s the one!”"
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "喔",
+     "simp": "喔",
+     "pinyin": "ō",
+     "en": "oh"
+    },
+    {
+     "trad": "對",
+     "simp": "对",
+     "pinyin": "duì",
+     "en": "yeah"
+    },
+    {
+     "trad": "就是",
+     "simp": "就是",
+     "pinyin": "jiùshì",
+     "en": "that’s the one"
+    },
+    {
+     "trad": "那家",
+     "simp": "那家",
+     "pinyin": "nà jiā",
+     "en": "that one"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np13.mp3",
+    "label": "喔！對！就是那家！ · ⚡ natural",
+    "real": true
+   }
+  },
+  {
+   "id": "pb-o-dui-jiu-shi-na-jia-wo-de-yan-jing-you-wen-ti-le-喔对就是那家我的眼睛有问题了",
+   "kind": "phrase",
+   "trad": "喔！對！就是那家！我的眼睛有問題了",
+   "simp": "喔！对！就是那家！我的眼睛有问题了",
+   "pinyin": "Ō duì jiù shì nà jiā wǒ de yǎn jīng yǒu wèn tí le",
+   "pinyinPlain": "oduijiushinajiawodeyanjingyouwentile",
+   "senses": [
+    {
+     "id": "oh-yeah-that-s-the-one-my-eyes-have-a-problem",
+     "gloss": "Oh! Yeah! That’s the one! My eyes have a problem.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Dialogue",
+       "itemId": "d11",
+       "group": "",
+       "note": "Show notes: “Oh! Yeah! That’s the one! My eyes have a problem.”"
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "喔",
+     "simp": "喔",
+     "pinyin": "ō",
+     "en": "oh"
+    },
+    {
+     "trad": "對",
+     "simp": "对",
+     "pinyin": "duì",
+     "en": "yeah"
+    },
+    {
+     "trad": "就是",
+     "simp": "就是",
+     "pinyin": "jiùshì",
+     "en": "that’s the one"
+    },
+    {
+     "trad": "那家",
+     "simp": "那家",
+     "pinyin": "nà jiā",
+     "en": "that one"
+    },
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "my"
+    },
+    {
+     "trad": "的",
+     "simp": "的",
+     "pinyin": "de",
+     "en": "particle"
+    },
+    {
+     "trad": "眼睛",
+     "simp": "眼睛",
+     "pinyin": "yǎnjīng",
+     "en": "eyes"
+    },
+    {
+     "trad": "有",
+     "simp": "有",
+     "pinyin": "yǒu",
+     "en": "have"
+    },
+    {
+     "trad": "問題",
+     "simp": "问题",
+     "pinyin": "wèntí",
+     "en": "a problem"
+    },
+    {
+     "trad": "了",
+     "simp": "了",
+     "pinyin": "le",
+     "en": "now"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Fd11.mp3",
+    "label": "喔！對！就是那家！我的眼睛有問題了 · dialogue (natural)",
     "real": true
    }
   },
@@ -30550,111 +32618,18 @@
    "words": [],
    "examples": [
     {
-     "trad": "怎麼辦？我好餓。我想去吃飯！",
-     "simp": "怎么办？我好饿。我想去吃饭！",
-     "pinyin": "Zěn me bàn wǒ hǎo è wǒ xiǎng qù chī fàn",
-     "en": "What are we gonna do? I’m so hungry. I want to go eat!",
-     "note": "我好餓: 我 and 好 are both 3rd, and 餓 is a 4th, so only 我 rises: wó hǎo è. 我想 is the same pair: wó xiǎng.",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d1",
+     "trad": "妳不知道怎麼去？",
+     "simp": "你不知道怎么去？",
+     "pinyin": "Nǐ bù zhī dào zěn me qù",
+     "en": "You don’t know how to go?",
+     "note": "知 is 1st, so 不 stays bù: bù zhīdào.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d2",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
-      {
-       "trad": "怎麼辦",
-       "simp": "怎么办",
-       "pinyin": "zěnme bàn",
-       "en": "what are we going to do"
-      },
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wó",
-       "en": "I"
-      },
-      {
-       "trad": "好",
-       "simp": "好",
-       "pinyin": "hǎo",
-       "en": "so"
-      },
-      {
-       "trad": "餓",
-       "simp": "饿",
-       "pinyin": "è",
-       "en": "hungry"
-      },
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wó",
-       "en": "I"
-      },
-      {
-       "trad": "想",
-       "simp": "想",
-       "pinyin": "xiǎng",
-       "en": "to want"
-      },
-      {
-       "trad": "去",
-       "simp": "去",
-       "pinyin": "qù",
-       "en": "to go"
-      },
-      {
-       "trad": "吃飯",
-       "simp": "吃饭",
-       "pinyin": "chī fàn",
-       "en": "to eat"
-      }
-     ]
-    },
-    {
-     "trad": "好吧，那……我們走吧。妳知道怎麼去嗎？",
-     "simp": "好吧，那……我们走吧。你知道怎么去吗？",
-     "pinyin": "Hǎo ba nà wǒ men zǒu ba nǐ zhī dào zěn me qù ma",
-     "en": "Fine… so, let’s go. Do you know how to go there?",
-     "note": "走 before 吧 stays low. The show notes’ literal for 走 is “walk”; 我們走吧 is “let’s go.”",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d9",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
-     "words": [
-      {
-       "trad": "好吧",
-       "simp": "好吧",
-       "pinyin": "hǎo ba",
-       "en": "fine"
-      },
-      {
-       "trad": "那",
-       "simp": "那",
-       "pinyin": "nà",
-       "en": "so"
-      },
-      {
-       "trad": "我們",
-       "simp": "我们",
-       "pinyin": "wǒmen",
-       "en": "we"
-      },
-      {
-       "trad": "走",
-       "simp": "走",
-       "pinyin": "zǒu",
-       "en": "go"
-      },
-      {
-       "trad": "吧",
-       "simp": "吧",
-       "pinyin": "ba",
-       "en": "let’s"
-      },
       {
        "trad": "妳",
        "simp": "你",
@@ -30662,10 +32637,49 @@
        "en": "you"
       },
       {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "to know"
+       "trad": "不知道",
+       "simp": "不知道",
+       "pinyin": "bù zhīdào",
+       "en": "don’t know"
+      },
+      {
+       "trad": "怎麼",
+       "simp": "怎么",
+       "pinyin": "zěnme",
+       "en": "how"
+      },
+      {
+       "trad": "去",
+       "simp": "去",
+       "pinyin": "qù",
+       "en": "to go"
+      }
+     ]
+    },
+    {
+     "trad": "妳忘記怎麼去！要不要我幫妳看？",
+     "simp": "你忘记怎么去！要不要我帮你看？",
+     "pinyin": "Nǐ wàng jì zěn me qù yào bù yào wǒ bāng nǐ kàn",
+     "en": "You forgot how to go?! Do you want me to help you look at Google Maps?",
+     "note": "不 rises before the 4th 要: yào bú yào.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d4",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "忘記",
+       "simp": "忘记",
+       "pinyin": "wàngjì",
+       "en": "forgot"
       },
       {
        "trad": "怎麼",
@@ -30680,25 +32694,55 @@
        "en": "to go"
       },
       {
-       "trad": "嗎",
-       "simp": "吗",
-       "pinyin": "ma",
-       "en": "question"
+       "trad": "要不要",
+       "simp": "要不要",
+       "pinyin": "yào bú yào",
+       "en": "do you want"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "me"
+      },
+      {
+       "trad": "幫",
+       "simp": "帮",
+       "pinyin": "bāng",
+       "en": "to help"
+      },
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look at"
+      },
+      {
+       "trad": "Google Maps",
+       "simp": "Google Maps",
+       "pinyin": "Google Maps",
+       "en": "Google Maps"
       }
      ]
     },
     {
-     "trad": "妳知道怎麼去嗎？",
-     "simp": "你知道怎么去吗？",
-     "pinyin": "Nǐ zhī dào zěn me qù ma",
-     "en": "Do you know how to go there?",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "p19",
+     "trad": "妳不知道怎麼去？",
+     "simp": "你不知道怎么去？",
+     "pinyin": "Nǐ bù zhī dào zěn me qù",
+     "en": "You don’t know how to go?",
+     "note": "知 is 1st, so 不 stays bù: bù zhīdào. 怎 stays low before neutral 麼.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p2",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
        "trad": "妳",
@@ -30707,10 +32751,10 @@
        "en": "you"
       },
       {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "to know"
+       "trad": "不知道",
+       "simp": "不知道",
+       "pinyin": "bù zhīdào",
+       "en": "don’t know"
       },
       {
        "trad": "怎麼",
@@ -30723,12 +32767,6 @@
        "simp": "去",
        "pinyin": "qù",
        "en": "to go"
-      },
-      {
-       "trad": "嗎",
-       "simp": "吗",
-       "pinyin": "ma",
-       "en": "question"
       }
      ]
     }
@@ -31469,161 +33507,185 @@
    "words": [],
    "examples": [
     {
-     "trad": "每次都是六個",
-     "simp": "每次都是六个",
-     "pinyin": "Měi cì dōu shì liù ge",
-     "en": "It's always six (every time).",
-     "note": "",
-     "href": "#/practice/cp_2026_11_20_chat",
-     "sourceId": "cp_2026_11_20_chat",
-     "itemId": "s19",
-     "origin": "conversation",
-     "kind": "conversation",
-     "short": "Nov 20 texting",
+     "trad": "妳看左邊！是那家嗎？",
+     "simp": "你看左边！是那家吗？",
+     "pinyin": "Nǐ kàn zuǒ biān shì nà jiā ma",
+     "en": "Look to the left! Is it that one?",
+     "note": "左 stays low before 邊. Show notes: “Look to the left! Is it that one?”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d6",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
-       "trad": "每次",
-       "simp": "每次",
-       "pinyin": "měicì",
-       "en": "every time"
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
       },
       {
-       "trad": "都",
-       "simp": "都",
-       "pinyin": "dōu",
-       "en": "always; all"
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look"
+      },
+      {
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "the left"
       },
       {
        "trad": "是",
        "simp": "是",
        "pinyin": "shì",
-       "en": "to be"
+       "en": "is it"
       },
       {
-       "trad": "六",
-       "simp": "六",
-       "pinyin": "liù",
-       "en": "six"
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
       },
       {
-       "trad": "個",
-       "simp": "个",
-       "pinyin": "ge",
-       "en": "measure word"
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "question"
       }
      ]
     },
     {
-     "trad": "我也是，我也很餓",
-     "simp": "我也是，我也很饿",
-     "pinyin": "Wǒ yě shì wǒ yě hěn è",
-     "en": "Me too, I'm also really hungry.",
-     "note": "我也很餓: 我 and 也 are both 3rd, and 很 is a 3rd before the 4th 餓. Marked like 我也累: each 我 → wó, and 也 stays yě. 很 stays low (hěn è). A tighter phrasing also raises the second 也 (wó yé hěn). Not measured on this take.",
-     "href": "#/lesson/mftgu_s1_l09",
-     "sourceId": "mftgu_s1_l09",
-     "itemId": "d5",
+     "trad": "好吧……欸？等一下！是左邊那家很大的餐廳嗎？",
+     "simp": "好吧……欸？等一下！是左边那家很大的餐厅吗？",
+     "pinyin": "Hǎo ba ēi děng yī xià shì zuǒ biān nà jiā hěn dà de cān tīng ma",
+     "en": "Alright… Oh? Wait a sec! Is it that really big restaurant on the left?",
+     "note": "一 is yí before the 4th 下. 家 measures restaurants.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d8",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L09 不是你要開的嗎",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wó",
-       "en": "I"
+       "trad": "好吧",
+       "simp": "好吧",
+       "pinyin": "hǎo ba",
+       "en": "alright"
       },
       {
-       "trad": "也",
-       "simp": "也",
-       "pinyin": "yě",
-       "en": "also"
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "oh"
+      },
+      {
+       "trad": "等一下",
+       "simp": "等一下",
+       "pinyin": "děng yí xià",
+       "en": "wait a sec"
       },
       {
        "trad": "是",
        "simp": "是",
        "pinyin": "shì",
-       "en": "am"
+       "en": "is it"
       },
       {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wó",
-       "en": "I"
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "on the left"
       },
       {
-       "trad": "也",
-       "simp": "也",
-       "pinyin": "yě",
-       "en": "also"
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that"
       },
       {
-       "trad": "很",
-       "simp": "很",
-       "pinyin": "hěn",
-       "en": "very"
+       "trad": "很大",
+       "simp": "很大",
+       "pinyin": "hěn dà",
+       "en": "really big"
       },
       {
-       "trad": "餓",
-       "simp": "饿",
-       "pinyin": "è",
-       "en": "hungry"
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "餐廳",
+       "simp": "餐厅",
+       "pinyin": "cāntīng",
+       "en": "restaurant"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "question"
       }
      ]
     },
     {
-     "trad": "我也是，我也很餓",
-     "simp": "我也是，我也很饿",
-     "pinyin": "Wǒ yě shì wǒ yě hěn è",
-     "en": "Me too, I'm also really hungry.",
-     "note": "我也很餓: 我 and 也 are both 3rd, and 很 is a 3rd before the 4th 餓. Marked like 我也累: each 我 → wó, and 也 stays yě. 很 stays low (hěn è). A tighter phrasing also raises the second 也 (wó yé hěn). Not measured on this take.",
-     "href": "#/lesson/mftgu_s1_l09",
-     "sourceId": "mftgu_s1_l09",
-     "itemId": "p6",
+     "trad": "是左邊那家很大的餐廳嗎？",
+     "simp": "是左边那家很大的餐厅吗？",
+     "pinyin": "Shì zuǒ biān nà jiā hěn dà de cān tīng ma",
+     "en": "Is it that really big restaurant on the left?",
+     "note": "家 is a measure word for restaurants. 很 stays low before 大. Show notes: “that really big restaurant on the left.”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p10",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L09 不是你要開的嗎",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wó",
-       "en": "I"
-      },
-      {
-       "trad": "也",
-       "simp": "也",
-       "pinyin": "yě",
-       "en": "also"
-      },
       {
        "trad": "是",
        "simp": "是",
        "pinyin": "shì",
-       "en": "am"
+       "en": "is it"
       },
       {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wó",
-       "en": "I"
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "on the left"
       },
       {
-       "trad": "也",
-       "simp": "也",
-       "pinyin": "yě",
-       "en": "also"
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that"
       },
       {
-       "trad": "很",
-       "simp": "很",
-       "pinyin": "hěn",
-       "en": "very"
+       "trad": "很大",
+       "simp": "很大",
+       "pinyin": "hěn dà",
+       "en": "really big"
       },
       {
-       "trad": "餓",
-       "simp": "饿",
-       "pinyin": "è",
-       "en": "hungry"
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "餐廳",
+       "simp": "餐厅",
+       "pinyin": "cāntīng",
+       "en": "restaurant"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "question"
       }
      ]
     }
@@ -31929,6 +33991,88 @@
     "src": "lessons/mftgu_s1_l08/audio/Vv14.mp3",
     "label": "時候 · synthetic",
     "real": false
+   }
+  },
+  {
+   "id": "pb-shi-zuo-bian-na-jia-hen-da-de-can-ting-ma-是左边那家很大的餐厅吗",
+   "kind": "phrase",
+   "trad": "是左邊那家很大的餐廳嗎？",
+   "simp": "是左边那家很大的餐厅吗？",
+   "pinyin": "Shì zuǒ biān nà jiā hěn dà de cān tīng ma",
+   "pinyinPlain": "shizuobiannajiahendadecantingma",
+   "senses": [
+    {
+     "id": "is-it-that-really-big-restaurant-on-the-left",
+     "gloss": "Is it that really big restaurant on the left?",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p10",
+       "group": "",
+       "note": "家 is a measure word for restaurants. 很 stays low before 大. Show notes: “that really big restaurant on the left.”"
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "是",
+     "simp": "是",
+     "pinyin": "shì",
+     "en": "is it"
+    },
+    {
+     "trad": "左邊",
+     "simp": "左边",
+     "pinyin": "zuǒbiān",
+     "en": "on the left"
+    },
+    {
+     "trad": "那家",
+     "simp": "那家",
+     "pinyin": "nà jiā",
+     "en": "that"
+    },
+    {
+     "trad": "很大",
+     "simp": "很大",
+     "pinyin": "hěn dà",
+     "en": "really big"
+    },
+    {
+     "trad": "的",
+     "simp": "的",
+     "pinyin": "de",
+     "en": "particle"
+    },
+    {
+     "trad": "餐廳",
+     "simp": "餐厅",
+     "pinyin": "cāntīng",
+     "en": "restaurant"
+    },
+    {
+     "trad": "嗎",
+     "simp": "吗",
+     "pinyin": "ma",
+     "en": "question"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np10.mp3",
+    "label": "是左邊那家很大的餐廳嗎？ · ⚡ natural",
+    "real": true
    }
   },
   {
@@ -34457,6 +36601,112 @@
    "audio": null
   },
   {
+   "id": "pb-ting-che-停车",
+   "kind": "word",
+   "trad": "停車",
+   "simp": "停车",
+   "pinyin": "tíng chē",
+   "pinyinPlain": "tingche",
+   "senses": [
+    {
+     "id": "to-park",
+     "gloss": "to park",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v16",
+       "group": "",
+       "note": "2+1. 趕快停車 is “hurry up and park.”"
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [
+    {
+     "trad": "沒關係，趕快停車！",
+     "simp": "没关系，赶快停车！",
+     "pinyin": "Méi guān xì gǎn kuài tíng chē",
+     "en": "It’s fine, hurry up and park!",
+     "note": "Show notes: “It’s fine, hurry up and park!”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d12",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "沒關係",
+       "simp": "没关系",
+       "pinyin": "méi guānxì",
+       "en": "it’s fine"
+      },
+      {
+       "trad": "趕快",
+       "simp": "赶快",
+       "pinyin": "gǎnkuài",
+       "en": "hurry up"
+      },
+      {
+       "trad": "停車",
+       "simp": "停车",
+       "pinyin": "tíngchē",
+       "en": "park"
+      }
+     ]
+    },
+    {
+     "trad": "沒關係，趕快停車！",
+     "simp": "没关系，赶快停车！",
+     "pinyin": "Méi guān xì gǎn kuài tíng chē",
+     "en": "It’s fine, hurry up and park!",
+     "note": "Show notes: “It’s fine, hurry up and park!” 趕 stays low before 快.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p15",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "沒關係",
+       "simp": "没关系",
+       "pinyin": "méi guānxì",
+       "en": "it’s fine"
+      },
+      {
+       "trad": "趕快",
+       "simp": "赶快",
+       "pinyin": "gǎnkuài",
+       "en": "hurry up"
+      },
+      {
+       "trad": "停車",
+       "simp": "停车",
+       "pinyin": "tíngchē",
+       "en": "park"
+      }
+     ]
+    }
+   ],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Vv16.mp3",
+    "label": "停車 · synthetic",
+    "real": false
+   }
+  },
+  {
    "id": "pb-ting-qi-lai-听起来",
    "kind": "word",
    "trad": "聽起來",
@@ -34983,6 +37233,22 @@
      "sources": [
       {
        "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v5",
+       "group": "",
+       "note": "4+4. 我忘記了 is “I forgot.”"
+      },
+      {
+       "origin": "lesson",
        "id": "mftgu_s1_l09",
        "kind": "podcast",
        "title": "MFTGU L09 · Aren't you going to drive? 不是你要開的嗎？",
@@ -35003,17 +37269,17 @@
    "words": [],
    "examples": [
     {
-     "trad": "我不會啊！妳是不是忘記了！",
-     "simp": "我不会啊！你是不是忘记了！",
-     "pinyin": "Wǒ bù huì a nǐ shì bù shì wàng jì le",
-     "en": "I can't! You forgot, didn't you?",
-     "note": "是不是 is the A-not-A question, beside 要不要 in lesson 08. 不 rises before 是: shì bú shì. Show notes print wàngjìle, so 記 keeps the 4th and 了 is light.",
-     "href": "#/lesson/mftgu_s1_l09",
-     "sourceId": "mftgu_s1_l09",
-     "itemId": "d18",
+     "trad": "我忘記了……",
+     "simp": "我忘记了……",
+     "pinyin": "Wǒ wàng jì le",
+     "en": "I forgot…",
+     "note": "我 stays low before 忘.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d3",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L09 不是你要開的嗎",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
        "trad": "我",
@@ -35022,55 +37288,31 @@
        "en": "I"
       },
       {
-       "trad": "不會",
-       "simp": "不会",
-       "pinyin": "bú huì",
-       "en": "cannot"
-      },
-      {
-       "trad": "啊",
-       "simp": "啊",
-       "pinyin": "a",
-       "en": "particle"
-      },
-      {
-       "trad": "妳",
-       "simp": "你",
-       "pinyin": "nǐ",
-       "en": "you"
-      },
-      {
-       "trad": "是不是",
-       "simp": "是不是",
-       "pinyin": "shì bú shì",
-       "en": "is it or not"
-      },
-      {
        "trad": "忘記",
        "simp": "忘记",
        "pinyin": "wàngjì",
-       "en": "to forget"
+       "en": "forgot"
       },
       {
        "trad": "了",
        "simp": "了",
        "pinyin": "le",
-       "en": "change"
+       "en": "particle"
       }
      ]
     },
     {
-     "trad": "妳是不是忘記了！",
-     "simp": "你是不是忘记了！",
-     "pinyin": "Nǐ shì bù shì wàng jì le",
-     "en": "You forgot, didn't you?",
-     "note": "是不是 is the A-not-A question, beside 要不要 in lesson 08. 不 rises before 是: shì bú shì. Show notes print wàngjìle, so 記 keeps the 4th and 了 is light.",
-     "href": "#/lesson/mftgu_s1_l09",
-     "sourceId": "mftgu_s1_l09",
-     "itemId": "p22",
+     "trad": "妳忘記怎麼去！要不要我幫妳看？",
+     "simp": "你忘记怎么去！要不要我帮你看？",
+     "pinyin": "Nǐ wàng jì zěn me qù yào bù yào wǒ bāng nǐ kàn",
+     "en": "You forgot how to go?! Do you want me to help you look at Google Maps?",
+     "note": "不 rises before the 4th 要: yào bú yào.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d4",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L09 不是你要開的嗎",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
        "trad": "妳",
@@ -35079,28 +37321,97 @@
        "en": "you"
       },
       {
-       "trad": "是不是",
-       "simp": "是不是",
-       "pinyin": "shì bú shì",
-       "en": "is it or not"
+       "trad": "忘記",
+       "simp": "忘记",
+       "pinyin": "wàngjì",
+       "en": "forgot"
+      },
+      {
+       "trad": "怎麼",
+       "simp": "怎么",
+       "pinyin": "zěnme",
+       "en": "how"
+      },
+      {
+       "trad": "去",
+       "simp": "去",
+       "pinyin": "qù",
+       "en": "to go"
+      },
+      {
+       "trad": "要不要",
+       "simp": "要不要",
+       "pinyin": "yào bú yào",
+       "en": "do you want"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "me"
+      },
+      {
+       "trad": "幫",
+       "simp": "帮",
+       "pinyin": "bāng",
+       "en": "to help"
+      },
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look at"
+      },
+      {
+       "trad": "Google Maps",
+       "simp": "Google Maps",
+       "pinyin": "Google Maps",
+       "en": "Google Maps"
+      }
+     ]
+    },
+    {
+     "trad": "我忘記了……",
+     "simp": "我忘记了……",
+     "pinyin": "Wǒ wàng jì le",
+     "en": "I forgot…",
+     "note": "我 stays low before 忘.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p3",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
       },
       {
        "trad": "忘記",
        "simp": "忘记",
        "pinyin": "wàngjì",
-       "en": "to forget"
+       "en": "forgot"
       },
       {
        "trad": "了",
        "simp": "了",
        "pinyin": "le",
-       "en": "change"
+       "en": "particle"
       }
      ]
     }
    ],
    "audio": {
-    "src": "lessons/mftgu_s1_l09/audio/Vv17.mp3",
+    "src": "lessons/mftgu_s1_l11/audio/Vv5.mp3",
     "label": "忘記 · synthetic",
     "real": false
    }
@@ -35941,6 +38252,172 @@
    }
   },
   {
+   "id": "pb-wen-ti-问题",
+   "kind": "word",
+   "trad": "問題",
+   "simp": "问题",
+   "pinyin": "wèn tí",
+   "pinyinPlain": "wenti",
+   "senses": [
+    {
+     "id": "a-problem",
+     "gloss": "a problem",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v13",
+       "group": "",
+       "note": "4+2. 有問題了 is “have a problem,” with 了 for the new situation."
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [
+    {
+     "trad": "喔！對！就是那家！我的眼睛有問題了",
+     "simp": "喔！对！就是那家！我的眼睛有问题了",
+     "pinyin": "Ō duì jiù shì nà jiā wǒ de yǎn jīng yǒu wèn tí le",
+     "en": "Oh! Yeah! That’s the one! My eyes have a problem.",
+     "note": "Show notes: “Oh! Yeah! That’s the one! My eyes have a problem.”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d11",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "喔",
+       "simp": "喔",
+       "pinyin": "ō",
+       "en": "oh"
+      },
+      {
+       "trad": "對",
+       "simp": "对",
+       "pinyin": "duì",
+       "en": "yeah"
+      },
+      {
+       "trad": "就是",
+       "simp": "就是",
+       "pinyin": "jiùshì",
+       "en": "that’s the one"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "my"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "眼睛",
+       "simp": "眼睛",
+       "pinyin": "yǎnjīng",
+       "en": "eyes"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "have"
+      },
+      {
+       "trad": "問題",
+       "simp": "问题",
+       "pinyin": "wèntí",
+       "en": "a problem"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "now"
+      }
+     ]
+    },
+    {
+     "trad": "我的眼睛有問題了",
+     "simp": "我的眼睛有问题了",
+     "pinyin": "Wǒ de yǎn jīng yǒu wèn tí le",
+     "en": "My eyes have a problem.",
+     "note": "Show notes: “My eyes have a problem.” 了 marks the new situation. 眼 stays low before 睛, and 有 stays low before 問.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p14",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "my"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "眼睛",
+       "simp": "眼睛",
+       "pinyin": "yǎnjīng",
+       "en": "eyes"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "have"
+      },
+      {
+       "trad": "問題",
+       "simp": "问题",
+       "pinyin": "wèntí",
+       "en": "a problem"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "now"
+      }
+     ]
+    }
+   ],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Vv13.mp3",
+    "label": "問題 · synthetic",
+    "real": false
+   }
+  },
+  {
    "id": "pb-wo-我",
    "kind": "word",
    "trad": "我",
@@ -36072,131 +38549,17 @@
    "words": [],
    "examples": [
     {
-     "trad": "怎麼辦？我好餓。我想去吃飯！",
-     "simp": "怎么办？我好饿。我想去吃饭！",
-     "pinyin": "Zěn me bàn wǒ hǎo è wǒ xiǎng qù chī fàn",
-     "en": "What are we gonna do? I’m so hungry. I want to go eat!",
-     "note": "我好餓: 我 and 好 are both 3rd, and 餓 is a 4th, so only 我 rises: wó hǎo è. 我想 is the same pair: wó xiǎng.",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d1",
+     "trad": "喔！對！就是那家！我的眼睛有問題了",
+     "simp": "喔！对！就是那家！我的眼睛有问题了",
+     "pinyin": "Ō duì jiù shì nà jiā wǒ de yǎn jīng yǒu wèn tí le",
+     "en": "Oh! Yeah! That’s the one! My eyes have a problem.",
+     "note": "Show notes: “Oh! Yeah! That’s the one! My eyes have a problem.”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d11",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
-     "words": [
-      {
-       "trad": "怎麼辦",
-       "simp": "怎么办",
-       "pinyin": "zěnme bàn",
-       "en": "what are we going to do"
-      },
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wó",
-       "en": "I"
-      },
-      {
-       "trad": "好",
-       "simp": "好",
-       "pinyin": "hǎo",
-       "en": "so"
-      },
-      {
-       "trad": "餓",
-       "simp": "饿",
-       "pinyin": "è",
-       "en": "hungry"
-      },
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wó",
-       "en": "I"
-      },
-      {
-       "trad": "想",
-       "simp": "想",
-       "pinyin": "xiǎng",
-       "en": "to want"
-      },
-      {
-       "trad": "去",
-       "simp": "去",
-       "pinyin": "qù",
-       "en": "to go"
-      },
-      {
-       "trad": "吃飯",
-       "simp": "吃饭",
-       "pinyin": "chī fàn",
-       "en": "to eat"
-      }
-     ]
-    },
-    {
-     "trad": "我當然知道啊！沒問題的！",
-     "simp": "我当然知道啊！没问题的！",
-     "pinyin": "Wǒ dāng rán zhī dào a méi wèn tí de",
-     "en": "Of course I know! No problem!",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d10",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
-     "words": [
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I"
-      },
-      {
-       "trad": "當然",
-       "simp": "当然",
-       "pinyin": "dāngrán",
-       "en": "of course"
-      },
-      {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "know"
-      },
-      {
-       "trad": "啊",
-       "simp": "啊",
-       "pinyin": "a",
-       "en": "particle"
-      },
-      {
-       "trad": "沒問題",
-       "simp": "没问题",
-       "pinyin": "méi wèntí",
-       "en": "no problem"
-      },
-      {
-       "trad": "的",
-       "simp": "的",
-       "pinyin": "de",
-       "en": "particle"
-      }
-     ]
-    },
-    {
-     "trad": "喔！我知道了！我們可以開我媽的車",
-     "simp": "喔！我知道了！我们可以开我妈的车",
-     "pinyin": "Ō wǒ zhī dào le wǒ men kě yǐ kāi wǒ mā de chē",
-     "en": "Oh! I got it! We can drive my mom’s car.",
-     "note": "Show notes: 我知道了 is literally closer to “I know,” and it’s what you say for “I got it!” 可以 is 3+3: ké yǐ.",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d2",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
        "trad": "喔",
@@ -36205,40 +38568,22 @@
        "en": "oh"
       },
       {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I"
+       "trad": "對",
+       "simp": "对",
+       "pinyin": "duì",
+       "en": "yeah"
       },
       {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "to know"
+       "trad": "就是",
+       "simp": "就是",
+       "pinyin": "jiùshì",
+       "en": "that’s the one"
       },
       {
-       "trad": "了",
-       "simp": "了",
-       "pinyin": "le",
-       "en": "got it"
-      },
-      {
-       "trad": "我們",
-       "simp": "我们",
-       "pinyin": "wǒmen",
-       "en": "we"
-      },
-      {
-       "trad": "可以",
-       "simp": "可以",
-       "pinyin": "ké yǐ",
-       "en": "can"
-      },
-      {
-       "trad": "開",
-       "simp": "开",
-       "pinyin": "kāi",
-       "en": "to drive"
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
       },
       {
        "trad": "我",
@@ -36247,22 +38592,142 @@
        "en": "my"
       },
       {
-       "trad": "媽",
-       "simp": "妈",
-       "pinyin": "mā",
-       "en": "mom"
-      },
-      {
        "trad": "的",
        "simp": "的",
        "pinyin": "de",
-       "en": "’s"
+       "en": "particle"
       },
       {
-       "trad": "車",
-       "simp": "车",
-       "pinyin": "chē",
-       "en": "car"
+       "trad": "眼睛",
+       "simp": "眼睛",
+       "pinyin": "yǎnjīng",
+       "en": "eyes"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "have"
+      },
+      {
+       "trad": "問題",
+       "simp": "问题",
+       "pinyin": "wèntí",
+       "en": "a problem"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "now"
+      }
+     ]
+    },
+    {
+     "trad": "我忘記了……",
+     "simp": "我忘记了……",
+     "pinyin": "Wǒ wàng jì le",
+     "en": "I forgot…",
+     "note": "我 stays low before 忘.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d3",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "I"
+      },
+      {
+       "trad": "忘記",
+       "simp": "忘记",
+       "pinyin": "wàngjì",
+       "en": "forgot"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "particle"
+      }
+     ]
+    },
+    {
+     "trad": "妳忘記怎麼去！要不要我幫妳看？",
+     "simp": "你忘记怎么去！要不要我帮你看？",
+     "pinyin": "Nǐ wàng jì zěn me qù yào bù yào wǒ bāng nǐ kàn",
+     "en": "You forgot how to go?! Do you want me to help you look at Google Maps?",
+     "note": "不 rises before the 4th 要: yào bú yào.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d4",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "忘記",
+       "simp": "忘记",
+       "pinyin": "wàngjì",
+       "en": "forgot"
+      },
+      {
+       "trad": "怎麼",
+       "simp": "怎么",
+       "pinyin": "zěnme",
+       "en": "how"
+      },
+      {
+       "trad": "去",
+       "simp": "去",
+       "pinyin": "qù",
+       "en": "to go"
+      },
+      {
+       "trad": "要不要",
+       "simp": "要不要",
+       "pinyin": "yào bú yào",
+       "en": "do you want"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "me"
+      },
+      {
+       "trad": "幫",
+       "simp": "帮",
+       "pinyin": "bāng",
+       "en": "to help"
+      },
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look at"
+      },
+      {
+       "trad": "Google Maps",
+       "simp": "Google Maps",
+       "pinyin": "Google Maps",
+       "en": "Google Maps"
       }
      ]
     }
@@ -37041,6 +39506,82 @@
    "audio": {
     "src": "lessons/mftgu_s1_l10/audio/Fd10.mp3",
     "label": "我當然知道啊！沒問題的！ · dialogue (natural)",
+    "real": true
+   }
+  },
+  {
+   "id": "pb-wo-de-yan-jing-you-wen-ti-le-我的眼睛有问题了",
+   "kind": "phrase",
+   "trad": "我的眼睛有問題了",
+   "simp": "我的眼睛有问题了",
+   "pinyin": "Wǒ de yǎn jīng yǒu wèn tí le",
+   "pinyinPlain": "wodeyanjingyouwentile",
+   "senses": [
+    {
+     "id": "my-eyes-have-a-problem",
+     "gloss": "My eyes have a problem.",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p14",
+       "group": "",
+       "note": "Show notes: “My eyes have a problem.” 了 marks the new situation. 眼 stays low before 睛, and 有 stays low before 問."
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "my"
+    },
+    {
+     "trad": "的",
+     "simp": "的",
+     "pinyin": "de",
+     "en": "particle"
+    },
+    {
+     "trad": "眼睛",
+     "simp": "眼睛",
+     "pinyin": "yǎnjīng",
+     "en": "eyes"
+    },
+    {
+     "trad": "有",
+     "simp": "有",
+     "pinyin": "yǒu",
+     "en": "have"
+    },
+    {
+     "trad": "問題",
+     "simp": "问题",
+     "pinyin": "wèntí",
+     "en": "a problem"
+    },
+    {
+     "trad": "了",
+     "simp": "了",
+     "pinyin": "le",
+     "en": "now"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np14.mp3",
+    "label": "我的眼睛有問題了 · ⚡ natural",
     "real": true
    }
   },
@@ -39474,6 +42015,64 @@
    "audio": {
     "src": "lessons/mftgu_s1_l05/audio/Fd2.mp3",
     "label": "我聽得到！你呢？你聽得到嗎？ · dialogue (natural)",
+    "real": true
+   }
+  },
+  {
+   "id": "pb-wo-wang-ji-le-我忘记了",
+   "kind": "phrase",
+   "trad": "我忘記了……",
+   "simp": "我忘记了……",
+   "pinyin": "Wǒ wàng jì le",
+   "pinyinPlain": "wowangjile",
+   "senses": [
+    {
+     "id": "i-forgot",
+     "gloss": "I forgot…",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p3",
+       "group": "",
+       "note": "我 stays low before 忘."
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "I"
+    },
+    {
+     "trad": "忘記",
+     "simp": "忘记",
+     "pinyin": "wàngjì",
+     "en": "forgot"
+    },
+    {
+     "trad": "了",
+     "simp": "了",
+     "pinyin": "le",
+     "en": "particle"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np3.mp3",
+    "label": "我忘記了…… · ⚡ natural",
     "real": true
    }
   },
@@ -44632,6 +47231,172 @@
    }
   },
   {
+   "id": "pb-yan-jing-眼睛",
+   "kind": "word",
+   "trad": "眼睛",
+   "simp": "眼睛",
+   "pinyin": "yǎn jīng",
+   "pinyinPlain": "yanjing",
+   "senses": [
+    {
+     "id": "eyes",
+     "gloss": "eyes",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v12",
+       "group": "",
+       "note": "眼 is 3rd before the 1st 睛, so it stays low. 我的眼睛 is “my eyes.”"
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [
+    {
+     "trad": "喔！對！就是那家！我的眼睛有問題了",
+     "simp": "喔！对！就是那家！我的眼睛有问题了",
+     "pinyin": "Ō duì jiù shì nà jiā wǒ de yǎn jīng yǒu wèn tí le",
+     "en": "Oh! Yeah! That’s the one! My eyes have a problem.",
+     "note": "Show notes: “Oh! Yeah! That’s the one! My eyes have a problem.”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d11",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "喔",
+       "simp": "喔",
+       "pinyin": "ō",
+       "en": "oh"
+      },
+      {
+       "trad": "對",
+       "simp": "对",
+       "pinyin": "duì",
+       "en": "yeah"
+      },
+      {
+       "trad": "就是",
+       "simp": "就是",
+       "pinyin": "jiùshì",
+       "en": "that’s the one"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "my"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "眼睛",
+       "simp": "眼睛",
+       "pinyin": "yǎnjīng",
+       "en": "eyes"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "have"
+      },
+      {
+       "trad": "問題",
+       "simp": "问题",
+       "pinyin": "wèntí",
+       "en": "a problem"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "now"
+      }
+     ]
+    },
+    {
+     "trad": "我的眼睛有問題了",
+     "simp": "我的眼睛有问题了",
+     "pinyin": "Wǒ de yǎn jīng yǒu wèn tí le",
+     "en": "My eyes have a problem.",
+     "note": "Show notes: “My eyes have a problem.” 了 marks the new situation. 眼 stays low before 睛, and 有 stays low before 問.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p14",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "my"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "眼睛",
+       "simp": "眼睛",
+       "pinyin": "yǎnjīng",
+       "en": "eyes"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "have"
+      },
+      {
+       "trad": "問題",
+       "simp": "问题",
+       "pinyin": "wèntí",
+       "en": "a problem"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "now"
+      }
+     ]
+    }
+   ],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Vv12.mp3",
+    "label": "眼睛 · synthetic",
+    "real": false
+   }
+  },
+  {
    "id": "pb-yao-要",
    "kind": "word",
    "trad": "要",
@@ -44826,7 +47591,7 @@
   },
   {
    "id": "pb-yao-bu-yao-要不要",
-   "kind": "phrase",
+   "kind": "word",
    "trad": "要不要",
    "simp": "要不要",
    "pinyin": "yào bù yào",
@@ -44834,6 +47599,28 @@
    "senses": [
     {
      "id": "do-you-want",
+     "gloss": "do you want",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v6",
+       "group": "",
+       "note": "Say yào bú yào. 不 rises before the 4th 要. Same change as 要不要 in lesson 08."
+      }
+     ]
+    },
+    {
+     "id": "do-you-want-2",
      "gloss": "do you want...?",
      "sources": [
       {
@@ -44857,6 +47644,132 @@
    ],
    "words": [],
    "examples": [
+    {
+     "trad": "妳忘記怎麼去！要不要我幫妳看？",
+     "simp": "你忘记怎么去！要不要我帮你看？",
+     "pinyin": "Nǐ wàng jì zěn me qù yào bù yào wǒ bāng nǐ kàn",
+     "en": "You forgot how to go?! Do you want me to help you look at Google Maps?",
+     "note": "不 rises before the 4th 要: yào bú yào.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d4",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "忘記",
+       "simp": "忘记",
+       "pinyin": "wàngjì",
+       "en": "forgot"
+      },
+      {
+       "trad": "怎麼",
+       "simp": "怎么",
+       "pinyin": "zěnme",
+       "en": "how"
+      },
+      {
+       "trad": "去",
+       "simp": "去",
+       "pinyin": "qù",
+       "en": "to go"
+      },
+      {
+       "trad": "要不要",
+       "simp": "要不要",
+       "pinyin": "yào bú yào",
+       "en": "do you want"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "me"
+      },
+      {
+       "trad": "幫",
+       "simp": "帮",
+       "pinyin": "bāng",
+       "en": "to help"
+      },
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look at"
+      },
+      {
+       "trad": "Google Maps",
+       "simp": "Google Maps",
+       "pinyin": "Google Maps",
+       "en": "Google Maps"
+      }
+     ]
+    },
+    {
+     "trad": "要不要我幫妳看？",
+     "simp": "要不要我帮你看？",
+     "pinyin": "Yào bù yào wǒ bāng nǐ kàn",
+     "en": "Do you want me to help you look at Google Maps?",
+     "note": "不 rises before the 4th 要: yào bú yào. Show notes keep “Google Maps” in the Mandarin line.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p5",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "要不要",
+       "simp": "要不要",
+       "pinyin": "yào bú yào",
+       "en": "do you want"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "me"
+      },
+      {
+       "trad": "幫",
+       "simp": "帮",
+       "pinyin": "bāng",
+       "en": "to help"
+      },
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look at"
+      },
+      {
+       "trad": "Google Maps",
+       "simp": "Google Maps",
+       "pinyin": "Google Maps",
+       "en": "Google Maps"
+      }
+     ]
+    },
     {
      "trad": "我要去吃晚餐了，妳要不要跟我一起去？",
      "simp": "我要去吃晚餐了，你要不要跟我一起去？",
@@ -44943,63 +47856,88 @@
        "en": "to go"
       }
      ]
-    },
+    }
+   ],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Vv6.mp3",
+    "label": "要不要 · synthetic",
+    "real": false
+   }
+  },
+  {
+   "id": "pb-yao-bu-yao-wo-bang-ni-kan-要不要我帮你看",
+   "kind": "phrase",
+   "trad": "要不要我幫妳看？",
+   "simp": "要不要我帮你看？",
+   "pinyin": "Yào bù yào wǒ bāng nǐ kàn",
+   "pinyinPlain": "yaobuyaowobangnikan",
+   "senses": [
     {
-     "trad": "妳要不要跟我一起去？",
-     "simp": "你要不要跟我一起去？",
-     "pinyin": "Nǐ yào bù yào gēn wǒ yī qǐ qù",
-     "en": "Do you want to come with me?",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l08",
-     "sourceId": "mftgu_s1_l08",
-     "itemId": "p6",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L08 你最喜歡吃什麼",
-     "words": [
+     "id": "do-you-want-me-to-help-you-look-at-google-maps",
+     "gloss": "Do you want me to help you look at Google Maps?",
+     "sources": [
       {
-       "trad": "妳",
-       "simp": "你",
-       "pinyin": "nǐ",
-       "en": "you"
-      },
-      {
-       "trad": "要不要",
-       "simp": "要不要",
-       "pinyin": "yào bú yào",
-       "en": "do you want"
-      },
-      {
-       "trad": "跟",
-       "simp": "跟",
-       "pinyin": "gēn",
-       "en": "with"
-      },
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "me"
-      },
-      {
-       "trad": "一起",
-       "simp": "一起",
-       "pinyin": "yì qǐ",
-       "en": "together"
-      },
-      {
-       "trad": "去",
-       "simp": "去",
-       "pinyin": "qù",
-       "en": "to go"
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p5",
+       "group": "",
+       "note": "不 rises before the 4th 要: yào bú yào. Show notes keep “Google Maps” in the Mandarin line."
       }
      ]
     }
    ],
+   "words": [
+    {
+     "trad": "要不要",
+     "simp": "要不要",
+     "pinyin": "yào bú yào",
+     "en": "do you want"
+    },
+    {
+     "trad": "我",
+     "simp": "我",
+     "pinyin": "wǒ",
+     "en": "me"
+    },
+    {
+     "trad": "幫",
+     "simp": "帮",
+     "pinyin": "bāng",
+     "en": "to help"
+    },
+    {
+     "trad": "妳",
+     "simp": "你",
+     "pinyin": "nǐ",
+     "en": "you"
+    },
+    {
+     "trad": "看",
+     "simp": "看",
+     "pinyin": "kàn",
+     "en": "look at"
+    },
+    {
+     "trad": "Google Maps",
+     "simp": "Google Maps",
+     "pinyin": "Google Maps",
+     "en": "Google Maps"
+    }
+   ],
+   "examples": [],
    "audio": {
-    "src": "lessons/mftgu_s1_l08/audio/Vv7.mp3",
-    "label": "要不要 · synthetic",
-    "real": false
+    "src": "lessons/mftgu_s1_l11/audio/Np5.mp3",
+    "label": "要不要我幫你看Google Maps？ · ⚡ natural",
+    "real": true
    }
   },
   {
@@ -46679,6 +49617,132 @@
    "words": [],
    "examples": [
     {
+     "trad": "喔！對！就是那家！我的眼睛有問題了",
+     "simp": "喔！对！就是那家！我的眼睛有问题了",
+     "pinyin": "Ō duì jiù shì nà jiā wǒ de yǎn jīng yǒu wèn tí le",
+     "en": "Oh! Yeah! That’s the one! My eyes have a problem.",
+     "note": "Show notes: “Oh! Yeah! That’s the one! My eyes have a problem.”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d11",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "喔",
+       "simp": "喔",
+       "pinyin": "ō",
+       "en": "oh"
+      },
+      {
+       "trad": "對",
+       "simp": "对",
+       "pinyin": "duì",
+       "en": "yeah"
+      },
+      {
+       "trad": "就是",
+       "simp": "就是",
+       "pinyin": "jiùshì",
+       "en": "that’s the one"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
+      },
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "my"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "眼睛",
+       "simp": "眼睛",
+       "pinyin": "yǎnjīng",
+       "en": "eyes"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "have"
+      },
+      {
+       "trad": "問題",
+       "simp": "问题",
+       "pinyin": "wèntí",
+       "en": "a problem"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "now"
+      }
+     ]
+    },
+    {
+     "trad": "我的眼睛有問題了",
+     "simp": "我的眼睛有问题了",
+     "pinyin": "Wǒ de yǎn jīng yǒu wèn tí le",
+     "en": "My eyes have a problem.",
+     "note": "Show notes: “My eyes have a problem.” 了 marks the new situation. 眼 stays low before 睛, and 有 stays low before 問.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p14",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "我",
+       "simp": "我",
+       "pinyin": "wǒ",
+       "en": "my"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "眼睛",
+       "simp": "眼睛",
+       "pinyin": "yǎnjīng",
+       "en": "eyes"
+      },
+      {
+       "trad": "有",
+       "simp": "有",
+       "pinyin": "yǒu",
+       "en": "have"
+      },
+      {
+       "trad": "問題",
+       "simp": "问题",
+       "pinyin": "wèntí",
+       "en": "a problem"
+      },
+      {
+       "trad": "了",
+       "simp": "了",
+       "pinyin": "le",
+       "en": "now"
+      }
+     ]
+    },
+    {
      "trad": "有道理",
      "simp": "有道理",
      "pinyin": "Yǒu dào lǐ",
@@ -46691,90 +49755,6 @@
      "kind": "conversation",
      "short": "Nov 20 texting",
      "words": [
-      {
-       "trad": "有",
-       "simp": "有",
-       "pinyin": "yǒu",
-       "en": "to have; there is"
-      },
-      {
-       "trad": "道理",
-       "simp": "道理",
-       "pinyin": "dàolǐ",
-       "en": "reason; sense"
-      }
-     ]
-    },
-    {
-     "trad": "啊，有道理",
-     "simp": "啊，有道理",
-     "pinyin": "A yǒu dào lǐ",
-     "en": "Ah, that makes sense.",
-     "note": "",
-     "href": "#/practice/cp_2026_11_20_chat",
-     "sourceId": "cp_2026_11_20_chat",
-     "itemId": "s12",
-     "origin": "conversation",
-     "kind": "conversation",
-     "short": "Nov 20 texting",
-     "words": [
-      {
-       "trad": "啊",
-       "simp": "啊",
-       "pinyin": "a",
-       "en": "ah; interjection"
-      },
-      {
-       "trad": "有",
-       "simp": "有",
-       "pinyin": "yǒu",
-       "en": "to have; there is"
-      },
-      {
-       "trad": "道理",
-       "simp": "道理",
-       "pinyin": "dàolǐ",
-       "en": "reason; sense"
-      }
-     ]
-    },
-    {
-     "trad": "啊啊啊啊，有道理",
-     "simp": "啊啊啊啊，有道理",
-     "pinyin": "A a a a yǒu dào lǐ",
-     "en": "Ahhh, that makes sense (playful).",
-     "note": "Repeating 啊 is natural and playful in casual texting, like a drawn-out \"ahhh.\"",
-     "href": "#/practice/cp_2026_11_20_chat",
-     "sourceId": "cp_2026_11_20_chat",
-     "itemId": "s13",
-     "origin": "conversation",
-     "kind": "conversation",
-     "short": "Nov 20 texting",
-     "words": [
-      {
-       "trad": "啊",
-       "simp": "啊",
-       "pinyin": "a",
-       "en": "ah; interjection"
-      },
-      {
-       "trad": "啊",
-       "simp": "啊",
-       "pinyin": "a",
-       "en": "ah; interjection"
-      },
-      {
-       "trad": "啊",
-       "simp": "啊",
-       "pinyin": "a",
-       "en": "ah; interjection"
-      },
-      {
-       "trad": "啊",
-       "simp": "啊",
-       "pinyin": "a",
-       "en": "ah; interjection"
-      },
       {
        "trad": "有",
        "simp": "有",
@@ -47597,114 +50577,57 @@
    "words": [],
    "examples": [
     {
-     "trad": "我坐在外面",
-     "simp": "我坐在外面",
-     "pinyin": "Wǒ zuò zài wài miàn",
-     "en": "I'm sitting outside.",
-     "note": "",
-     "href": "#/practice/cp_2026_11_20_chat",
-     "sourceId": "cp_2026_11_20_chat",
-     "itemId": "s34",
-     "origin": "conversation",
-     "kind": "conversation",
-     "short": "Nov 20 texting",
-     "words": [
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I; me"
-      },
-      {
-       "trad": "坐",
-       "simp": "坐",
-       "pinyin": "zuò",
-       "en": "to sit"
-      },
-      {
-       "trad": "在",
-       "simp": "在",
-       "pinyin": "zài",
-       "en": "at; in"
-      },
-      {
-       "trad": "外面",
-       "simp": "外面",
-       "pinyin": "wàimiàn",
-       "en": "outside"
-      }
-     ]
-    },
-    {
-     "trad": "我在外面坐著呢",
-     "simp": "我在外面坐着呢",
-     "pinyin": "Wǒ zài wài miàn zuò zhe ne",
-     "en": "I'm sitting outside (right now).",
-     "note": "着 shows the sitting is ongoing. 呢 adds a \"just so you know\" feel.",
-     "href": "#/practice/cp_2026_11_20_chat",
-     "sourceId": "cp_2026_11_20_chat",
-     "itemId": "s35",
-     "origin": "conversation",
-     "kind": "conversation",
-     "short": "Nov 20 texting",
-     "words": [
-      {
-       "trad": "我",
-       "simp": "我",
-       "pinyin": "wǒ",
-       "en": "I; me"
-      },
-      {
-       "trad": "在",
-       "simp": "在",
-       "pinyin": "zài",
-       "en": "at; in"
-      },
-      {
-       "trad": "外面",
-       "simp": "外面",
-       "pinyin": "wàimiàn",
-       "en": "outside"
-      },
-      {
-       "trad": "坐",
-       "simp": "坐",
-       "pinyin": "zuò",
-       "en": "to sit"
-      },
-      {
-       "trad": "著",
-       "simp": "着",
-       "pinyin": "zhe",
-       "en": "ongoing aspect"
-      },
-      {
-       "trad": "呢",
-       "simp": "呢",
-       "pinyin": "ne",
-       "en": "softening particle"
-      }
-     ]
-    },
-    {
-     "trad": "我爸爸在電腦公司工作。",
-     "simp": "我爸爸在电脑公司工作。",
-     "pinyin": "Wǒ bà ba zài diàn nǎo gōng sī gōng zuò",
-     "en": "My father works at a computer company. (template: swap in your real family)",
-     "note": "",
-     "href": "#/lesson/lm_b1_l04",
-     "sourceId": "lm_b1_l04",
-     "itemId": "y1",
+     "trad": "欸？餐廳在哪裡……",
+     "simp": "欸？餐厅在哪里……",
+     "pinyin": "Ēi cān tīng zài nǎ lǐ",
+     "en": "Huh? Where’s the restaurant…",
+     "note": "哪裡 is 3+3: ná lǐ. 裡 is a full 3rd at the end of the line.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d1",
      "origin": "lesson",
-     "kind": "textbook",
-     "short": "L04 電腦公司 · prep",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
       {
-       "trad": "我爸爸",
-       "simp": "我爸爸",
-       "pinyin": "wǒ bàba",
-       "en": "my father"
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "huh"
       },
+      {
+       "trad": "餐廳",
+       "simp": "餐厅",
+       "pinyin": "cāntīng",
+       "en": "restaurant"
+      },
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "is located"
+      },
+      {
+       "trad": "哪裡",
+       "simp": "哪里",
+       "pinyin": "ná lǐ",
+       "en": "where"
+      }
+     ]
+    },
+    {
+     "trad": "在那裡啊！",
+     "simp": "在那里啊！",
+     "pinyin": "Zài nà lǐ a",
+     "en": "There!",
+     "note": "Show notes: “There!”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d10",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
       {
        "trad": "在",
        "simp": "在",
@@ -47712,16 +50635,49 @@
        "en": "at"
       },
       {
-       "trad": "電腦公司",
-       "simp": "电脑公司",
-       "pinyin": "diànnǎo gōngsī",
-       "en": "computer company"
+       "trad": "那裡",
+       "simp": "那里",
+       "pinyin": "nàlǐ",
+       "en": "there"
       },
       {
-       "trad": "工作",
-       "simp": "工作",
-       "pinyin": "gōngzuò",
-       "en": "to work; job"
+       "trad": "啊",
+       "simp": "啊",
+       "pinyin": "a",
+       "en": "particle"
+      }
+     ]
+    },
+    {
+     "trad": "在哪裡啊？",
+     "simp": "在哪里啊？",
+     "pinyin": "Zài nǎ lǐ a",
+     "en": "Where?!",
+     "note": "哪裡 is 3+3: ná lǐ. Before 啊, 裡 stays low.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d9",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "在",
+       "simp": "在",
+       "pinyin": "zài",
+       "en": "at"
+      },
+      {
+       "trad": "哪裡",
+       "simp": "哪里",
+       "pinyin": "ná lǐ",
+       "en": "where"
+      },
+      {
+       "trad": "啊",
+       "simp": "啊",
+       "pinyin": "a",
+       "en": "particle"
       }
      ]
     }
@@ -47769,6 +50725,151 @@
     "src": "lessons/lm_b1_l01/audio/v24.mp3",
     "label": "再見 · synthetic",
     "real": false
+   }
+  },
+  {
+   "id": "pb-zai-na-li-a-在哪里啊",
+   "kind": "phrase",
+   "trad": "在哪裡啊？",
+   "simp": "在哪里啊？",
+   "pinyin": "Zài nǎ lǐ a",
+   "pinyinPlain": "zainalia",
+   "senses": [
+    {
+     "id": "where",
+     "gloss": "Where?!",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p11",
+       "group": "",
+       "note": "哪裡 is 3+3: ná lǐ. Before 啊, 裡 stays low. 啊 after -i is often ya; the character follows the show notes (啊)."
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "在",
+     "simp": "在",
+     "pinyin": "zài",
+     "en": "at"
+    },
+    {
+     "trad": "哪裡",
+     "simp": "哪里",
+     "pinyin": "ná lǐ",
+     "en": "where"
+    },
+    {
+     "trad": "啊",
+     "simp": "啊",
+     "pinyin": "a",
+     "en": "particle"
+    }
+   ],
+   "examples": [
+    {
+     "trad": "我今天還啊，妳呢？妳在哪裡啊？",
+     "simp": "我今天还啊，你呢？你在哪里啊？",
+     "pinyin": "Wǒ jīn tiān hái a nǐ ne Nǐ zài nǎ lǐ a",
+     "en": "I'm pretty OK today. You? Where are you?",
+     "note": "",
+     "href": "#/lesson/mftgu_s1_l06",
+     "sourceId": "mftgu_s1_l06",
+     "itemId": "d2",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L06 我還在等",
+     "words": []
+    },
+    {
+     "trad": "妳在哪裡啊？",
+     "simp": "你在哪里啊？",
+     "pinyin": "Nǐ zài nǎ lǐ a",
+     "en": "Where are you?",
+     "note": "",
+     "href": "#/lesson/mftgu_s1_l06",
+     "sourceId": "mftgu_s1_l06",
+     "itemId": "p3",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L06 我還在等",
+     "words": []
+    }
+   ],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np11.mp3",
+    "label": "在哪裡啊？ · ⚡ natural",
+    "real": true
+   }
+  },
+  {
+   "id": "pb-zai-na-li-a-在那里啊",
+   "kind": "phrase",
+   "trad": "在那裡啊！",
+   "simp": "在那里啊！",
+   "pinyin": "Zài nà lǐ a",
+   "pinyinPlain": "zainalia",
+   "senses": [
+    {
+     "id": "there",
+     "gloss": "There!",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "lines",
+       "sectionTitle": "Listen & repeat",
+       "itemId": "p12",
+       "group": "",
+       "note": "裡 stays low before 啊. 啊 after -i is often ya; the character follows the show notes (啊)."
+      }
+     ]
+    }
+   ],
+   "words": [
+    {
+     "trad": "在",
+     "simp": "在",
+     "pinyin": "zài",
+     "en": "at"
+    },
+    {
+     "trad": "那裡",
+     "simp": "那里",
+     "pinyin": "nàlǐ",
+     "en": "there"
+    },
+    {
+     "trad": "啊",
+     "simp": "啊",
+     "pinyin": "a",
+     "en": "particle"
+    }
+   ],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Np12.mp3",
+    "label": "在那裡啊！ · ⚡ natural",
+    "real": true
    }
   },
   {
@@ -48195,48 +51296,18 @@
    "words": [],
    "examples": [
     {
-     "trad": "好吧，那……我們走吧。妳知道怎麼去嗎？",
-     "simp": "好吧，那……我们走吧。你知道怎么去吗？",
-     "pinyin": "Hǎo ba nà wǒ men zǒu ba nǐ zhī dào zěn me qù ma",
-     "en": "Fine… so, let’s go. Do you know how to go there?",
-     "note": "走 before 吧 stays low. The show notes’ literal for 走 is “walk”; 我們走吧 is “let’s go.”",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "d9",
+     "trad": "妳不知道怎麼去？",
+     "simp": "你不知道怎么去？",
+     "pinyin": "Nǐ bù zhī dào zěn me qù",
+     "en": "You don’t know how to go?",
+     "note": "知 is 1st, so 不 stays bù: bù zhīdào.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d2",
      "origin": "lesson",
      "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
+     "short": "MFTGU L11 你不知道怎麼去",
      "words": [
-      {
-       "trad": "好吧",
-       "simp": "好吧",
-       "pinyin": "hǎo ba",
-       "en": "fine"
-      },
-      {
-       "trad": "那",
-       "simp": "那",
-       "pinyin": "nà",
-       "en": "so"
-      },
-      {
-       "trad": "我們",
-       "simp": "我们",
-       "pinyin": "wǒmen",
-       "en": "we"
-      },
-      {
-       "trad": "走",
-       "simp": "走",
-       "pinyin": "zǒu",
-       "en": "go"
-      },
-      {
-       "trad": "吧",
-       "simp": "吧",
-       "pinyin": "ba",
-       "en": "let’s"
-      },
       {
        "trad": "妳",
        "simp": "你",
@@ -48244,10 +51315,49 @@
        "en": "you"
       },
       {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "to know"
+       "trad": "不知道",
+       "simp": "不知道",
+       "pinyin": "bù zhīdào",
+       "en": "don’t know"
+      },
+      {
+       "trad": "怎麼",
+       "simp": "怎么",
+       "pinyin": "zěnme",
+       "en": "how"
+      },
+      {
+       "trad": "去",
+       "simp": "去",
+       "pinyin": "qù",
+       "en": "to go"
+      }
+     ]
+    },
+    {
+     "trad": "妳忘記怎麼去！要不要我幫妳看？",
+     "simp": "你忘记怎么去！要不要我帮你看？",
+     "pinyin": "Nǐ wàng jì zěn me qù yào bù yào wǒ bāng nǐ kàn",
+     "en": "You forgot how to go?! Do you want me to help you look at Google Maps?",
+     "note": "不 rises before the 4th 要: yào bú yào.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d4",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "忘記",
+       "simp": "忘记",
+       "pinyin": "wàngjì",
+       "en": "forgot"
       },
       {
        "trad": "怎麼",
@@ -48262,100 +51372,79 @@
        "en": "to go"
       },
       {
-       "trad": "嗎",
-       "simp": "吗",
-       "pinyin": "ma",
-       "en": "question"
-      }
-     ]
-    },
-    {
-     "trad": "妳知道怎麼去嗎？",
-     "simp": "你知道怎么去吗？",
-     "pinyin": "Nǐ zhī dào zěn me qù ma",
-     "en": "Do you know how to go there?",
-     "note": "",
-     "href": "#/lesson/mftgu_s1_l10",
-     "sourceId": "mftgu_s1_l10",
-     "itemId": "p19",
-     "origin": "lesson",
-     "kind": "podcast",
-     "short": "MFTGU L10 我知道了",
-     "words": [
-      {
-       "trad": "妳",
-       "simp": "你",
-       "pinyin": "nǐ",
-       "en": "you"
-      },
-      {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "to know"
-      },
-      {
-       "trad": "怎麼",
-       "simp": "怎么",
-       "pinyin": "zěnme",
-       "en": "how"
-      },
-      {
-       "trad": "去",
-       "simp": "去",
-       "pinyin": "qù",
-       "en": "to go"
-      },
-      {
-       "trad": "嗎",
-       "simp": "吗",
-       "pinyin": "ma",
-       "en": "question"
-      }
-     ]
-    },
-    {
-     "trad": "妳怎麼知道我喜不喜歡",
-     "simp": "你怎么知道我喜不喜欢",
-     "pinyin": "Nǐ zěnme zhīdào wǒ xǐ bu xǐhuan",
-     "en": "How do you know whether I like… (first of two messages)",
-     "note": "First of two split messages. Read it with the next card. Together they mean: How do you know whether I like your new shoes? 喜不喜欢 is the A-not-A pattern, “like or not”, set inside the sentence to mean “whether [I] like”. It does not use 吗. 不 stays bù because the next syllable 喜 is 3rd tone. 不 changes to bú only before a 4th tone. 怎么 means how. 知道 means know. The split is only how the two messages were sent.",
-     "href": "#/practice/cp_2026_11_07",
-     "sourceId": "cp_2026_11_07",
-     "itemId": "s24",
-     "origin": "conversation",
-     "kind": "conversation",
-     "short": "Nov 7 · New shoes",
-     "words": [
-      {
-       "trad": "妳",
-       "simp": "你",
-       "pinyin": "nǐ",
-       "en": "you"
-      },
-      {
-       "trad": "怎麼",
-       "simp": "怎么",
-       "pinyin": "zěnme",
-       "en": "how"
-      },
-      {
-       "trad": "知道",
-       "simp": "知道",
-       "pinyin": "zhīdào",
-       "en": "to know"
+       "trad": "要不要",
+       "simp": "要不要",
+       "pinyin": "yào bú yào",
+       "en": "do you want"
       },
       {
        "trad": "我",
        "simp": "我",
        "pinyin": "wǒ",
-       "en": "I; me"
+       "en": "me"
       },
       {
-       "trad": "喜不喜歡",
-       "simp": "喜不喜欢",
-       "pinyin": "xǐ bu xǐhuan",
-       "en": "whether [I] like (A-not-A: like or not, inside the sentence)"
+       "trad": "幫",
+       "simp": "帮",
+       "pinyin": "bāng",
+       "en": "to help"
+      },
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look at"
+      },
+      {
+       "trad": "Google Maps",
+       "simp": "Google Maps",
+       "pinyin": "Google Maps",
+       "en": "Google Maps"
+      }
+     ]
+    },
+    {
+     "trad": "妳不知道怎麼去？",
+     "simp": "你不知道怎么去？",
+     "pinyin": "Nǐ bù zhī dào zěn me qù",
+     "en": "You don’t know how to go?",
+     "note": "知 is 1st, so 不 stays bù: bù zhīdào. 怎 stays low before neutral 麼.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p2",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "不知道",
+       "simp": "不知道",
+       "pinyin": "bù zhīdào",
+       "en": "don’t know"
+      },
+      {
+       "trad": "怎麼",
+       "simp": "怎么",
+       "pinyin": "zěnme",
+       "en": "how"
+      },
+      {
+       "trad": "去",
+       "simp": "去",
+       "pinyin": "qù",
+       "en": "to go"
       }
      ]
     }
@@ -48721,6 +51810,45 @@
     "src": "lessons/mftgu_s1_l02/audio/Np5.mp3",
     "label": "怎麼了？ · ⚡ natural",
     "real": true
+   }
+  },
+  {
+   "id": "pb-zen-me-qu-怎么去",
+   "kind": "word",
+   "trad": "怎麼去",
+   "simp": "怎么去",
+   "pinyin": "zěn me qù",
+   "pinyinPlain": "zenmequ",
+   "senses": [
+    {
+     "id": "how-to-go",
+     "gloss": "how to go",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v4",
+       "group": "",
+       "note": "麼 is light, so 怎 stays low. The host treats 怎麼去 as “how to go,” and the same 怎麼 asks how to do other things."
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Vv4.mp3",
+    "label": "怎麼去 · synthetic",
+    "real": false
    }
   },
   {
@@ -51498,6 +54626,229 @@
     }
    ],
    "audio": null
+  },
+  {
+   "id": "pb-zuo-bian-左边",
+   "kind": "word",
+   "trad": "左邊",
+   "simp": "左边",
+   "pinyin": "zuǒ biān",
+   "pinyinPlain": "zuobian",
+   "senses": [
+    {
+     "id": "the-left-side",
+     "gloss": "the left side",
+     "sources": [
+      {
+       "origin": "lesson",
+       "id": "mftgu_s1_l11",
+       "kind": "podcast",
+       "title": "MFTGU L11 · You don't know the way? 你不知道怎麼去？",
+       "short": "MFTGU L11 你不知道怎麼去",
+       "source": "Podcast: Mandarin From the Ground Up",
+       "date": "2026-11-29T08:00-05:00",
+       "href": "#/lesson/mftgu_s1_l11",
+       "script": "",
+       "sectionType": "vocab",
+       "sectionTitle": "Vocabulary",
+       "itemId": "v8",
+       "group": "",
+       "note": "左 is 3rd before the 1st 邊, so it stays low. 你看左邊 is “look to the left.”"
+      }
+     ]
+    }
+   ],
+   "words": [],
+   "examples": [
+    {
+     "trad": "妳看左邊！是那家嗎？",
+     "simp": "你看左边！是那家吗？",
+     "pinyin": "Nǐ kàn zuǒ biān shì nà jiā ma",
+     "en": "Look to the left! Is it that one?",
+     "note": "左 stays low before 邊. Show notes: “Look to the left! Is it that one?”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d6",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "妳",
+       "simp": "你",
+       "pinyin": "nǐ",
+       "en": "you"
+      },
+      {
+       "trad": "看",
+       "simp": "看",
+       "pinyin": "kàn",
+       "en": "look"
+      },
+      {
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "the left"
+      },
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "is it"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that one"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "question"
+      }
+     ]
+    },
+    {
+     "trad": "好吧……欸？等一下！是左邊那家很大的餐廳嗎？",
+     "simp": "好吧……欸？等一下！是左边那家很大的餐厅吗？",
+     "pinyin": "Hǎo ba ēi děng yī xià shì zuǒ biān nà jiā hěn dà de cān tīng ma",
+     "en": "Alright… Oh? Wait a sec! Is it that really big restaurant on the left?",
+     "note": "一 is yí before the 4th 下. 家 measures restaurants.",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "d8",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "好吧",
+       "simp": "好吧",
+       "pinyin": "hǎo ba",
+       "en": "alright"
+      },
+      {
+       "trad": "欸",
+       "simp": "欸",
+       "pinyin": "ēi",
+       "en": "oh"
+      },
+      {
+       "trad": "等一下",
+       "simp": "等一下",
+       "pinyin": "děng yí xià",
+       "en": "wait a sec"
+      },
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "is it"
+      },
+      {
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "on the left"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that"
+      },
+      {
+       "trad": "很大",
+       "simp": "很大",
+       "pinyin": "hěn dà",
+       "en": "really big"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "餐廳",
+       "simp": "餐厅",
+       "pinyin": "cāntīng",
+       "en": "restaurant"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "question"
+      }
+     ]
+    },
+    {
+     "trad": "是左邊那家很大的餐廳嗎？",
+     "simp": "是左边那家很大的餐厅吗？",
+     "pinyin": "Shì zuǒ biān nà jiā hěn dà de cān tīng ma",
+     "en": "Is it that really big restaurant on the left?",
+     "note": "家 is a measure word for restaurants. 很 stays low before 大. Show notes: “that really big restaurant on the left.”",
+     "href": "#/lesson/mftgu_s1_l11",
+     "sourceId": "mftgu_s1_l11",
+     "itemId": "p10",
+     "origin": "lesson",
+     "kind": "podcast",
+     "short": "MFTGU L11 你不知道怎麼去",
+     "words": [
+      {
+       "trad": "是",
+       "simp": "是",
+       "pinyin": "shì",
+       "en": "is it"
+      },
+      {
+       "trad": "左邊",
+       "simp": "左边",
+       "pinyin": "zuǒbiān",
+       "en": "on the left"
+      },
+      {
+       "trad": "那家",
+       "simp": "那家",
+       "pinyin": "nà jiā",
+       "en": "that"
+      },
+      {
+       "trad": "很大",
+       "simp": "很大",
+       "pinyin": "hěn dà",
+       "en": "really big"
+      },
+      {
+       "trad": "的",
+       "simp": "的",
+       "pinyin": "de",
+       "en": "particle"
+      },
+      {
+       "trad": "餐廳",
+       "simp": "餐厅",
+       "pinyin": "cāntīng",
+       "en": "restaurant"
+      },
+      {
+       "trad": "嗎",
+       "simp": "吗",
+       "pinyin": "ma",
+       "en": "question"
+      }
+     ]
+    }
+   ],
+   "audio": {
+    "src": "lessons/mftgu_s1_l11/audio/Vv8.mp3",
+    "label": "左邊 · synthetic",
+    "real": false
+   }
   },
   {
    "id": "pb-zuo-tian-昨天",
