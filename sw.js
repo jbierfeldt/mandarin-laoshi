@@ -3,7 +3,7 @@
    new cache. index.html and app.js stay network-first and fall back to that cache
    offline. JSON is network-first. Audio is cached on first play (Range-aware).
    IndexedDB (study progress) is not touched. */
-const V="laoshi-20261201143000";
+const V="laoshi-20261204130804";
 const SHELL=["./","index.html","app.js","app.css","viewer.css","legend.js","manifest.webmanifest","icons/icon-180.png","icons/icon-192.png","icons/icon-512.png","phrasebook/page.js","phrasebook/page.css","phrasebook/card.mjs","phrasebook/search.mjs","phrasebook/packs.json","cards/page.js","cards/page.css","cards/fsrs.mjs","cards/tones.mjs","cards/queue.mjs","cards/settings.mjs","cards/storage.mjs","cards/sync.mjs","tools/conversation/pinyin.mjs"];
 function shellRequest(path){return new Request(new URL(path,self.registration.scope),{cache:"reload"})}
 async function storeFresh(cache,url,res){
