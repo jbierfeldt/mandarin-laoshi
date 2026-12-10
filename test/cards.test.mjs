@@ -174,7 +174,7 @@ test("service worker shell includes the card modules", () => {
 test("updates bypass the HTTP cache and reload the open page once", () => {
   const sw = fs.readFileSync(path.join(root, "sw.js"), "utf8");
   const app = fs.readFileSync(path.join(root, "app.js"), "utf8");
-  assert.match(sw, /laoshi-20261207131914/);
+  assert.match(sw, /laoshi-20261210131641/);
   assert.match(sw, /new Request\([\s\S]*?cache:\s*"reload"/);
   assert.equal(sw.includes("addAll"), false);
   assert.equal((sw.match(/cache:\s*"reload"/g) || []).length >= 2, true);
